@@ -1,0 +1,146 @@
+{
+  "version": "1.3.2",
+  "lang": "zh",
+  "stats": {
+    "text": 5643,
+    "patterns": 1606
+  },
+  "text": {
+    "checked": 3710,
+    "mismatch": 0
+  },
+  "patterns": {
+    "checked": 1847,
+    "untranslated": 15,
+    "mismatchedTemplate": 7
+  },
+  "badExamples": [
+    {
+      "type": "pat-miss",
+      "en": "LV {0}/5",
+      "sample": "LV Harbor/5",
+      "out": "LV Harbor/5"
+    },
+    {
+      "type": "pat-miss",
+      "en": "Lv {0#}",
+      "sample": "Lv 12",
+      "out": "Lv 12"
+    },
+    {
+      "type": "pat-miss",
+      "en": "Lv {0#} · {1}/h",
+      "sample": "Lv 12 · Harbor/h",
+      "out": "Lv 12 · Harbor/h"
+    },
+    {
+      "type": "pat-miss",
+      "en": "L{0#}",
+      "sample": "L12",
+      "out": "L12"
+    },
+    {
+      "type": "pat-miss",
+      "en": "Pirates {0} ·",
+      "sample": "Pirates Harbor ·",
+      "out": "Pirates Harbor ·"
+    },
+    {
+      "type": "pat-miss",
+      "en": "TND-{0} · {1}",
+      "sample": "TND-Harbor · Harbor",
+      "out": "TND-Harbor · Harbor"
+    },
+    {
+      "type": "pat-wrong",
+      "en": "The Container Idle team raised your company to level {0}{1?}",
+      "sample": "The Container Idle team raised your company to level HarborHarbor",
+      "expected": "放置集装箱团队将你的公司提升至 Harbor 级Harbor",
+      "out": "放置集装箱团队将你的公司提升至 H 级arborHarbor"
+    },
+    {
+      "type": "pat-wrong",
+      "en": "The Container Idle team set your company to level {0}{1?}",
+      "sample": "The Container Idle team set your company to level HarborHarbor",
+      "expected": "放置集装箱团队将你的公司设为 Harbor 级Harbor",
+      "out": "放置集装箱团队将你的公司设为 H 级arborHarbor"
+    },
+    {
+      "type": "pat-wrong",
+      "en": "The Idle Containers team raised your company to level {0}{1?}",
+      "sample": "The Idle Containers team raised your company to level HarborHarbor",
+      "expected": "放置集装箱团队将你的公司提升至 Harbor 级Harbor",
+      "out": "放置集装箱团队将你的公司提升至 H 级arborHarbor"
+    },
+    {
+      "type": "pat-wrong",
+      "en": "The Idle Containers team set your company to level {0}{1?}",
+      "sample": "The Idle Containers team set your company to level HarborHarbor",
+      "expected": "放置集装箱团队将你的公司设为 Harbor 级Harbor",
+      "out": "放置集装箱团队将你的公司设为 H 级arborHarbor"
+    },
+    {
+      "type": "pat-wrong",
+      "en": "The total of {0} has been credited to your account. Thank you for trading through our exchange.",
+      "sample": "The total of Harbor has been credited to your account. Thank you for trading through our exchange.",
+      "expected": "总计 Harbor 已存入你的账户。感谢通过我们的交易所进行交易。",
+      "out": "总计 Harbor 已计入你的账户。感谢通过交易所进行交易。"
+    },
+    {
+      "type": "pat-wrong",
+      "en": "We are delighted to inform you that {0} has bought your {1} for {2}.",
+      "sample": "We are delighted to inform you that Harbor has bought your Harbor for Harbor.",
+      "expected": "很高兴通知您，Harbor 已以 Harbor 购得你的 Harbor。",
+      "out": "很高兴通知你，Harbor 已以 Harbor 买下你的 Harbor。"
+    },
+    {
+      "type": "pat-miss",
+      "en": "XP {0} → {1}",
+      "sample": "XP Harbor → Harbor",
+      "out": "XP Harbor → Harbor"
+    },
+    {
+      "type": "pat-miss",
+      "en": "{0#} XP",
+      "sample": "12 XP",
+      "out": "12 XP"
+    },
+    {
+      "type": "pat-miss",
+      "en": "{0#} km/h",
+      "sample": "12 km/h",
+      "out": "12 km/h"
+    },
+    {
+      "type": "pat-miss",
+      "en": "{0#} kn",
+      "sample": "12 kn",
+      "out": "12 kn"
+    },
+    {
+      "type": "pat-miss",
+      "en": "{0#} × \\${1}",
+      "sample": "12 × $Harbor",
+      "out": "12 × $Harbor"
+    },
+    {
+      "type": "pat-miss",
+      "en": "{0} +{1}",
+      "sample": "Harbor +Harbor",
+      "out": "Harbor +Harbor"
+    },
+    {
+      "type": "pat-miss",
+      "en": "{0} / {1} XP",
+      "sample": "Harbor / Harbor XP",
+      "out": "Harbor / Harbor XP"
+    },
+    {
+      "type": "pat-wrong",
+      "en": "{0} beat the convoy and sank {1}. {2}",
+      "sample": "Harbor beat the convoy and sank Harbor. Harbor",
+      "expected": "Harbor击败护航船队并击沉了Harbor。Harbor",
+      "out": "Harbor 击败护航船队并击沉了 Harbor。Harbor"
+    }
+  ]
+}

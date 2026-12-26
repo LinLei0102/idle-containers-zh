@@ -1,0 +1,5447 @@
+[
+ {
+  "norm": " \"{0#}\"",
+  "raw": " \"${e.company.name}\"",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": " {0#}",
+  "raw": " ${this._renderer.context.webGLVersion}",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "norm": " {0#} containers float there for {0#} hours: war ships and Neo-Panamaxes can fetch them.",
+  "raw": " ${f} containers float there for ${oo.wreckMin/60} hours: war ships and Neo-Panamaxes can fetch them.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": " · Lv {0#}",
+  "raw": " · Lv ${I(Nt).buyOrders}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": " · loan {0#}",
+  "raw": " · loan ${s(D)(e.company.loan)}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": ")[0]}function Ma(e){return e.replace(/[.*+?^{0#}()|[\\]\\\\]/g,",
+  "raw": ")[0]}function Ma(e){return e.replace(/[.*+?^${}()|[\\]\\\\]/g,",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": ")} ${String(o.id%100).padStart(2,",
+  "raw": ")} ${String(o.id%100).padStart(2,",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": ")} and $${l.max.toLocaleString(",
+  "raw": ")} and $${l.max.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": ")} bounty and dropped {0#} teeth",
+  "raw": ")} bounty and dropped ${r} teeth",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": ")} in {0#}",
+  "raw": ")} in ${I(e,t.at)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": ")} in {0#} for the alliance",
+  "raw": ")} in ${I(e,t.at)} for the alliance",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": ")} km of fuel: {0#}",
+  "raw": ")} km of fuel: ${s(x)(o.fuel)}",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": ")} → ${I(n).xpInfo.to.toLocaleString(",
+  "raw": ")} → ${I(n).xpInfo.to.toLocaleString(",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": ")}), then delivers: {0#} in all",
+  "raw": ")}), then delivers: ${s(v)(o.sail)} in all",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "*Your ship* is on its way to *{0#}*.",
+  "raw": "*Your ship* is on its way to *${e.target}*.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "*Your ship* picks up the boxes in *{0#}*, then sails to *{0#}*.",
+  "raw": "*Your ship* picks up the boxes in *${e.buySrc}*, then sails to *${e.buyTo}*.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "*Your ship* reached *{0#}*.",
+  "raw": "*Your ship* reached *${e.target}*.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "*Your ship* waits in {0#}. Click it here to find it.",
+  "raw": "*Your ship* waits in ${e.home}. Click it here to find it.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "*{0#}* pays *${e.reward?xc(e.reward):",
+  "raw": "*${e.target}* pays *${e.reward?xc(e.reward):",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "+e.$tr(\"uses public storage: {0} boxes at most, {0#} a box every 10 min. Collect them quickly.\",I(i).pubCap,I(Zn).storeFee)),1)])),I(i).depot?.depot?z(",
+  "raw": "+e.$tr(\"uses public storage: {0} boxes at most, ${1} a box every 10 min. Collect them quickly.\",I(i).pubCap,I(Zn).storeFee)),1)])),I(i).depot?.depot?z(",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "+n} at $${s.sale.toLocaleString(",
+  "raw": "+n} at $${s.sale.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "+n} for $${s.toLocaleString(",
+  "raw": "+n} for $${s.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "+{0#} / −{0#}",
+  "raw": "+${q(j.fleetSpeed*e)} / −${q(j.fleetWearCut*e)}",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "+{0#} attack and health",
+  "raw": "+${n(e(i))} attack and health",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "+{0#} beds",
+  "raw": "+${Math.floor(r.crew.beds*i+1e-9)} beds",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "+{0#} contract pay",
+  "raw": "+${n(r.legal.pay*i)} contract pay",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "+{0#} fund",
+  "raw": "+${d(L)(i.fund)} fund",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "+{0#} min each truck trip",
+  "raw": "+${Math.round(a*Vn.legPerKm)} min each truck trip",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "+{0#} min of idle pay",
+  "raw": "+${Math.round(r.finance.hours*i*60)} min of idle pay",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "+{0#} research points",
+  "raw": "+${Math.floor(r.research.points*i+1e-9)} research points",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "+{0#} room at the open sea base",
+  "raw": "+${r.finance.room*i} room at the open sea base",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "+{0#} ship speed",
+  "raw": "+${n(r.fleet.speed*i)} ship speed",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "+{0#} truck speed",
+  "raw": "+${n(r.logistics.speed*i)} truck speed",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "+{0#} war ship attack",
+  "raw": "+${n(r.academy.atk*i)} war ship attack",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "+{0#} war ship health",
+  "raw": "+${n(r.research.hp*i)} war ship health",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "+{0#}% production",
+  "raw": "+${Math.round(dn(a)*100)}% production",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": ", and kept {0#}",
+  "raw": ", and kept ${Tm(e,t)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": ", and took {0#}",
+  "raw": ", and took ${Tm(e,t)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": ",rw,E(e.$tr(\"{0#}/box every 10 min\",I(Zn).storeFee)),1)],64))]),W(",
+  "raw": ",rw,E(e.$tr(\"${0}/box every 10 min\",I(Zn).storeFee)),1)],64))]),W(",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": ". {0#} into the fund",
+  "raw": ". ${ym(c[r.id])} into the fund",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "0 0 {0#} {0#}",
+  "raw": "0 0 ${jS} ${MS}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "0 km · {0#} service life",
+  "raw": "0 km · ${c(e.life)} service life",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "A Neo-Panamax brings up to {0#} black containers for its owner, the alliance ship up to {0#} for the alliance.",
+  "raw": "A Neo-Panamax brings up to ${R.neo.hold} black containers for its owner, the alliance ship up to ${X.allyHold} for the alliance.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A bigger truck earns more a box: {0#}.",
+  "raw": "A bigger truck earns more a box: ${n}.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "A company opens at most {0#} a day, counted from midnight Vienna time.",
+  "raw": "A company opens at most ${O.perDay} a day, counted from midnight Vienna time.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A container delivered by the alliance ship counts {0#} points, one from your own ship docked there counts 1.",
+  "raw": "A container delivered by the alliance ship counts ${w.shipPoints} points, one from your own ship docked there counts 1.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A factory can stand up to {0#} km from its port and at least {0#} km from any other factory.",
+  "raw": "A factory can stand up to ${A.maxKm} km from its port and at least ${A.gapKm} km from any other factory.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A factory has up to {0#} levels.",
+  "raw": "A factory has up to ${N.facMaxLvl} levels.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A factory you placed can be moved to another spot inside its port's reach for {0#}.",
+  "raw": "A factory you placed can be moved to another spot inside its port's reach for ${K(A.moveCost)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A hull wears while the ship is at sea, {0#}% a minute.",
+  "raw": "A hull wears while the ship is at sea, ${N.wearPerMin}% a minute.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A job pays {0#} to {0#} a container, multiplied by the truck's haul pay.",
+  "raw": "A job pays ${K(N.jobPay[0])} to ${K(N.jobPay[1])} a container, multiplied by the truck's haul pay.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A kill drops teeth and pays a bounty from {0#}.",
+  "raw": "A kill drops teeth and pays a bounty from ${K(T.bounty.base)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A kill puts from {0#} into the alliance fund.",
+  "raw": "A kill puts from ${K(T.allyFund.base)} into the alliance fund.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A money upgrade adds {0#} attack or {0#} health. There is no top level.",
+  "raw": "A money upgrade adds ${T.up.atk.per} attack or ${T.up.hp.per} health. There is no top level.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A new factory makes {0#} containers an hour, and every level adds {0#} more.",
+  "raw": "A new factory makes ${N.facRate} containers an hour, and every level adds ${N.facRatePerLvl} more.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A present holds between {0#} and {0#}. Nobody knows how much before it is opened.",
+  "raw": "A present holds between ${K(O.cash[0])} and ${K(O.cash[1])}. Nobody knows how much before it is opened.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A private buyer took ${i.name??",
+  "raw": "A private buyer took ${i.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "A quiet city pays up to {0#} more, a busy one up to {0#} less.",
+  "raw": "A quiet city pays up to ${q(Oe.max-1)} more, a busy one up to ${q(1-Oe.min)} less.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A repeatable param ({0#}) must be alone in its segment. eg: '/:ids+.",
+  "raw": "A repeatable param (${l}) must be alone in its segment. eg: '/:ids+.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "A reset gives every point back and {0#} of the money spent on ranks.",
+  "raw": "A reset gives every point back and ${q(L.refund)} of the money spent on ranks.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A ship that holds more than its class gets its own contracts, marked BIG HOLD, that pay {0#} more a container.",
+  "raw": "A ship that holds more than its class gets its own contracts, marked BIG HOLD, that pay ${q(Pe.pay)} more a container.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A ship that would arrive more than {0#} minutes late cannot join.",
+  "raw": "A ship that would arrive more than ${X.lateMin} minutes late cannot join.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A sunk war ship is repaired for {0#}h. It keeps its items and upgrades.",
+  "raw": "A sunk war ship is repaired for ${R.repairH}h. It keeps its items and upgrades.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A tender is one full hold for a ship class, from {0#} up. It pays about {0#}% more than a contract, and there are only a few.",
+  "raw": "A tender is one full hold for a ship class, from ${w[e[0]].name} up. It pays about ${Q(O.premium-1)}% more than a contract, and there are only a few.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "A territory just won can't be attacked for {0#} hours.",
+  "raw": "A territory just won can't be attacked for ${I.shieldH} hours.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A truck drives at {0#}, faster with the Logistics building.",
+  "raw": "A truck drives at ${ue(1)}, faster with the Logistics building.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A war ship takes up to {0#} containers and {0#} black one.",
+  "raw": "A war ship takes up to ${R.boxes} containers and ${R.black} black one.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "A {0#}, a light truck and one factory are yours from the start.",
+  "raw": "A ${x.coaster.name}, a light truck and one factory are yours from the start.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "After {0#} hits each, the fight is over.",
+  "raw": "After ${T.rounds} hits each, the fight is over.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "All {0#} containers are aboard: the alliance ship sails to {0#}",
+  "raw": "All ${n.target} containers are aboard: the alliance ship sails to ${i}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "All {0#} containers arrived. You delivered {0#}: your bonus is {0#}.${u?",
+  "raw": "All ${t.target} containers arrived. You delivered ${o.n}: your bonus is ${l}.${u?",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Alliance contract · {0#}",
+  "raw": "Alliance contract · ${I(a).baseName}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Alliance war · {0#}",
+  "raw": "Alliance war · ${I(a).baseName}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Alliances are ranked by score: what they did in the last {0#} days and what they hold now.",
+  "raw": "Alliances are ranked by score: what they did in the last ${M.rank.days} days and what they hold now.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Alliances open at level {0#}",
+  "raw": "Alliances open at level ${D.foundLvl}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "An alliance can hold {0#} ports, a company on its own {0#}.",
+  "raw": "An alliance can hold ${v.maxPorts} ports, a company on its own ${v.maxSolo}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "An alliance is up to {0#} companies working together.",
+  "raw": "An alliance is up to ${M.members} companies working together.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "An alliance is up to {0#} companies. It opens at level {0#}: found one for {0#}, or ask to join one.",
+  "raw": "An alliance is up to ${M.members} companies. It opens at level ${M.foundLvl}: found one for ${V(M.foundCost)}, or ask to join one.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "An alliance starts one war at a time, but can join any number of global wars and defend several. The alliance ship works for one of them: the leader picks which with Serve this war. Members can bring containers to the base of any of them. After a war it started it waits {0#} hours before starting another. Joining a global war never needs a wait.",
+  "raw": "An alliance starts one war at a time, but can join any number of global wars and defend several. The alliance ship works for one of them: the leader picks which with Serve this war. Members can bring containers to the base of any of them. After a war it started it waits ${w.coolH} hours before starting another. Joining a global war never needs a wait.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "An alliance upgrade, the alliance ship and the open sea base evolve once at their top level, for {0#} black containers of the alliance and {0#} from the fund. It counts as one more level.",
+  "raw": "An alliance upgrade, the alliance ship and the open sea base evolve once at their top level, for ${F.ally.black} black containers of the alliance and ${K(F.ally.cost)} from the fund. It counts as one more level.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Arrives in {0#}",
+  "raw": "Arrives in ${N(Math.max(0,(e??0)-i.now)/6e4)}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Arriving · {0#}",
+  "raw": "Arriving · ${Ct(a.T-a.el)}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Ask between $${l.min.toLocaleString(",
+  "raw": "Ask between $${l.min.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Ask between {0#} and {0#} a container",
+  "raw": "Ask between ${pv(fv.min)} and ${pv(fv.max)} a container",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Asked to join the alliance {0#}",
+  "raw": "Asked to join the alliance ${o.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Asked to join {0#}",
+  "raw": "Asked to join ${o.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Async component timed out after {0#}ms.",
+  "raw": "Async component timed out after ${o}ms.",
+  "file": "runtime-core.esm-bundler-Crw1qfvL.js"
+ },
+ {
+  "norm": "At level 1 it makes {0#} a day for each member with a War dock and {0#} for the alliance. At most {0#} wait for you there, so fetch them in time.",
+  "raw": "At level 1 it makes ${e.levels[0].each} a day for each member with a War dock and ${e.levels[0].ally} for the alliance. At most ${e.room} wait for you there, so fetch them in time.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "At most {0#} sale orders",
+  "raw": "At most ${i(k).orders} sale orders",
+  "file": "BlackStore-CZJadIBG.js"
+ },
+ {
+  "norm": "At most {0#} sale orders at a time",
+  "raw": "At most ${fv.orders} sale orders at a time",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "At most {0#} wait for each member and {0#} for the alliance. Then it stops making more.",
+  "raw": "At most ${Y.room} wait for each member and ${Y.allyRoom} for the alliance. Then it stops making more.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "At the {0#}",
+  "raw": "At the ${Dt(r,n)}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "At the {0#} alliance base",
+  "raw": "At the ${j[e.mine.at].name} alliance base",
+  "file": "OceanInspector-D4HrBBd8.js"
+ },
+ {
+  "norm": "Attack a territory or start a war over unclaimed land anyone can join: {0#}h to get ready, {0#}h to fight. Press a war colour to buy it, then bring it to the base or straight to the port. A box on the alliance ship counts {0#} points.",
+  "raw": "Attack a territory or start a war over unclaimed land anyone can join: ${T.prepH}h to get ready, ${T.fightH}h to fight. Press a war colour to buy it, then bring it to the base or straight to the port. A box on the alliance ship counts ${T.shipPoints} points.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Attack {0#} · health {0#}",
+  "raw": "Attack ${o} · health ${s}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Attack {0#} · health {0#}/{0#}",
+  "raw": "Attack ${o.atk} · health ${Nn(o,c)}/${o.max}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Attribute {0#} has an invalid divisor value of '{0#}'. WebGPU only supports a divisor value of 1",
+  "raw": "Attribute ${r} has an invalid divisor value of '${o.divisor}'. WebGPU only supports a divisor value of 1",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Attribute {0#} is not present in the shader, but is present in the geometry. Unable to infer attribute details.",
+  "raw": "Attribute ${n} is not present in the shader, but is present in the geometry. Unable to infer attribute details.",
+  "file": "getTexelRangeRects-Dkic9fmX.js"
+ },
+ {
+  "norm": "Auto jobs unlock at level {0#}",
+  "raw": "Auto jobs unlock at level ${m.autoJobs}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Auto-sell {0#} in {0#}",
+  "raw": "Auto-sell ${J_(n.on)} in ${a(n.port)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Auto-sold {0#} containers in {0#} for {0#}",
+  "raw": "Auto-sold ${a} containers in ${I(e,n)} for ${mf(o)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Ban {0#}? They're logged out at once and can't log in until unbanned.",
+  "raw": "Ban ${e.email}? They're logged out at once and can't log in until unbanned.",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Beat the {0#} {0#}: every ship holds {0#}% more",
+  "raw": "Beat the ${x.boss.name} ${a+1}: every ship holds ${+(Na(a+1)*100).toFixed(1)}% more",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Between convoys it sails contracts with {0#} containers that only its owners see.",
+  "raw": "Between convoys it sails contracts with ${Z.cap} containers that only its owners see.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Between {0#} and {0#} in cash",
+  "raw": "Between ${Lt(Tn.cash[0])} and ${Lt(Tn.cash[1])} in cash",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Bid between {0#} and {0#}",
+  "raw": "Bid between ${b(e.floor)} and ${b(e.base)}",
+  "file": "TendersView-nb_yu61_.js"
+ },
+ {
+  "norm": "Bids are sealed: nobody sees yours. Bid from {0#} to 100% of the client's price.",
+  "raw": "Bids are sealed: nobody sees yours. Bid from ${q(E.floor)} to 100% of the client's price.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Black containers aboard: {0#}",
+  "raw": "Black containers aboard: ${n.n}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Black containers evolve buildings at level {0#}, your war ship and alliance upgrades. You can also sell them on the Market.",
+  "raw": "Black containers evolve buildings at level ${A.maxLevel}, your war ship and alliance upgrades. You can also sell them on the Market.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Black containers: {0#}",
+  "raw": "Black containers: ${l.n}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Boss {0#}/{0#} · +{0#}% hold",
+  "raw": "Boss ${e.boss?.lvl??0}/${w.boss.levels} · +${+(j(e.boss?.lvl??0)*100).toFixed(1)}% hold",
+  "file": "HqView-DMH5-dVu.js"
+ },
+ {
+  "norm": "Bought a used {0#}",
+  "raw": "Bought a used ${e.model}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Bought a used {0#} from {0#}",
+  "raw": "Bought a used ${c.name} from ${L(e,f)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Bought a {0#} for {0#}",
+  "raw": "Bought a ${u.name.toLowerCase()} for ${e.w.port[n].name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Bought the new {0#} {0#} from the {0#} shipyard for $${o.price.toLocaleString(",
+  "raw": "Bought the new ${s.name} ${c} from the ${u} shipyard for $${o.price.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Bought the ship {0#}",
+  "raw": "Bought the ship ${p}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Bought {0#} ${r.order?.color??",
+  "raw": "Bought ${n.qty} ${r.order?.color??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Bought {0#} from {0#} for {0#}",
+  "raw": "Bought ${mv(a)} from ${L(e,o.owner)} for ${pv(c)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Bought {0#} into your depot",
+  "raw": "Bought ${t} into your depot",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Bought {0#} {0#} from the port in {0#} for {0#}",
+  "raw": "Bought ${n.qty} ${n.color} from the port in ${a(n.port)} for ${q_(o)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Bought {0#} {0#} from the port${e?.at?",
+  "raw": "Bought ${n.qty??1} ${n.color} from the port${e?.at?",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Boxes delivered to a port count for {0#} days. The most makes you its harbour master (up to {0#} ports): {0#}% of every contract there and contracts only you see, +{0#}% pay.",
+  "raw": "Boxes delivered to a port count for ${C.days} days. The most makes you its harbour master (up to ${C.maxPorts} ports): ${C.cut*100}% of every contract there and contracts only you see, +${Q(C.hmPay)}% pay.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Bring {0#} containers",
+  "raw": "Bring ${e.n} containers",
+  "file": "DepotMoves-BxZPz9jK.js"
+ },
+ {
+  "norm": "Bring {0#} or more and your fuel is {0#} cheaper for {0#} hours.",
+  "raw": "Bring ${N.relief.fuelBoxes} or more and your fuel is ${q(e.fuelCut)} cheaper for ${e.fuelH} hours.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Bring {0#} · {0#}",
+  "raw": "Bring ${e.fit} · ${d(N)(e.min)}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Bringing containers to the alliance contract at {0#}",
+  "raw": "Bringing containers to the alliance contract at ${t.port}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Bringing containers to the war at {0#}",
+  "raw": "Bringing containers to the war at ${t.port}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Brought {0#} containers to the open sea base",
+  "raw": "Brought ${r} containers to the open sea base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Brought {0#} home. Black containers: {0#}",
+  "raw": "Brought ${i} home. Black containers: ${t.n}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Build · {0#}",
+  "raw": "Build · ${d(L)(d(P).next.cost)}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Built the open sea base of {0#} for {0#}",
+  "raw": "Built the open sea base of ${a.name} for ${Vc(c)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Buy a Neo-Panamax from level {0#}, fill it with regular containers for the base and plan a convoy with war ships. It brings your black containers home.",
+  "raw": "Buy a Neo-Panamax from level ${Z.lvl}, fill it with regular containers for the base and plan a convoy with war ships. It brings your black containers home.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Buy and keep in your depot in {0#}",
+  "raw": "Buy and keep in your depot in ${u(H).ports[e.port]}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Buy and keep in your storage in {0#}",
+  "raw": "Buy and keep in your storage in ${u(H).ports[e.port]}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Buy and load straight onto {0#}",
+  "raw": "Buy and load straight onto ${u(H).ship.name}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Buy order filled: {0#} {0#} in {0#}",
+  "raw": "Buy order filled: ${e} ${i} in ${r}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Buy orders unlock at level {0#}",
+  "raw": "Buy orders unlock at level ${I(Nt).buyOrders}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Buy the boxes first, into the ship or a depot. Then {0#} picks them up and takes them to the alliance base",
+  "raw": "Buy the boxes first, into the ship or a depot. Then ${u(G).ship} picks them up and takes them to the alliance base",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Buy the boxes first, into the ship or a depot. Then {0#} picks them up and takes them to {0#}",
+  "raw": "Buy the boxes first, into the ship or a depot. Then ${u(G).ship} picks them up and takes them to ${u(G).baseName}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Buy the boxes first. Then {0#} reserves the contract, picks them up and delivers",
+  "raw": "Buy the boxes first. Then ${u(W).ship} reserves the contract, picks them up and delivers",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Buy them in *{0#}*. They wait in its *public storage*: room for {0#}, rent ticks.",
+  "raw": "Buy them in *${e.buySrc}*. They wait in its *public storage*: room for ${Zn.publicCap}, rent ticks.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Buy up to {0#} more",
+  "raw": "Buy up to ${u(G).goal-u(G).ready} more",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Buy {0#} {0#} onto {0#}",
+  "raw": "Buy ${h.value[e.c]?.n??1} ${e.c} onto ${I(o).ship.name}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Buyers pay your price plus {0#} tax. You get the full price.",
+  "raw": "Buyers pay your price plus ${q(N.tax)} tax. You get the full price.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Can't list it: {0#}",
+  "raw": "Can't list it: ${c.toLowerCase()}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Cancelled a market order${r.order?",
+  "raw": "Cancelled a market order${r.order?",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Cancelled the contract to {0#}",
+  "raw": "Cancelled the contract to ${e.w.port[n.port].name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Cancelled the sale order for ${o.name??",
+  "raw": "Cancelled the sale order for ${o.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Cancelled {0#} contract",
+  "raw": "Cancelled ${I(e,t.port)} contract",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Cancelled {0#} contract — deposit of {0#} lost",
+  "raw": "Cancelled ${I(e,t.port)} contract — deposit of ${mf(t.dep)} lost",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "CanvasPool: {0#}x{0#} is larger than the {0#}px pool key limit, canvases of this size may be pooled together",
+  "raw": "CanvasPool: ${r}x${i} is larger than the ${yr}px pool key limit, canvases of this size may be pooled together",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "Captain, {0#}% filled",
+  "raw": "Captain, ${Math.round(t.fill*100)}% filled",
+  "file": "CaptainView-BSLXomwY.js"
+ },
+ {
+  "norm": "Changed the sealed bid on the {0#} tender to {0#}",
+  "raw": "Changed the sealed bid on the ${u} tender to ${$(a)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Christmas present opened: {0#}",
+  "raw": "Christmas present opened: ${n_(c)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Coaster contracts are quick: the whole trip fits in {0#} minutes of coaster sailing.",
+  "raw": "Coaster contracts are quick: the whole trip fits in ${N.coasterTripMax} minutes of coaster sailing.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Collecting boxes, heading to {0#} · {0#}",
+  "raw": "Collecting boxes, heading to ${e.port} · ${f(C)(e.from+e.min)}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Company level {0#}",
+  "raw": "Company level ${c.value}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Company {0#}",
+  "raw": "Company ${t.company}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Containers paid {0#}",
+  "raw": "Containers paid ${u(D)(X.value)}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Containers: {0#})}",
+  "raw": "Containers: ${En(l.boxes??{})}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Continue · Level {0#}",
+  "raw": "Continue · Level ${d.value[1]}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Contract · {0#}",
+  "raw": "Contract · ${r.w.port[e.port].name}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Could not find a source type for resource: {0#}",
+  "raw": "Could not find a source type for resource: ${r.resource}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Couldn't resolve component \"{0#}\" at \"{0#}\"",
+  "raw": "Couldn't resolve component \"${e}\" at \"${o.path}\"",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Damage heals in {0#} minutes, at sea and in the dock.",
+  "raw": "Damage heals in ${R.healMin} minutes, at sea and in the dock.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Dear {0#},\\n\\n{0#}\\n\\nKind regards,\\n{0#} management",
+  "raw": "Dear ${L(e,n)},\\n\\n${it(e,o)}\\n\\nKind regards,\\n${L(e,t)} management",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Deliver in {0#}",
+  "raw": "Deliver in ${s(v)(o.left)}",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "Delivered to *{0#}* for *{0#}*.",
+  "raw": "Delivered to *${e.buyTo}* for *${xc(e.buyReward)}*.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Delivered to *{0#}*.",
+  "raw": "Delivered to *${e.buyTo}*.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Delivered {0#} {0#} to {0#} in {0#}: +{0#}",
+  "raw": "Delivered ${s} ${c} to ${L(e,a.buyer)} in ${I(e,a.dest)}: +${mf(t)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Delivery: {0#} · {0#}",
+  "raw": "Delivery: ${e.port} · ${f(C)(e.from+e.min)}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Departing for ${a.dest?n.w.port[a.dest].name:",
+  "raw": "Departing for ${a.dest?n.w.port[a.dest].name:",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Depot full: {0#} stay listed",
+  "raw": "Depot full: ${a} stay listed",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Depot space rented: {0#} slots in {0#}",
+  "raw": "Depot space rented: ${e} slots in ${r}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Depots abroad unlock at level {0#}",
+  "raw": "Depots abroad unlock at level ${m.depotAbroad}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Donate top-rank workers to raise the level: +{0#}% to every stat. Each level needs far more workers.",
+  "raw": "Donate top-rank workers to raise the level: +${Math.round(E.lvlBonus*100)}% to every stat. Each level needs far more workers.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Double-click to go to {0#}",
+  "raw": "Double-click to go to ${n.where}",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "Each + adds {0#} of the item's strength and costs money and Megalodon teeth.",
+  "raw": "Each + adds ${q(T.itemUp.per)} of the item's strength and costs money and Megalodon teeth.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Each Academy level lets them reach one more rank and learn {0#} faster.",
+  "raw": "Each Academy level lets them reach one more rank and learn ${q(P.learnPerLvl)} faster.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Each base has one alliance depot. It holds {0#} containers to start, and the Base depots upgrade makes it bigger.",
+  "raw": "Each base has one alliance depot. It holds ${M.store} containers to start, and the Base depots upgrade makes it bigger.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Each container costs {0#} to make.",
+  "raw": "Each container costs ${K(N.prodCost)} to make.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Each container pays {0#} to the member who brought it.",
+  "raw": "Each container pays ${K(M.deal.box)} to the member who brought it.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Each level up to {0#} is {0#} stronger than the one before, each level after that {0#}.",
+  "raw": "Each level up to ${T.boss.until} is ${q(T.boss.grow-1)} stronger than the one before, each level after that ${q(T.boss.then-1)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Earliest · {0#}",
+  "raw": "Earliest · ${d(N)(D.value)}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Emergency loan: {0#}% of your income pays it back automatically",
+  "raw": "Emergency loan: ${Math.round(I(Zn).loanRepayCut*100)}% of your income pays it back automatically",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Ends in {0#}",
+  "raw": "Ends in ${u(T)(u(G).left)}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Enter a level from 1 to {0#}",
+  "raw": "Enter a level from 1 to ${R}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Enter an amount from $1 to {0#}",
+  "raw": "Enter an amount from $1 to ${D(B)}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Equipped ${r.itemName??",
+  "raw": "Equipped ${r.itemName??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Every Neo-Panamax can bring {0#} more. Load it in a port before it joins.",
+  "raw": "Every Neo-Panamax can bring ${d(Fe).neo.cap} more. Load it in a port before it joins.",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Every box goes in one trip: {0#} to {0#} hours to deliver, by class. You're paid your bid on delivery.",
+  "raw": "Every box goes in one trip: ${Math.min(...t)} to ${Math.max(...t)} hours to deliver, by class. You're paid your bid on delivery.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Every building has up to {0#} levels, and a level needs the same company level.",
+  "raw": "Every building has up to ${j.maxLevel} levels, and a level needs the same company level.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Every container delivered to a port counts there for {0#} days: an alliance's members count together, a company without an alliance on its own.",
+  "raw": "Every container delivered to a port counts there for ${v.days} days: an alliance's members count together, a company without an alliance on its own.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Every container you buy raises that port's price for the colour by {0#}.",
+  "raw": "Every container you buy raises that port's price for the colour by ${q(N.supplyStep)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Every day at {0#}:00 (Vienna time) the fund gets {0#} for every player factory standing in it.",
+  "raw": "Every day at ${I.payHour}:00 (Vienna time) the fund gets ${K(I.perFactory)} for every player factory standing in it.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Every level beaten adds {0#} to the alliance ship and the base depots.",
+  "raw": "Every level beaten adds ${q(T.holdPer)} to the alliance ship and the base depots.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Every level beaten adds {0#} to the hold of all your ships.",
+  "raw": "Every level beaten adds ${q(T.holdPer)} to the hold of all your ships.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Every mission also gives a permanent bonus of {0#}, one of these in turn:",
+  "raw": "Every mission also gives a permanent bonus of ${q(C)}, one of these in turn:",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Every ship level adds {0#} to attack and health.",
+  "raw": "Every ship level adds ${q(T.lvlBonus)} to attack and health.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Every upgrade adds {0#} more.",
+  "raw": "Every upgrade adds ${N.magCapPerLvl} more.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Every upgrade has {0#} levels.",
+  "raw": "Every upgrade has ${M.perks.trade.cost.length} levels.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Every {0#} is beaten",
+  "raw": "Every ${x.allyBoss.name} is beaten",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Every {0#} to {0#} hours the rush moves to another port and colour, shown {0#} minutes ahead.",
+  "raw": "Every ${k.every[0]} to ${k.every[1]} hours the rush moves to another port and colour, shown ${k.previewMin} minutes ahead.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Evolved {0#} of {0#} for {0#}",
+  "raw": "Evolved ${s} of ${o.name} for ${Z_(C.ally.cost)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Evolves at level {0#}",
+  "raw": "Evolves at level ${ue.maxLevel}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Evolves at ship level {0#}",
+  "raw": "Evolves at ship level ${C.ship.lvl}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Exchange {0#}: {0#} {0#} at {0#} ({0#} → {0#})",
+  "raw": "Exchange ${I(t,n)}: ${s} ${i} at ${hf(a.price)} (${L(t,a.owner)} → ${L(t,r.owner)})",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Expires {0#}",
+  "raw": "Expires ${s(v)(o.left)}",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "Extension type {0#} already has a handler",
+  "raw": "Extension type ${e} already has a handler",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "Factory opened in {0#} — making {0#}. Assign its truck a driver at HQ › Crew.",
+  "raw": "Factory opened in ${e.w.port[o.port].name} — making ${p}. Assign its truck a driver at HQ › Crew.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Factory · level {0#}",
+  "raw": "Factory · level ${r.lvl+1}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Fetching boxes for {0#}",
+  "raw": "Fetching boxes for ${t.port}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Fight it once a day. It keeps the damage you do but heals {0#}% before the next fight. Each kill pays a bounty, drops teeth, gives every ship +{0#}% hold and makes rare items +{0#}% likelier.",
+  "raw": "Fight it once a day. It keeps the damage you do but heals ${Math.round(E.regen*100)}% before the next fight. Each kill pays a bounty, drops teeth, gives every ship +${n}% hold and makes rare items +${+(E.luck*100).toFixed(1)}% likelier.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Fight starts in {0#}",
+  "raw": "Fight starts in ${u(T)(u(G).left)}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Fighting, {0#} left",
+  "raw": "Fighting, ${s(T)(e.left)} left",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Finished the {0#} tender: {0#} boxes, deposit back",
+  "raw": "Finished the ${i} tender: ${Ku(r)} boxes, deposit back",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Found · {0#}",
+  "raw": "Found · ${d(L)(t.foundCost)}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Founded the alliance {0#} [{0#}] for {0#}",
+  "raw": "Founded the alliance ${l} [${u}] for ${Eh(D.foundCost)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Founding an alliance costs {0#}",
+  "raw": "Founding an alliance costs ${Eh(D.foundCost)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Free: {0#} sails and delivers",
+  "raw": "Free: ${s(z).shipName} sails and delivers",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "From *level {0#}*, send free trucks on jobs here and get paid per box.",
+  "raw": "From *level ${Nt.haul}*, send free trucks on jobs here and get paid per box.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "From level {0#} every worker is paid once a game day, also those waiting for a post.",
+  "raw": "From level ${N.wageFrom} every worker is paid once a game day, also those waiting for a post.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "From level {0#} free trucks can take jobs by themselves.",
+  "raw": "From level ${D.autoJobs} free trucks can take jobs by themselves.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "From level {0#} ports post haul jobs.",
+  "raw": "From level ${D.haul} ports post haul jobs.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "From level {0#} you can ask for containers at your price.",
+  "raw": "From level ${D.buyOrders} you can ask for containers at your price.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "From level {0#} you can open a depot in any port for {0#}.",
+  "raw": "From level ${D.depotAbroad} you can open a depot in any port for ${K(N.magCost)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "From level {0#}, turn on Auto-jobs at HQ › Logistics: free trucks take the best job by themselves.",
+  "raw": "From level ${k.autoJobs}, turn on Auto-jobs at HQ › Logistics: free trucks take the best job by themselves.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Fuel {0#}",
+  "raw": "Fuel ${i(x)(e.fuel)}",
+  "file": "EventView-BQElJrhC.js"
+ },
+ {
+  "norm": "Full: {0#}/{0#} aboard",
+  "raw": "Full: ${u(H).ship.aboard}/${u(H).ship.cap} aboard",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Gate delivery for ${e.companies[n.buyer]?.name??",
+  "raw": "Gate delivery for ${e.companies[n.buyer]?.name??",
+  "file": "TruckInspector-CrBwr7tQ.js"
+ },
+ {
+  "norm": "Gate delivery {0#} → {0#}",
+  "raw": "Gate delivery ${i} → ${a}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Gathering, still to come: {0#}",
+  "raw": "Gathering, still to come: ${e.missing}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Gave a Neo-Panamax to {0#}",
+  "raw": "Gave a Neo-Panamax to ${z(e)}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Gave {0#} black containers to {0#}",
+  "raw": "Gave ${X.value} black containers to ${z(e)}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Getting ready, fight in {0#}",
+  "raw": "Getting ready, fight in ${s(T)(e.left)}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Give the others at least {0#} minutes to join",
+  "raw": "Give the others at least ${oo.minMin} minutes to join",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Give {0#} a job first",
+  "raw": "Give ${o.name} a job first",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Global war · {0#}",
+  "raw": "Global war · ${e.war.sides}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Global war · {0#} alliances",
+  "raw": "Global war · ${n.length} alliances",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Go to {0#}",
+  "raw": "Go to ${$.value.name}",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "Gold rush bonus: {0#} for place {0#}",
+  "raw": "Gold rush bonus: ${Ed(i)} for place ${r+1}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Gold rush is over: place {0#} gets a {0#} bonus",
+  "raw": "Gold rush is over: place ${r+1} gets a ${Ed(i)} bonus",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Got the {0#} {0#} for inviting {0#}",
+  "raw": "Got the ${i.name} ${a} for inviting ${n}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Group {0#}",
+  "raw": "Group ${t.groups.length+1}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Guests play as Guest {0#}. Pick your own name when you create an account.",
+  "raw": "Guests play as Guest ${I(m).n}. Pick your own name when you create an account.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "HQ buildings to level {0#}",
+  "raw": "HQ buildings to level ${e}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Hand over {0#}",
+  "raw": "Hand over ${o.give}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Harbour master contracts: at that port, one contract for each ship class it owns, seen only by it, paying {0#} more on top of every other bonus.",
+  "raw": "Harbour master contracts: at that port, one contract for each ship class it owns, seen only by it, paying ${q(v.hmPay)} more on top of every other bonus.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Haul jobs unlock at level {0#}",
+  "raw": "Haul jobs unlock at level ${m.haul}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Hauled {0#} {0#} for {0#} — kept {0#} as payment",
+  "raw": "Hauled ${s} ${c} for ${L(e,a.client)} — kept ${d} as payment",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Here in {0#}",
+  "raw": "Here in ${o(h)(e.eta)}",
+  "file": "TerminalInspector-BeKofPlT.js"
+ },
+ {
+  "norm": "Hired {0#}",
+  "raw": "Hired ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Hiring a worker costs {0#}.",
+  "raw": "Hiring a worker costs ${K(j.hireWorker)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Hold this contract for {0#} while you collect the boxes yourself. Pays a {0#} deposit, returned on delivery.",
+  "raw": "Hold this contract for ${s(z).shipName} while you collect the boxes yourself. Pays a ${s(x)(o.deposit)} deposit, returned on delivery.",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "Hold this contract for {0#} while you collect the boxes. Pays a {0#} deposit, returned on delivery.",
+  "raw": "Hold this contract for ${s(z).shipName} while you collect the boxes. Pays a ${s(x)(o.deposit)} deposit, returned on delivery.",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "Holding a contract for {0#}",
+  "raw": "Holding a contract for ${t.port}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "How many {0#} to buy",
+  "raw": "How many ${e.color} to buy",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "How many {0#} to load",
+  "raw": "How many ${t} to load",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "How many {0#} to move",
+  "raw": "How many ${e.c} to move",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "How many {0#} to sell",
+  "raw": "How many ${e.c} to sell",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "If every truck is busy, reserve the job: the next free truck takes it, and it waits up to {0#} past its time.",
+  "raw": "If every truck is busy, reserve the job: the next free truck takes it, and it waits up to ${J(N.jobHoldMin)} past its time.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "In a convoy it brings home up to {0#} black containers.",
+  "raw": "In a convoy it brings home up to ${R.neo.hold} black containers.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "In the middle of the open ocean. Nobody can fight within {0#} km of it, the white circle on the map.",
+  "raw": "In the middle of the open ocean. Nobody can fight within ${Y.safeKm} km of it, the white circle on the map.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "In {0#}",
+  "raw": "In ${Dt(r,n)}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Insurance and wages paid: $${(c+l).toLocaleString(",
+  "raw": "Insurance and wages paid: $${(c+l).toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Insurance is charged once a game day, which is every {0#} real minutes.",
+  "raw": "Insurance is charged once a game day, which is every ${N.dayMin} real minutes.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Insurance · $${s.total.toLocaleString(",
+  "raw": "Insurance · $${s.total.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Invalid custom RegExp for param \"{0#}\" ({0#}): ",
+  "raw": "Invalid custom RegExp for param \"${e}\" (${d}): ",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Invalid path \"{0#}\"",
+  "raw": "Invalid path \"${e}\"",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Invitation from {0#}",
+  "raw": "Invitation from ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Invited {0#} to {0#}",
+  "raw": "Invited ${o.name} to ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Invites and requests stay open for {0#} hours.",
+  "raw": "Invites and requests stay open for ${M.askH} hours.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It adds {0#} to alliance contract pay and {0#} to war points.",
+  "raw": "It adds ${q(T.allyDeal)} to alliance contract pay and ${q(T.allyWar)} to war points.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It carries {0#} containers and {0#} black one. It loads regular ones only at the five alliance bases, from your alliance's depot there.",
+  "raw": "It carries ${R.boxes} containers and ${R.black} black one. It loads regular ones only at the five alliance bases, from your alliance's depot there.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It costs {0#}, double for every reset after that.",
+  "raw": "It costs ${K(L.respec.base)}, double for every reset after that.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It gets {0#} of every contract delivered there: into the alliance fund, or to a company on its own as cash.",
+  "raw": "It gets ${q(v.cut)} of every contract delivered there: into the alliance fund, or to a company on its own as cash.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It holds only {0#} containers and costs {0#} a container every {0#}.",
+  "raw": "It holds only ${N.publicCap} containers and costs ${K(N.storeFee)} a container every ${J(N.tick)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It is back at its alliance base, repairs take {0#} hours.",
+  "raw": "It is back at its alliance base, repairs take ${oo.allyRepairH} hours.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "It keeps its damage and heals {0#} before the next fight, so keep hitting it.",
+  "raw": "It keeps its damage and heals ${q(T.regen)} before the next fight, so keep hitting it.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It makes rare, epic and legendary items {0#} likelier.",
+  "raw": "It makes rare, epic and legendary items ${q(T.luck)} likelier.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It must be more than {0#} km from every port and more than {0#} km from another company's headquarters.",
+  "raw": "It must be more than ${N.hqPortKm} km from every port and more than ${N.hqGapKm} km from another company's headquarters.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It needs at least one cargo ship and 1 to {0#} war ships of the alliance. Up to {0#} Neo-Panamaxes can sail together.",
+  "raw": "It needs at least one cargo ship and 1 to ${X.max} war ships of the alliance. Up to ${X.max} Neo-Panamaxes can sail together.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It needs {0#} workers of the top rank",
+  "raw": "It needs ${S.neo.crew} workers of the top rank",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "It opens at level {0#}, costs {0#} and needs {0#} workers of the top rank.",
+  "raw": "It opens at level ${Z.lvl}, costs ${K(Z.cost)} and needs ${R.neo.crew} workers of the top rank.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It opens at level {0#}: found one for {0#}, or ask to join one.",
+  "raw": "It opens at level ${M.foundLvl}: found one for ${K(M.foundCost)}, or ask to join one.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It starts with {0#} attack and {0#} health. Upgrade both with money as often as you like: +{0#} attack or +{0#} health a level.",
+  "raw": "It starts with ${E.atk} attack and ${E.hp} health. Upgrade both with money as often as you like: +${E.up.atk.per} attack or +${E.up.hp.per} health a level.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "It works from {0#} bases at sea, shared by all alliances.",
+  "raw": "It works from ${Ae.length} bases at sea, shared by all alliances.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "It would arrive {0#} min too late",
+  "raw": "It would arrive ${Math.ceil((a-i.at)/io)} min too late",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Items are common, rare, epic ({0#}%) or legendary ({0#}%). Upgrade them up to +{0#} with money and Megalodon teeth, never past the ship level. Scrapping gives the teeth back.",
+  "raw": "Items are common, rare, epic (${t.chance}%) or legendary (${e.chance}%). Upgrade them up to +${E.itemUp.max} with money and Megalodon teeth, never past the ship level. Scrapping gives the teeth back.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Its trucks drive longer: {0#} minutes more each way for every km, and use more fuel.",
+  "raw": "Its trucks drive longer: ${A.legPerKm} minutes more each way for every km, and use more fuel.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Join our Discord from Settings. The first time pays {0#}.",
+  "raw": "Join our Discord from Settings. The first time pays ${K(Me.reward)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Joined the Discord: $${Oe.reward.toLocaleString(",
+  "raw": "Joined the Discord: $${Oe.reward.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Joined the alliance {0#} [{0#}]",
+  "raw": "Joined the alliance ${t.name} [${t.tag}]",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Joining our Discord from Settings or the profile menu pays {0#} once.",
+  "raw": "Joining our Discord from Settings or the profile menu pays ${K(Me.reward)} once.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Just taken: it can be attacked in {0#}h",
+  "raw": "Just taken: it can be attacked in ${wm(i.shield-o)}h",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "King of the hill: team {0#} won, {0#} for your {0#} containers",
+  "raw": "King of the hill: team ${a} won, ${pd(t)} for your ${i} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Last {0#} days: {0#} wars won ({0#} each), {0#} alliance contracts ({0#}), {0#} containers ({0#}). Now: {0#} territories ({0#}), {0#} Harbour master ports ({0#})",
+  "raw": "Last ${d(W).rank.days} days: ${d(r).a.score.wars} wars won (${d(W).rank.war} each), ${d(r).a.score.deals} alliance contracts (${d(W).rank.deal}), ${d(r).a.score.boxes} containers (${d(W).rank.box}). Now: ${d(r).a.score.lands} territories (${d(W).rank.land}), ${d(r).a.score.ports} Harbour master ports (${d(W).rank.port})",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Learn · 1 point · {0#}",
+  "raw": "Learn · 1 point · ${l(w)(l(ue)(H.value.id))}",
+  "file": "ResearchView-BBnflpp7.js"
+ },
+ {
+  "norm": "Left the alliance {0#}",
+  "raw": "Left the alliance ${n.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Let {0#} go",
+  "raw": "Let ${n.name} go",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Level 1 needs {0#} containers, the same of every colour, and {0#} from the alliance fund. The leader builds it. Before that it makes nothing.",
+  "raw": "Level 1 needs ${e.levels[0].boxes} containers, the same of every colour, and ${V(e.levels[0].cost)} from the alliance fund. The leader builds it. Before that it makes nothing.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Level 2 needs {0#} worker, level 3 needs {0#}, level 4 needs {0#}, and every level far more than the last.",
+  "raw": "Level 2 needs ${b(1)} worker, level 3 needs ${b(2)}, level 4 needs ${b(3)}, and every level far more than the last.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Level {0#} of {0#}",
+  "raw": "Level ${n.level} of ${n.max}",
+  "file": "EvoPips-4rDwYSk1.js"
+ },
+ {
+  "norm": "Level {0#} · makes {0#}${_.off?",
+  "raw": "Level ${_.lvl+1} · makes ${_.color}${_.off?",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Level {0#} → {0#}",
+  "raw": "Level ${t.from} → ${t.to}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Level {0#} → {0#}{0#}",
+  "raw": "Level ${t.from} → ${t.to}${n}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Levels {0#}–{0#}",
+  "raw": "Levels ${l.value+1}–${c.value}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Load {0#} from the depot onto {0#}",
+  "raw": "Load ${e.c} from the depot onto ${I(o).ship.name}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Loaded {0#} aboard",
+  "raw": "Loaded ${t} aboard",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Loading in {0#}",
+  "raw": "Loading in ${d.city}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Loading takes {0#} minutes, safe inside the white circle. Then it sails back to the Black terminal.",
+  "raw": "Loading takes ${X.loadMin} minutes, safe inside the white circle. Then it sails back to the Black terminal.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Loan of {0#} received",
+  "raw": "Loan of ${Ps(Zn.loanAmount)} received",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Log {0#} out on every device?",
+  "raw": "Log ${e.email} out on every device?",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Lost the {0#} tender: {0#} won at {0#}, your bid {0#}",
+  "raw": "Lost the ${i} tender: ${l} won at ${$(a.price)}, your bid ${$(t.price)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Lower {0#} to level {0#}?",
+  "raw": "Lower ${z(e)} to level ${t}?",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Lv {0#} · {0#}/h",
+  "raw": "Lv ${s.lvl+1} · ${xn(s,this.deps.ctx.sim()).toFixed(1)}/h",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Made {0#} the leader of {0#}",
+  "raw": "Made ${e.s.companies[n].name} the leader of ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Make {0#} an admin? They get this dashboard, including every player's email.",
+  "raw": "Make ${e.email} an admin? They get this dashboard, including every player's email.",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Makes ${a.cols.join(",
+  "raw": "Makes ${a.cols.join(",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Makes *{0#}* boxes an hour, all by itself.",
+  "raw": "Makes *${+e.rate.toFixed(1)}* boxes an hour, all by itself.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Makes {0#} · {0#} in the yard",
+  "raw": "Makes ${_.color} · ${_.stock} in the yard",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Material: '{0#}' is not a property of THREE.{0#}.",
+  "raw": "Material: '${t}' is not a property of THREE.${this.type}.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Material: parameter '{0#}' has value of undefined.",
+  "raw": "Material: parameter '${t}' has value of undefined.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Members get +{0#}% contract pay, factory output and truck speed there. The fund gets {0#}% of every contract there and {0#} a factory a day.",
+  "raw": "Members get +${Q(P.payBonus)}% contract pay, factory output and truck speed there. The fund gets ${P.fee*100}% of every contract there and ${V(P.perFactory)} a factory a day.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Members get {0#} more pay for contracts delivered to its port.",
+  "raw": "Members get ${q(I.payBonus)} more pay for contracts delivered to its port.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Members' factories standing in it make {0#} more.",
+  "raw": "Members' factories standing in it make ${q(I.facBoost)} more.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Message sent to {0#}",
+  "raw": "Message sent to ${z(e)}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Missed the {0#} deadline",
+  "raw": "Missed the ${I(e,t.port)} deadline",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Missed the {0#} deadline — deposit of {0#} lost",
+  "raw": "Missed the ${I(e,t.port)} deadline — deposit of ${mf(t.dep)} lost",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Missing required param \"{0#}\"",
+  "raw": "Missing required param \"${a}\"",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Mission {0#} done: {0#}",
+  "raw": "Mission ${r.i+1} done: ${r.title}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "More containers than a {0#} holds, for your bigger hold: pays more",
+  "raw": "More containers than a ${o.cls} holds, for your bigger hold: pays more",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "Move here · {0#}",
+  "raw": "Move here · ${I(Ps)(I(kn).moveCost)}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Move · {0#}",
+  "raw": "Move · ${c(D)(c(U).moveCost)}",
+  "file": "FactoryInspector-Tq8x_gkT.js"
+ },
+ {
+  "norm": "Moved the {0#} factory ({0#} km from the port)",
+  "raw": "Moved the ${e.w.port[n.region].name} factory (${u} km from the port)",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Moved {0#} to {0#}",
+  "raw": "Moved ${r.truckName(n.truck)} to ${a(n.port)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Moving a factory costs {0#}",
+  "raw": "Moving a factory costs ${yv(E.moveCost)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "M{0#} 27 V14 H{0#} L{0#} 20 V27 Z M{0#} 14 V19 H{0#}",
+  "raw": "M${r.value.cab} 27 V14 H${r.value.cab+12} L${r.value.cab+20} 20 V27 Z M${r.value.cab+5} 14 V19 H${r.value.cab+18}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "M{0#} 36 H{0#} M{0#} 34.5 v3 M{0#} 34.5 v3",
+  "raw": "M${r.value.x0} 36 H${r.value.end} M${r.value.x0} 34.5 v3 M${r.value.end} 34.5 v3",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "M{0#} 40.5 H{0#} M{0#} 39 v3 M{0#} 39 v3",
+  "raw": "M${r.value.x0} 40.5 H${r.value.x1} M${r.value.x0} 39 v3 M${r.value.x1} 39 v3",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "M{0#} 9 v16 M{0#} 9 v16 M{0#} 9 v16",
+  "raw": "M${e.x+2+(n-1)*KT+5.5} 9 v16 M${e.x+2+(n-1)*KT+11} 9 v16 M${e.x+2+(n-1)*KT+16.5} 9 v16",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "M{0#} {0#} H{0#}",
+  "raw": "M${r.value.x0+2} ${r.value.deck+3.5} H${r.value.x1-4}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "M{0#} {0#} V{0#} H{0#} V{0#}",
+  "raw": "M${r.value.bx} ${r.value.deck} V${r.value.deck-r.value.bh} H${r.value.bx+r.value.bw} V${r.value.deck}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "M{0#} {0#} h1.8",
+  "raw": "M${e-.9} ${r.value.top+(r.value.deck-r.value.top)/2} h1.8",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "M{0#} {0#} v-4",
+  "raw": "M${r.value.bx+r.value.bw/2} ${r.value.deck-r.value.bh} v-4",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Needs a {0#} or bigger",
+  "raw": "Needs a ${U(e.cls)} or bigger",
+  "file": "TendersView-nb_yu61_.js"
+ },
+ {
+  "norm": "Needs company level {0#}",
+  "raw": "Needs company level ${e.lvl}",
+  "file": "HqInspector-DGhMh-n6.js"
+ },
+ {
+  "norm": "Needs {0#} Megalodon teeth",
+  "raw": "Needs ${l} Megalodon teeth",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Needs {0#} alliance black containers",
+  "raw": "Needs ${C.ally.black} alliance black containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Needs {0#} black containers",
+  "raw": "Needs ${i.black} black containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Neo-Panamax · ${e.companies[t.owner]?.name??",
+  "raw": "Neo-Panamax · ${e.companies[t.owner]?.name??",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Neo-Panamax: load up to {0#} regular containers in a port, before it sails to the Black terminal. In the convoy it brings them to the base.",
+  "raw": "Neo-Panamax: load up to ${Z.cap} regular containers in a port, before it sails to the Black terminal. In the convoy it brings them to the base.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Neo-Panamaxes waiting here: {0#}",
+  "raw": "Neo-Panamaxes waiting here: ${n}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Neo-Panamaxes {0#} · war ships {0#}",
+  "raw": "Neo-Panamaxes ${e.neos} · war ships ${e.war}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "New alliance contract: {0#} containers to {0#}. Bring them to {0#}",
+  "raw": "New alliance contract: ${o} containers to ${I(e,i)}. Bring them to ${El(e,c)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "New convoy: {0#} looks for escorts. Join in the Alliance tab",
+  "raw": "New convoy: ${p} looks for escorts. Join in the Alliance tab",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "New message from the Idle Containers team: {0#}",
+  "raw": "New message from the Idle Containers team: ${n.slice(0,60)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "New message from {0#}: {0#}",
+  "raw": "New message from ${c.fromName}: ${a}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "New {0#} bought: it's docked in {0#}",
+  "raw": "New ${e.model} bought: it's docked in ${e.city}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "New {0#} delivered",
+  "raw": "New ${E[e].name.toLowerCase()} delivered",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "New {0#} in {0#} — it needs a driver (HQ › Crew)",
+  "raw": "New ${u.name.toLowerCase()} in ${e.w.port[n].name} — it needs a driver (HQ › Crew)",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Next in {0#}",
+  "raw": "Next in ${N(Math.max(0,e-w.value)/6e4)}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "No {0#} containers aboard",
+  "raw": "No ${I(r).team} containers aboard",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "No {0#} in storage here",
+  "raw": "No ${o.color} in storage here",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "No {0#} in your storage here",
+  "raw": "No ${o.color} in your storage here",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Nobody sank: you fought {0#}",
+  "raw": "Nobody sank: you fought ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Not enough cash for fuel ($${Math.round(f.fuel).toLocaleString(",
+  "raw": "Not enough cash for fuel ($${Math.round(f.fuel).toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Not enough cash for fuel ($${Math.round(u.fuel).toLocaleString(",
+  "raw": "Not enough cash for fuel ($${Math.round(u.fuel).toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Not enough cash for fuel ({0#})",
+  "raw": "Not enough cash for fuel (${Math.round(i)})",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Not enough cash to repair {0#}",
+  "raw": "Not enough cash to repair ${t.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Now and then a local shipyard sells one new ship {0#} to {0#} below list price for {0#} to {0#} hours.",
+  "raw": "Now and then a local shipyard sells one new ship ${q(z.off[0])} to ${q(z.off[1])} below list price for ${z.hours[0]} to ${z.hours[1]} hours.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "On a sale order · {0#}",
+  "raw": "On a sale order · ${w(n.sale)}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Once a day a port asks the alliance for containers, filling the whole ship, with {0#} hours to do it.",
+  "raw": "Once a day a port asks the alliance for containers, filling the whole ship, with ${M.deal.hours} hours to do it.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Once all ships are there, the convoy sails to the base, loads for {0#} minutes and comes back. A Neo-Panamax carries {0#} black containers, the alliance ship {0#}.",
+  "raw": "Once all ships are there, the convoy sails to the base, loads for ${t.loadMin} minutes and comes back. A Neo-Panamax carries ${F.neo.hold} black containers, the alliance ship ${t.allyHold}.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Once {0#} containers are there, the leader builds it for {0#} from the alliance fund. Before that it makes nothing.",
+  "raw": "Once ${Y.levels[0].boxes} containers are there, the leader builds it for ${K(Y.levels[0].cost)} from the alliance fund. Before that it makes nothing.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "One doubling is forgiven every {0#} days.",
+  "raw": "One doubling is forgiven every ${L.respec.coolDays} days.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "One fight takes at most {0#} of a boss’s health, so no boss falls in one fight.",
+  "raw": "One fight takes at most ${q(T.maxShare)} of a boss’s health, so no boss falls in one fight.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "One way, it waits at the base · fuel {0#}",
+  "raw": "One way, it waits at the base · fuel ${d(L)(e.fuel)}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Only a convoy brings them home: your Neo-Panamax (level {0#}) or the alliance ship, with 1 to {0#} war ships. Fill the Neo-Panamax with regular containers in a port first: they upgrade the base.",
+  "raw": "Only a convoy brings them home: your Neo-Panamax (level ${n.lvl}) or the alliance ship, with 1 to ${t.max} war ships. Fill the Neo-Panamax with regular containers in a port first: they upgrade the base.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Only a {0#} sails in convoys",
+  "raw": "Only a ${h.neo.name} sails in convoys",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Only companies with a {0#} or bigger can bid",
+  "raw": "Only companies with a ${h[c.cls].name} or bigger can bid",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Only contracts that need {0#}",
+  "raw": "Only contracts that need ${e}",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "Only the clock in the top bar runs faster: one game day is {0#} real minutes.",
+  "raw": "Only the clock in the top bar runs faster: one game day is ${N.dayMin} real minutes.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Only war ships, Neo-Panamaxes and the alliance ship sail out there. A war ship takes {0#} regular containers, a Neo-Panamax {0#} and the alliance ship its whole hold, both in a convoy.",
+  "raw": "Only war ships, Neo-Panamaxes and the alliance ship sail out there. A war ship takes ${F.boxes} regular containers, a Neo-Panamax ${n.cap} and the alliance ship its whole hold, both in a convoy.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Only {0#} left",
+  "raw": "Only ${o.n} left",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Open sea base set to level {0#}",
+  "raw": "Open sea base set to level ${Z.value}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Open the War dock at level {0#} and join an alliance. Members without a War dock get no black containers.",
+  "raw": "Open the War dock at level ${T.unlock} and join an alliance. Members without a War dock get no black containers.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Open {0#}",
+  "raw": "Open ${d.kind}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Opened a Christmas present: {0#}",
+  "raw": "Opened a Christmas present: ${n_(c)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Opened a depot in {0#}",
+  "raw": "Opened a depot in ${e.w.port[o.port].name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Opened a factory in {0#}",
+  "raw": "Opened a factory in ${e.w.port[o.port].name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Opened a factory {0#} km inland from {0#}",
+  "raw": "Opened a factory ${m} km inland from ${e.w.port[o.port].name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Opened {0#} golden containers",
+  "raw": "Opened ${a} golden containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Opened {0#} golden containers and scrapped {0#} weaker common items to make room",
+  "raw": "Opened ${a} golden containers and scrapped ${o} weaker common items to make room",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Opens at level {0#}",
+  "raw": "Opens at level ${O.unlock}",
+  "file": "HqView-DMH5-dVu.js"
+ },
+ {
+  "norm": "Out buffer length is incorrect, got {0#} and expected {0#}",
+  "raw": "Out buffer length is incorrect, got ${t.length} and expected ${n}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "PIXI Pipeline ({0#})",
+  "raw": "PIXI Pipeline (${t.name})",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Path must be a string. Received {0#}",
+  "raw": "Path must be a string. Received ${JSON.stringify(e)}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Per rank: {0#}",
+  "raw": "Per rank: ${l(k)(H.value.what,H.value.v)}",
+  "file": "ResearchView-BBnflpp7.js"
+ },
+ {
+  "norm": "Pick & bring {0#}",
+  "raw": "Pick & bring ${u(G).boxes}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "PixiJS {0#} - {0#} - http://www.pixijs.com/",
+  "raw": "PixiJS ${j} - ${e} - http://www.pixijs.com/",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "norm": "Place {0#} in the Gold rush",
+  "raw": "Place ${r+1} in the Gold rush",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Plan it at most {0#}h ahead",
+  "raw": "Plan it at most ${oo.maxH}h ahead",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Planned a convoy for {0#}",
+  "raw": "Planned a convoy for ${p}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Port code {0#}",
+  "raw": "Port code ${e.code}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Port of {0#}",
+  "raw": "Port of ${r}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Port traders buy cheap containers by themselves, up to {0#} each.",
+  "raw": "Port traders buy cheap containers by themselves, up to ${K(N.npcMax)} each.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Ports post haul jobs for your trucks. A job pays {0#}–{0#} a box. Haul jobs open at level {0#}.",
+  "raw": "Ports post haul jobs for your trucks. A job pays ${V(e)}–${V(t)} a box. Haul jobs open at level ${k.haul}.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Posted a buy order: {0#} {0#} in {0#} at {0#} each",
+  "raw": "Posted a buy order: ${n.qty} ${n.color} in ${a(n.port)} at ${q_(n.price)} each",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Posted a sale order for ${s.name??",
+  "raw": "Posted a sale order for ${s.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Posted a sale order: {0#} at {0#} each",
+  "raw": "Posted a sale order: ${mv(n)} at ${pv(a)} each",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Posted a sale order: {0#} {0#} in {0#} at {0#} each",
+  "raw": "Posted a sale order: ${n.qty} ${n.color} in ${a(n.port)} at ${q_(n.price)} each",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Preload exceeded timeout of {0#}ms",
+  "raw": "Preload exceeded timeout of ${t.preloadTimeoutMs}ms",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Press *Load {0#}*. Both boxes go aboard.",
+  "raw": "Press *Load ${e.color}*. Both boxes go aboard.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Private buyers take orders priced at up to {0#} times the dealer price.",
+  "raw": "Private buyers take orders priced at up to ${N.usedBuyerMarkup} times the dealer price.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Production stops when the yard is full, or when you have less than {0#}.",
+  "raw": "Production stops when the yard is full, or when you have less than ${K(N.prodCost+N.prodReserve)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Production · {0#}",
+  "raw": "Production · ${Mg(e,r)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Profile: {0#}",
+  "raw": "Profile: ${I(t).name}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Provided param \"{0#}\" is an array but it is not repeatable (* or + modifiers)",
+  "raw": "Provided param \"${a}\" is an array but it is not repeatable (* or + modifiers)",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Pull down · {0#}",
+  "raw": "Pull down · ${c(D)(c(U).destroyCost)}",
+  "file": "FactoryInspector-Tq8x_gkT.js"
+ },
+ {
+  "norm": "Pull this factory down for {0#}? Its boxes are lost. You can build another one anywhere.",
+  "raw": "Pull this factory down for ${D(U.destroyCost)}? Its boxes are lost. You can build another one anywhere.",
+  "file": "FactoryInspector-Tq8x_gkT.js"
+ },
+ {
+  "norm": "Pulled down the {0#} factory",
+  "raw": "Pulled down the ${e.w.port[n.region].name} factory",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Pulling a factory down costs {0#}",
+  "raw": "Pulling a factory down costs ${yv(E.destroyCost)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Pulling it down costs {0#}. Then you can build a new one at any port, and so choose another colour.",
+  "raw": "Pulling it down costs ${K(A.destroyCost)}. Then you can build a new one at any port, and so choose another colour.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Rally call: a banner at the top of every member's screen for {0#} hours, with a button to the right page. A new one can be sent {0#} minutes after the last.",
+  "raw": "Rally call: a banner at the top of every member's screen for ${M.board.rallyH} hours, with a button to the right page. A new one can be sent ${M.board.rallyGapMin} minutes after the last.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Rally call: {0#}",
+  "raw": "Rally call: ${s}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Re: {0#}",
+  "raw": "Re: ${e.subject}",
+  "file": "InboxView-5scQNOk1.js"
+ },
+ {
+  "norm": "Reached company level {0#}",
+  "raw": "Reached company level ${a}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Remove admin from {0#}?",
+  "raw": "Remove admin from ${e.email}?",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Removed {0#} from {0#}",
+  "raw": "Removed ${o} from ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Rename {0#}",
+  "raw": "Rename ${d.kind}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Renamed to {0#}",
+  "raw": "Renamed to ${I.value.name}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Renamed {0#} to {0#}",
+  "raw": "Renamed ${r.shipName(n.ship)} to ${s(n.ship)?.name??n.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Render bundle ${e?.label??",
+  "raw": "Render bundle ${e?.label??",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Rented space · {0#}",
+  "raw": "Rented space · ${e.w.port[r.port].name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Rented {0#} depot slots in {0#} from ${i.companies[n.owner]?.name??",
+  "raw": "Rented ${n.slots} depot slots in ${a(n.port)} from ${i.companies[n.owner]?.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Renting unlocks at level {0#}",
+  "raw": "Renting unlocks at level ${m.rent}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Repair all · {0#}",
+  "raw": "Repair all · ${f(w)(f(F).repairAll)}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Repair for {0#}",
+  "raw": "Repair for ${f(w)(d.repair)}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Repaired the docked fleet for {0#}",
+  "raw": "Repaired the docked fleet for ${q_(o)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Repaired {0#} for {0#}",
+  "raw": "Repaired ${r.shipName(n.ship)} for ${q_(o)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Researched {0#}",
+  "raw": "Researched ${l.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Researched {0#} (rank {0#} of {0#})",
+  "raw": "Researched ${l.name} (rank ${c} of ${l.ranks})",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Reserve pays a deposit of {0#}, which comes back when you deliver.",
+  "raw": "Reserve pays a deposit of ${q(N.depositPct)}, which comes back when you deliver.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Reserved a contract to {0#} for {0#}",
+  "raw": "Reserved a contract to ${e.w.port[a.port].name} for ${n.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Reserved {0#} contract for {0#} — deposit {0#}, deliver within {0#}h",
+  "raw": "Reserved ${I(e,n.port)} contract for ${t.name} — deposit ${mf(i)}, deliver within ${a.toFixed(1)}h",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sail to {0#}",
+  "raw": "Sail to ${i(a).on.portName}",
+  "file": "EventView-BQElJrhC.js"
+ },
+ {
+  "norm": "Sail to {0#} first",
+  "raw": "Sail to ${I(e,a.port)} first",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sail with {0#}",
+  "raw": "Sail with ${o.give}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Sail · {0#}",
+  "raw": "Sail · ${i(_)(e.min)}",
+  "file": "EventView-BQElJrhC.js"
+ },
+ {
+  "norm": "Sailing to deliver a contract in {0#}",
+  "raw": "Sailing to deliver a contract in ${t.port}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Sailing to the {0#} alliance base",
+  "raw": "Sailing to the ${j[e.mine.bound].name} alliance base",
+  "file": "OceanInspector-D4HrBBd8.js"
+ },
+ {
+  "norm": "Sailing to {0#} to deliver",
+  "raw": "Sailing to ${V.value.run.portName} to deliver",
+  "file": "TendersView-nb_yu61_.js"
+ },
+ {
+  "norm": "Sale confirmed: {0#} {0#} in {0#}",
+  "raw": "Sale confirmed: ${e} ${i} in ${r}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sale order posted at {0#}",
+  "raw": "Sale order posted at ${w(Bi(e))}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Sank the war ship of {0#}",
+  "raw": "Sank the war ship of ${a}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Scrapped ${r.itemName??",
+  "raw": "Scrapped ${r.itemName??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sell {0#}",
+  "raw": "Sell ${t.fit}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Sell {0#} for {0#}",
+  "raw": "Sell ${N.value} for ${i(v)(N.value*M.value)}",
+  "file": "BlackStore-CZJadIBG.js"
+ },
+ {
+  "norm": "Sell {0#} {0#} to the port",
+  "raw": "Sell ${f(e.c,e.have)} ${e.c} to the port",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Sells ${o.sells.join(",
+  "raw": "Sells ${o.sells.join(",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "Send your invite link from Settings. When a new player who joined with it reaches level {0#}, you get a free {0#}.",
+  "raw": "Send your invite link from Settings. When a new player who joined with it reaches level ${we.lvl}, you get a free ${x[we.cls].name}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Send {0#} to {0#} · fuel {0#}",
+  "raw": "Send ${H.value.ship.name} to ${H.value.ports[e]} · fuel ${D(H.value.trips[e].fuel)}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Sent a message to ${i.companies[n.to]?.name??",
+  "raw": "Sent a message to ${i.companies[n.to]?.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sent a sealed bid of {0#} on the {0#} tender",
+  "raw": "Sent a sealed bid of ${$(a)} on the ${u} tender",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sent the alliance ship to the ${Te[n.base]?.name??",
+  "raw": "Sent the alliance ship to the ${Te[n.base]?.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sent {0#} to the King of the hill island",
+  "raw": "Sent ${r.shipName(n.ship)} to the King of the hill island",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sent {0#} to the alliance base",
+  "raw": "Sent ${r.shipName(n.ship)} to the alliance base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Set auto-repair under {0#}% hull",
+  "raw": "Set auto-repair under ${n.pct}% hull",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Ship level {0#}",
+  "raw": "Ship level ${i(x).ship.lvl}",
+  "file": "EvolvePanel-n-wRGFmg.js"
+ },
+ {
+  "norm": "Ships aren't upgraded — you buy better ones. New ships are delivered to {0#}. Selling returns half the price.",
+  "raw": "Ships aren't upgraded — you buy better ones. New ships are delivered to ${i($).home}. Selling returns half the price.",
+  "file": "FleetPanel-C8ut6LHc.js"
+ },
+ {
+  "norm": "Show this to every player?\\n\\n{0#}",
+  "raw": "Show this to every player?\\n\\n${Q.value}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Size {0#} of {0#} · holds {0#} containers",
+  "raw": "Size ${o.lvl+1} of ${Qn.ship.cap.length} · holds ${l} containers",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Sold ${n.name??",
+  "raw": "Sold ${n.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sold ${n.qty??",
+  "raw": "Sold ${n.qty??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sold ${r.order?.color??",
+  "raw": "Sold ${r.order?.color??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sold {0#}",
+  "raw": "Sold ${e.name}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "Sold {0#} to the dealer for $${si(n).toLocaleString(",
+  "raw": "Sold ${n.name} to the dealer for $${si(n).toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sold {0#} to {0#} for {0#}",
+  "raw": "Sold ${mv(a)} to ${L(e,t)} for ${pv(c)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Sold {0#} {0#} to the port",
+  "raw": "Sold ${i} ${e} to the port",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Sold: your {0#}",
+  "raw": "Sold: your ${r}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Starts in {0#}",
+  "raw": "Starts in ${d(N)(e.war.startIn)}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Station this truck at your {0#} factory",
+  "raw": "Station this truck at your ${e.port} factory",
+  "file": "TruckMove-Ch-lQzZK.js"
+ },
+ {
+  "norm": "Still needs {0#}",
+  "raw": "Still needs ${u(W).short}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "Sure? Leave {0#}",
+  "raw": "Sure? Leave ${t.name}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "THREE.TextureUtils: Unknown texture type {0#}.",
+  "raw": "THREE.TextureUtils: Unknown texture type ${e}.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Tag colour: {0#}",
+  "raw": "Tag colour: ${e.name}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Take sends a free truck with a driver. All busy? Reserve the job: the next free truck takes it, held up to {0#} past its time.",
+  "raw": "Take sends a free truck with a driver. All busy? Reserve the job: the next free truck takes it, held up to ${$(N.jobHoldMin)} past its time.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Take {0#} from {0#}?",
+  "raw": "Take ${D(n)} from ${z(e)}?",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "Team {0#} won King of the hill: you get {0#} for your {0#} containers",
+  "raw": "Team ${a} won King of the hill: you get ${pd(t)} for your ${i} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Tenders open at level {0#}",
+  "raw": "Tenders open at level ${E.unlock}",
+  "file": "TendersView-nb_yu61_.js"
+ },
+ {
+  "norm": "Tenders open at level {0#}. You need a ship of that class or bigger, and you run one tender at a time.",
+  "raw": "Tenders open at level ${O.unlock}. You need a ship of that class or bigger, and you run one tender at a time.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Tenders stay open for {0#} to {0#}.",
+  "raw": "Tenders stay open for ${J(E.open[0])} to ${J(E.open[1])}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Territory payday: {0#} into the alliance fund for {0#} factories",
+  "raw": "Territory payday: ${Kd(n.amt)} into the alliance fund for ${n.n} factories",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Territory payday: {0#} into the fund",
+  "raw": "Territory payday: ${Kd(n.amt)} into the fund",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Texture.setValues(): parameter '{0#}' has value of undefined.",
+  "raw": "Texture.setValues(): parameter '${t}' has value of undefined.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Texture.setValues(): property '{0#}' does not exist.",
+  "raw": "Texture.setValues(): property '${t}' does not exist.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "TexturePool: {0#}x{0#} is larger than the {0#}px pool key limit, textures of this size may be pooled together",
+  "raw": "TexturePool: ${e}x${t} is larger than the ${Gt}px pool key limit, textures of this size may be pooled together",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "Thanks for joining the Discord: $${Oe.reward.toLocaleString(",
+  "raw": "Thanks for joining the Discord: $${Oe.reward.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "That ship needs no captain and sells for its full price. You can get {0#} this way.",
+  "raw": "That ship needs no captain and sells for its full price. You can get ${we.max} this way.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The Academy opens at company level {0#}.",
+  "raw": "The Academy opens at company level ${P.unlock}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The Academy opens at level {0#}",
+  "raw": "The Academy opens at level ${y.unlock}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The Crew building decides how many workers you can have, from {0#} to {0#} beds.",
+  "raw": "The Crew building decides how many workers you can have, from ${j.crewBeds[0]} to ${j.crewBeds[j.crewBeds.length-1]} beds.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The Dispatch Office has been removed from the game: the Academy will stand on that plot. Your building has been taken down, and the $${i.toLocaleString(",
+  "raw": "The Dispatch Office has been removed from the game: the Academy will stand on that plot. Your building has been taken down, and the $${i.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The Fights tab keeps your last {0#} fights, at sea and against the bosses. Watch any of them again, also those that happened while you were away.",
+  "raw": "The Fights tab keeps your last ${me.fights} fights, at sea and against the bosses. Watch any of them again, also those that happened while you were away.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The Fleet, Logistics, Crew, Legal and Idle buildings, the Academy and the Research lab evolve at level {0#}. They turn black and get {0#} black levels, paid with black containers and money.",
+  "raw": "The Fleet, Logistics, Crew, Legal and Idle buildings, the Academy and the Research lab evolve at level ${j.maxLevel}. They turn black and get ${F.black.length} black levels, paid with black containers and money.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The Gold rush moved to {0#}: {0#} containers pay {0#}× now",
+  "raw": "The Gold rush moved to ${I(e,t.port)}: ${t.color} containers pay ${O.start}× now",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The Logistics building, missions and other bonuses cut it, by {0#} at most.",
+  "raw": "The Logistics building, missions and other bonuses cut it, by ${q(N.fuelCutMax)} at most.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The Neo-Panamax of {0#} is out of the convoy: {0#}",
+  "raw": "The Neo-Panamax of ${L(e,n.owner)} is out of the convoy: ${r}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The Research lab opens at level {0#}",
+  "raw": "The Research lab opens at level ${b.unlock}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The War dock holds your war ship. It opens at company level {0#} for {0#}.",
+  "raw": "The War dock holds your war ship. It opens at company level ${T.unlock} for ${K(T.price)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The War dock opens at level {0#}",
+  "raw": "The War dock opens at level ${x.unlock}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance contract to {0#} ran out with nothing aboard",
+  "raw": "The alliance contract to ${I(e,o.port)} ran out with nothing aboard",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance contract to {0#} was called off for the war",
+  "raw": "The alliance contract to ${I(e,o.port)} was called off for the war",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance ship delivered {0#} containers in {0#}: {0#} into the fund",
+  "raw": "The alliance ship delivered ${a} containers in ${i}: ${Eh(c)} into the fund",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance ship delivered {0#} of your containers in {0#} for {0#}",
+  "raw": "The alliance ship delivered ${n} of your containers in ${i} for ${gl(r)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance ship delivered {0#} war containers in {0#}: {0#} points against {0#}",
+  "raw": "The alliance ship delivered ${i} war containers in ${I(e,n.port)}: ${n.got[t.id]} points against ${n.got[Dm(n,t.id)]??0}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance ship is already at {0#}",
+  "raw": "The alliance ship is already at ${El(e,n)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance ship is already heading to {0#}",
+  "raw": "The alliance ship is already heading to ${El(e,n)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance ship is now level {0#}: {0#} containers",
+  "raw": "The alliance ship is now level ${a.lvl+1}: ${bl(a)} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance ship now works for the war over {0#}",
+  "raw": "The alliance ship now works for the war over ${Tm(e,s)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance ship returns to its base and is repaired for {0#}h.",
+  "raw": "The alliance ship returns to its base and is repaired for ${X.allyRepairH}h.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The alliance ship sails to {0#}",
+  "raw": "The alliance ship sails to ${El(e,n)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The alliance ship sails to {0#} with {0#} war containers",
+  "raw": "The alliance ship sails to ${I(e,n.port)} with ${B(Yl(t,n))} war containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The bank lends {0#}. {0#}% of your income pays back {0#}.",
+  "raw": "The bank lends ${I(Ps)(I(Zn).loanAmount)}. ${Math.round(I(Zn).loanRepayCut*100)}% of your income pays back ${I(Ps)(I(f))}.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "The bank lent you ${0#}. {0#}% of your income pays back ${0#}.",
+  "raw": "The bank lent you $${a.loanAmount}. ${Math.round(a.loanRepayCut*100)}% of your income pays back $${i}.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The bank only lends when your cash is below ${0#}",
+  "raw": "The bank only lends when your cash is below $${a.loanTrigger}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The bounty stops growing at level {0#}.",
+  "raw": "The bounty stops growing at level ${T.payCap}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The client offers {0#} times what a contract pays, and companies compete for it with lower bids.",
+  "raw": "The client offers ${E.premium} times what a contract pays, and companies compete for it with lower bids.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The client pays at most {0#}",
+  "raw": "The client pays at most ${$(c.base)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy brought {0#} containers to the open sea base",
+  "raw": "The convoy brought ${o} containers to the open sea base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy left without {0#}: it was not at the Black terminal yet",
+  "raw": "The convoy left without ${t.name}: it was not at the Black terminal yet",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy of {0#} is home. Black containers: {0#}",
+  "raw": "The convoy of ${i} is home. Black containers: ${t.n}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy of {0#} is loading at the open sea base",
+  "raw": "The convoy of ${i} is loading at the open sea base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy of {0#} left the Black terminal. War ships: {0#}",
+  "raw": "The convoy of ${u} left the Black terminal. War ships: ${l.ships.length}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy of {0#} sails home. Black containers: {0#}",
+  "raw": "The convoy of ${i} sails home. Black containers: ${r.n}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy of {0#} sank your war ship",
+  "raw": "The convoy of ${u} sank your war ship",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy of {0#} sank {0#}, who attacked it",
+  "raw": "The convoy of ${i} sank ${a.name}, who attacked it",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy of {0#} was called off: {0#}",
+  "raw": "The convoy of ${i} was called off: ${r}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy of {0#})} was called off",
+  "raw": "The convoy of ${mo(e,{...o,ally:a.id})} was called off",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The convoy waits at the Black terminal for ships on their way: {0#}",
+  "raw": "The convoy waits at the Black terminal for ships on their way: ${a.missing}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The count halves every {0#}, so it follows what players do now.",
+  "raw": "The count halves every ${J(Oe.halfLifeMin)}, so it follows what players do now.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The departure is {0#} minutes to {0#} hours ahead, and never before the first cargo ship can be at the Black terminal.",
+  "raw": "The departure is ${X.minMin} minutes to ${X.maxH} hours ahead, and never before the first cargo ship can be at the Black terminal.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The event in {0#} is over",
+  "raw": "The event in ${I(e,n.port)} is over",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The extra price halves every {0#}.",
+  "raw": "The extra price halves every ${J(N.supplyCoolMin)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The first costs {0#}, and each one a little more.",
+  "raw": "The first costs ${K(T.up.atk.cost)}, and each one a little more.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The fund gets {0#} a point for a win and {0#} a point for a loss.",
+  "raw": "The fund gets ${K(w.fundWin)} a point for a win and ${K(w.fundLose)} a point for a loss.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The fund gets {0#} of every contract delivered to its port, whoever delivers it.",
+  "raw": "The fund gets ${q(I.fee)} of every contract delivered to its port, whoever delivers it.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The fund gets {0#} of that pay when the ship was filled in time, and {0#} when it was not.",
+  "raw": "The fund gets ${q(M.deal.fundHit)} of that pay when the ship was filled in time, and ${q(M.deal.fundMiss)} when it was not.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The fund needs {0#}",
+  "raw": "The fund needs ${Vc(r.cost)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The further inland, the more it makes: up to +{0#} at {0#} km.",
+  "raw": "The further inland, the more it makes: up to +${q(A.maxBoost)} at ${A.maxKm} km.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The index {0#} supplied is out of bounds {0#}",
+  "raw": "The index ${t} supplied is out of bounds ${this.children.length}",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "The lab gives {0#} points in all, spread over its {0#} levels: {0#} of every rank in the three trees.",
+  "raw": "The lab gives ${xe(L.maxLevel)} points in all, spread over its ${L.maxLevel} levels: ${q(L.share)} of every rank in the three trees.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The lowest bid allowed is {0#}",
+  "raw": "The lowest bid allowed is ${$(qu(c))}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The lowest price is {0#}.",
+  "raw": "The lowest price is ${K(N.minPrice)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The most, and at least {0#}, is that port's Harbour master.",
+  "raw": "The most, and at least ${v.min}, is that port's Harbour master.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The next Academy level needs company level {0#}",
+  "raw": "The next Academy level needs company level ${nr(o+1)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The next Research lab level needs company level {0#}",
+  "raw": "The next Research lab level needs company level ${zg(o+1)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The port pays this per {0#} box",
+  "raw": "The port pays this per ${e.c} box",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "The price starts at {0#} times the event pay and never goes below {0#} times.",
+  "raw": "The price starts at ${k.start} times the event pay and never goes below ${k.floor} times.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The wage is {0#} plus {0#} for every company level.",
+  "raw": "The wage is ${K(N.wageBase)} plus ${K(N.wagePerLvl)} for every company level.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The war for {0#} ended without a winner",
+  "raw": "The war for ${Tm(e,t)} ended without a winner",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The war for {0#} has started: {0#}h to deliver to {0#}",
+  "raw": "The war for ${Tm(e,n)} has started: ${w.fightH}h to deliver to ${I(e,n.port)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The war ship evolves at ship level {0#}: more attack and health, and {0#} black levels after it.",
+  "raw": "The war ship evolves at ship level ${F.ship.lvl}: more attack and health, and ${F.black.length} black levels after it.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The war ship left with {0#}",
+  "raw": "The war ship left with ${u}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The war ship of {0#} is out of the convoy: {0#}",
+  "raw": "The war ship of ${L(e,r)} is out of the convoy: ${a}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The war ship starts with {0#} attack and {0#} health.",
+  "raw": "The war ship starts with ${T.atk} attack and ${T.hp} health.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The winner leaves {0#}% of the price. It comes back on delivery, and is lost if you're late.",
+  "raw": "The winner leaves ${Q(O.deposit)}% of the price. It comes back on delivery, and is lost if you're late.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "The winner pays a deposit of {0#} of the price.",
+  "raw": "The winner pays a deposit of ${q(E.deposit)} of the price.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The yard holds {0#} containers, plus {0#} for every level.",
+  "raw": "The yard holds ${N.facCap} containers, plus ${N.facCapPerLvl} for every level.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The {0#} can be fought once a day: pick a later time",
+  "raw": "The ${x.allyBoss.name} can be fought once a day: pick a later time",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The {0#} deposit isn't there",
+  "raw": "The ${b(k(q.value))} deposit isn't there",
+  "file": "TendersView-nb_yu61_.js"
+ },
+ {
+  "norm": "The {0#} event reached its target",
+  "raw": "The ${i} event reached its target",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The {0#} got away",
+  "raw": "The ${c.name} got away",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The {0#} paid a $${i.toLocaleString(",
+  "raw": "The ${x.boss.name} paid a $${i.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The {0#} tender is done: {0#} boxes delivered, the {0#} deposit is back",
+  "raw": "The ${i} tender is done: ${Ku(r)} boxes delivered, the ${$(r.won.dep)} deposit is back",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The {0#} tender ran out of time (deposit {0#} lost)",
+  "raw": "The ${I(e,r.port)} tender ran out of time (deposit ${$(r.won.dep)} lost)",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The {0#} tender ran out of time: the {0#} deposit is lost",
+  "raw": "The ${I(e,r.port)} tender ran out of time: the ${$(r.won.dep)} deposit is lost",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The {0#} tender went to {0#} at {0#}. Your bid of {0#} came #{0#} of {0#}",
+  "raw": "The ${i} tender went to ${l} at ${$(a.price)}. Your bid of ${$(t.price)} came #${n+1} of ${r.length}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The {0#} unlocks at level {0#}",
+  "raw": "The ${s.name} unlocks at level ${s.lvl}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "The {0#} wears half as fast.",
+  "raw": "The ${x.panamax.name} wears half as fast.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "The {0#} {0#} got away with {0#} health left",
+  "raw": "The ${x.boss.name} ${a+1} got away with ${l.left} health left",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Their trucks there drive {0#} faster and earn {0#} more on haul jobs.",
+  "raw": "Their trucks there drive ${q(I.truckSpeed)} faster and earn ${q(I.haulBonus)} more on haul jobs.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "There and back, {0#} fuel",
+  "raw": "There and back, ${I(Ps)(n.trip.fuel)} fuel",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "They sink in {0#}",
+  "raw": "They sink in ${Ct(Math.max(0,l.until-Date.now())/6e4)}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "This one needs *2 {0#}* you don't make. Click the *boxes* to buy them.",
+  "raw": "This one needs *2 ${e.buyColor}* you don't make. Click the *boxes* to buy them.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "This ship has no {0#} containers (your team's colour)",
+  "raw": "This ship has no ${s} containers (your team's colour)",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "This ship has no {0#} containers to sell",
+  "raw": "This ship has no ${a.color} containers to sell",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Time away under {0#} minutes pays nothing.",
+  "raw": "Time away under ${N.awayMin} minutes pays nothing.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Time is up: the alliance ship sails to {0#} with {0#} of {0#} containers",
+  "raw": "Time is up: the alliance ship sails to ${i} with ${xl(t.ship)} of ${n.target} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Too close to the headquarters of {0#}",
+  "raw": "Too close to the headquarters of ${e.s.companies[t].name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Too close to the port of {0#}",
+  "raw": "Too close to the port of ${t.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Too far from {0#}: at most {0#} km",
+  "raw": "Too far from ${i.name}: at most ${E.maxKm} km",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Took an emergency loan of ${0#}",
+  "raw": "Took an emergency loan of $${a.loanAmount}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Took {0#} floating containers",
+  "raw": "Took ${a.n+a.b} floating containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Truck {0#}",
+  "raw": "Truck ${i.id}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Truck · {0#}",
+  "raw": "Truck · ${s?.name}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Two ships run twice the contracts. Save *{0#}* for a ship and its captain.",
+  "raw": "Two ships run twice the contracts. Save *${xc(e.goal)}* for a ship and its captain.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Unable to convert color {0#}",
+  "raw": "Unable to convert color ${t}",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "Unable to determine texture byte length for {0#} format.",
+  "raw": "Unable to determine texture byte length for ${n} format.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Unable to preload CSS for {0#}",
+  "raw": "Unable to preload CSS for ${r}",
+  "file": "i18n-C6WwWIj4.js"
+ },
+ {
+  "norm": "Unfinished custom RegExp for param \"{0#}\"",
+  "raw": "Unfinished custom RegExp for param \"${l}\"",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Uniform type {0#} is not supported. Supported uniform types are: ${ne.join(",
+  "raw": "Uniform type ${n.type} is not supported. Supported uniform types are: ${ne.join(",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "Uniform type {0#} is not supported. Use type: '{0#}', size: {0#} instead.",
+  "raw": "Uniform type ${n.type} is not supported. Use type: '${t}', size: ${r} instead.",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "UniformBufferBatch: array is too large: {0#}",
+  "raw": "UniformBufferBatch: array is too large: ${e*4}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Unknown SVG path command: {0#}",
+  "raw": "Unknown SVG path command: ${c}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Unknown type {0#}",
+  "raw": "Unknown type ${i.data.type}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Unlimited · ${this.deps.ctx.sim().w.port[this.port].cols.join(",
+  "raw": "Unlimited · ${this.deps.ctx.sim().w.port[this.port].cols.join(",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Unload {0#} from {0#} into ${I(o).isDepot?",
+  "raw": "Unload ${e.c} from ${I(o).ship.name} into ${I(o).isDepot?",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Unlocks at level {0#}",
+  "raw": "Unlocks at level ${r.lvl}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Unsupported view dimension: {0#} with this webgl version: {0#}",
+  "raw": "Unsupported view dimension: ${e.viewDimension} with this webgl version: ${this._renderer.context.webGLVersion}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Up to {0#} (rank {0#}) · learns {0#}×",
+  "raw": "Up to ${d.ranks[d.rankCap[e]]} (rank ${d.rankCap[e]}) · learns ${(1+d.learnPerLvl*(e-1)).toFixed(1)}×",
+  "file": "hq-kzpLcrL5.js"
+ },
+ {
+  "norm": "Up to {0#} companies",
+  "raw": "Up to ${M.members} companies",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Up to {0#} float at once, and a new one comes every {0#} minutes.",
+  "raw": "Up to ${O.max} float at once, and a new one comes every ${O.everyMin} minutes.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Upgrade cap: {0#}",
+  "raw": "Upgrade cap: ${p.value}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Upgrade to black level {0#}",
+  "raw": "Upgrade to black level ${G.value+1}",
+  "file": "EvolvePanel-n-wRGFmg.js"
+ },
+ {
+  "norm": "Upgrade · {0#}",
+  "raw": "Upgrade · ${d(L)(d(P).next.cost)}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Upgraded ${n.name??e.w.port[n.region].name+",
+  "raw": "Upgraded ${n.name??e.w.port[n.region].name+",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Upgraded the Academy to level {0#}",
+  "raw": "Upgraded the Academy to level ${o+1}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Upgraded the Research lab to level {0#}",
+  "raw": "Upgraded the Research lab to level ${o+1}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Upgraded the open sea base of {0#} to level {0#} for {0#}",
+  "raw": "Upgraded the open sea base of ${a.name} to level ${o.lvl} for ${Vc(c)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Upgraded the {0#} depot to {0#} boxes",
+  "raw": "Upgraded the ${e.w.port[o.port].name} depot to ${n.cap} boxes",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Upgraded {0#} building to level {0#}",
+  "raw": "Upgraded ${o.floor[0].toUpperCase()+o.floor.slice(1)} building to level ${_.floors[o.floor]}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Upgraded {0#} of {0#} to level {0#} for {0#}",
+  "raw": "Upgraded ${o.name} of ${a.name} to level ${a.lvl[n]} for ${Eh(s)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Upgraded {0#} to +{0#}",
+  "raw": "Upgraded ${ua(s)} to +${s.plus}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Use black containers to evolve a building at level {0#}, or sell them on the Market.",
+  "raw": "Use black containers to evolve a building at level ${j.maxLevel}, or sell them on the Market.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Waiting at the {0#}",
+  "raw": "Waiting at the ${c(o.at??o.from)}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Waiting for ships on their way: {0#}",
+  "raw": "Waiting for ships on their way: ${e.missing}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Waiting: {0#}",
+  "raw": "Waiting: ${o.wait}",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "War for the {0#} territory",
+  "raw": "War for the ${c(e.land)} territory",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "War reward: {0#} for your {0#} points",
+  "raw": "War reward: ${ym(a)} for your ${t} points",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "War reward: {0#} for {0#} points",
+  "raw": "War reward: ${ym(a)} for ${t} points",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "War ship carries +{0#} containers",
+  "raw": "War ship carries +${r.legal.boxes*i} containers",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "War ship heals {0#} faster",
+  "raw": "War ship heals ${n(r.crew.heal*i)} faster",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "War ship levels now need far more workers, so your war ship is back at level 1. Every worker you gave it is back in HQ › Crew: {0#}. Your items and upgrades stay. We are sorry for the trouble: here is a golden container.",
+  "raw": "War ship levels now need far more workers, so your war ship is back at level 1. Every worker you gave it is back in HQ › Crew: ${r}. Your items and upgrades stay. We are sorry for the trouble: here is a golden container.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "War ship repaired {0#} faster",
+  "raw": "War ship repaired ${n(r.fleet.repair*i)} faster",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "War ship reset to level 1: {0#} workers returned",
+  "raw": "War ship reset to level 1: ${r} workers returned",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "War ship {0#} upgraded to level {0#}",
+  "raw": "War ship ${x.up[n].name.toLowerCase()} upgraded to level ${s+1}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "War ship: send it to an alliance base, load up to {0#} containers there (also your own from the depot), then sail it to the open sea base. It hands them over by itself.",
+  "raw": "War ship: send it to an alliance base, load up to ${R.boxes} containers there (also your own from the depot), then sail it to the open sea base. It hands them over by itself.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "War ships in the convoy: {0#}",
+  "raw": "War ships in the convoy: ${n.ships.length}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "War ships {0#}",
+  "raw": "War ships ${e.war}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "War with {0#}",
+  "raw": "War with ${s(Pn(e,r.id)).name}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "We are delighted to inform you that {0#} has bought your {0#} for {0#}.\\n\\nThe sale is complete, the amount has been credited to your account and the crew has returned to standby at your headquarters.",
+  "raw": "We are delighted to inform you that ${n} has bought your ${r} for ${Ei(t)}.\\n\\nThe sale is complete, the amount has been credited to your account and the crew has returned to standby at your headquarters.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "We are pleased to confirm that {0#} has bought {0#} from your sale order in {0#} at {0#} each.\\n\\nThe total of {0#} has been credited to your account. Thank you for trading through our exchange.",
+  "raw": "We are pleased to confirm that ${n} has bought ${Mi(e,i)} from your sale order in ${r} at ${Ei(o)} each.\\n\\nThe total of ${Ei(t)} has been credited to your account. Thank you for trading through our exchange.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "We attacked {0#}",
+  "raw": "We attacked ${a}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "We declared on {0#}",
+  "raw": "We declared on ${a}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Welcome to {0#}",
+  "raw": "Welcome to ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "What a sunk ship carried floats for {0#} hours. Anybody can fetch it: click it on the map.",
+  "raw": "What a sunk ship carried floats for ${t.wreckMin/60} hours. Anybody can fetch it: click it on the map.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "Whatever a sunk ship carried floats for {0#} hours. Any company can fetch it: click the containers on the map.",
+  "raw": "Whatever a sunk ship carried floats for ${X.wreckMin/60} hours. Any company can fetch it: click the containers on the map.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "When every box is aboard, the alliance ship delivers by itself. Each box pays {0#} to the member who brought it.",
+  "raw": "When every box is aboard, the alliance ship delivers by itself. Each box pays ${V(M.deal.box)} to the member who brought it.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "When the target is reached, everyone gets {0#} extra on what they were paid and a golden container.",
+  "raw": "When the target is reached, everyone gets ${q(e.bonus)} extra on what they were paid and a golden container.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Whoops! The name \"{0#}\" is already in use",
+  "raw": "Whoops! The name \"${t}\" is already in use",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "norm": "Winners are paid {0#} a container and get a golden container, everyone else {0#} a container.",
+  "raw": "Winners are paid ${K(ke.pay)} a container and get a golden container, everyone else ${K(ke.lose)} a container.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "With less than {0#} and no loan, the Loan button next to your balance gives you {0#}.",
+  "raw": "With less than ${K(N.loanTrigger)} and no loan, the Loan button next to your balance gives you ${K(N.loanAmount)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Won King of the hill with team {0#}: {0#} for {0#} containers",
+  "raw": "Won King of the hill with team ${a}: ${pd(t)} for ${i} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Won the {0#} tender at {0#} ({0#} boxes in {0#}h)",
+  "raw": "Won the ${i} tender at ${$(a.price)} (${Ku(t)} boxes in ${c}h)",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Workers learn +{0#} faster",
+  "raw": "Workers learn +${n(r.academy.learn*i)} faster",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "Working at berth {0#}",
+  "raw": "Working at berth ${i.target.i+1}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "XP ${I(n).xpInfo.from.toLocaleString(",
+  "raw": "XP ${I(n).xpInfo.from.toLocaleString(",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "You are no longer in {0#}",
+  "raw": "You are no longer in ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You asked to join {0#}",
+  "raw": "You asked to join ${e.name}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "You attacked the convoy of {0#}.",
+  "raw": "You attacked the convoy of ${u}.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You attacked {0#} at sea.",
+  "raw": "You attacked ${a.name} at sea.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You beat the convoy of {0#}",
+  "raw": "You beat the convoy of ${u}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You beat the {0#}",
+  "raw": "You beat the ${c.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You can run at most {0#} factories",
+  "raw": "You can run at most ${3+u} factories",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You can sell them on the Market for {0#} to {0#} each.",
+  "raw": "You can sell them on the Market for ${K(R.market.min)} to ${K(R.market.max)} each.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "You can send {0#} messages an hour. Try again later",
+  "raw": "You can send ${Ti.perHour} messages an hour. Try again later",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You can write to any company, up to {0#} messages an hour.",
+  "raw": "You can write to any company, up to ${me.perHour} messages an hour.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "You choose the price, from the dealer price up to {0#} of new.",
+  "raw": "You choose the price, from the dealer price up to ${q(N.usedListMax)} of new.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "You get {0#} jobs at a time at each port. Jobs your trucks are driving count too.",
+  "raw": "You get ${N.jobsSeen} jobs at a time at each port. Jobs your trucks are driving count too.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "You joined {0#} [{0#}]",
+  "raw": "You joined ${t.name} [${t.tag}]",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You keep about {0#}",
+  "raw": "You keep about ${u(D)(u(W).gross-X.value-u(W).fuel)}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "You left {0#}",
+  "raw": "You left ${n.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You need a ship of that class or bigger and level {0#}.",
+  "raw": "You need a ship of that class or bigger and level ${E.unlock}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "You opened {0#} presents today: more from midnight",
+  "raw": "You opened ${Me.perDay} presents today: more from midnight",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You pay it back with {0#} on top: {0#} of everything you earn goes to it until it is paid.",
+  "raw": "You pay it back with ${q(N.loanFee)} on top: ${q(N.loanRepayCut)} of everything you earn goes to it until it is paid.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "You sank {0#}",
+  "raw": "You sank ${a}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You sank {0#}. Containers floating there: {0#}",
+  "raw": "You sank ${a}. Containers floating there: ${f}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You see {0#} jobs at a time at each port.",
+  "raw": "You see ${N.jobsSeen} jobs at a time at each port.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "You start with {0#}.",
+  "raw": "You start with ${K(N.startMoney)}.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "You won the {0#} tender at {0#}: deliver {0#} boxes within {0#}h. Deposit {0#} held",
+  "raw": "You won the ${i} tender at ${$(a.price)}: deliver ${Ku(t)} boxes within ${c}h. Deposit ${$(s)} held",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "You · {0#}",
+  "raw": "You · ${e.name}",
+  "file": "CompanyView-CcbRyOgN.js"
+ },
+ {
+  "norm": "Your ${c.depot?",
+  "raw": "Your ${c.depot?",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Your HQ · {0#}",
+  "raw": "Your HQ · ${o.hq.city}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Your Neo-Panamax sails to the Black terminal now and is there in {0#}.",
+  "raw": "Your Neo-Panamax sails to the Black terminal now and is there in ${d(N)(D.value)}.",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Your alliance beat the {0#}",
+  "raw": "Your alliance beat the ${s}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your alliance can start a new war in {0#}h",
+  "raw": "Your alliance can start a new war in ${wm(t.warCool-n)}h",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your alliance fought the {0#}: it got away",
+  "raw": "Your alliance fought the ${s}: it got away",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your alliance has a depot at every base, for {0#} containers to start.",
+  "raw": "Your alliance has a depot at every base, for ${M.store} containers to start.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Your bid is on {0#}: withdraw it first",
+  "raw": "Your bid is on ${V.value.bidPort}: withdraw it first",
+  "file": "TendersView-nb_yu61_.js"
+ },
+ {
+  "norm": "Your bid on the {0#} tender was skipped: the {0#} deposit wasn't there",
+  "raw": "Your bid on the ${i} tender was skipped: the ${$(r)} deposit wasn't there",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your bid on the {0#} tender was skipped: you already run a tender",
+  "raw": "Your bid on the ${i} tender was skipped: you already run a tender",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your black containers: {0#}",
+  "raw": "Your black containers: ${i.companies[r]?.player?.black??0}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Your buy order in {0#} got {0#} {0#} for {0#}",
+  "raw": "Your buy order in ${I(e,n)} got ${a} ${r} for ${mf(a*l.price)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your buy order in {0#} has been filled: {0#} delivered {0#} at {0#} each, {0#} in total.\\n\\nThe containers are waiting in your {0#} storage.",
+  "raw": "Your buy order in ${r} has been filled: ${n} delivered ${Mi(e,i)} at ${Ei(o)} each, ${Ei(t)} in total.\\n\\nThe containers are waiting in your ${r} storage.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your convoy sank {0#}",
+  "raw": "Your convoy sank ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your convoys sail {0#} faster",
+  "raw": "Your convoys sail ${n(r.logistics.convoy*i)} faster",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "Your depot here · {0#} / {0#}",
+  "raw": "Your depot here · ${un(n,d)} / ${Yn(n)}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Your factory makes *{0#}* boxes. Trucks bring them to *{0#}*.",
+  "raw": "Your factory makes *${e.color}* boxes. Trucks bring them to *${e.home}*.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "Your factory would make {0#}",
+  "raw": "Your factory would make ${o.cols[0]}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "Your home depot holds {0#} containers and already has 2 in it.",
+  "raw": "Your home depot holds ${N.magCap} containers and already has 2 in it.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Your home depot holds {0#} containers.",
+  "raw": "Your home depot holds ${N.magCap} containers.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Your item bag holds {0#} items.",
+  "raw": "Your item bag holds ${T.bag} items.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Your item bag is full ({0#}): scrap something first",
+  "raw": "Your item bag is full (${x.bag}): scrap something first",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your part of the open sea base is level {0#} now",
+  "raw": "Your part of the open sea base is level ${o.lvl} now",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your rented space in {0#} ended — containers moved to public storage, sell orders pulled",
+  "raw": "Your rented space in ${I(e,n.port)} ended — containers moved to public storage, sell orders pulled",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your ship hits first, then the monster. Each hit does {0#} to {0#} of the attack.",
+  "raw": "Your ship hits first, then the monster. Each hit does ${q(1-T.spread)} to ${q(1+T.spread)} of the attack.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "Your ship reaches the Black terminal in {0#} min: leave after that",
+  "raw": "Your ship reaches the Black terminal in ${Math.ceil((l-c)/io)} min: leave after that",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your team ({0#}) won King of the hill: {0#} for your {0#} containers",
+  "raw": "Your team (${a}) won King of the hill: ${pd(t)} for your ${i} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your war ship fought {0#}: nobody sank",
+  "raw": "Your war ship fought ${o.name}: nobody sank",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your war ship is out of the convoy: {0#}",
+  "raw": "Your war ship is out of the convoy: ${a}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your war ship now sails with {0#}",
+  "raw": "Your war ship now sails with ${L(e,i.owner)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your war ship reached the {0#} alliance base",
+  "raw": "Your war ship reached the ${Te[t.at].name} alliance base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your war ship sails there at once and needs {0#}.",
+  "raw": "Your war ship sails there at once and needs ${d(N)(Math.max(0,d(s).arrives-t.now)/6e4)}.",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "Your war ship sank {0#}, who attacked it",
+  "raw": "Your war ship sank ${i.name}, who attacked it",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "Your war ship takes {0#} at a time from a base depot to the open sea base. A Neo-Panamax takes {0#} and the alliance ship its whole hold, both in a convoy.",
+  "raw": "Your war ship takes ${R.boxes} at a time from a base depot to the open sea base. A Neo-Panamax takes ${Z.cap} and the alliance ship its whole hold, both in a convoy.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "[Assets] Asset id {0#} was not found in the Cache",
+  "raw": "[Assets] Asset id ${e} was not found in the Cache",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "[BindGroup] a '{0#}' was destroyed while still bound to a shader. Remove it from the shader before destroying it.",
+  "raw": "[BindGroup] a '${e._resourceType}' was destroyed while still bound to a shader. Remove it from the shader before destroying it.",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "[BindGroup] no binding named '{0#}' in this group",
+  "raw": "[BindGroup] no binding named '${e}' in this group",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "[BindGroup] no usable resource for the shader's '{0#}' binding: it was never set, was destroyed while a shader still uses it, or is missing from the bind group's layout.",
+  "raw": "[BindGroup] no usable resource for the shader's '${t}' binding: it was never set, was destroyed while a shader still uses it, or is missing from the bind group's layout.",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "[ExtractSystem] can't read {0#} textures: extract reads 8-bit color only. Extract a Mesh whose shader reads the texture and outputs color instead.",
+  "raw": "[ExtractSystem] can't read ${r} textures: extract reads 8-bit color only. Extract a Mesh whose shader reads the texture and outputs color instead.",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "norm": "[GlShaderSystem] uniform block \"{0#}\" has a BufferResource offset of {0#}, which is not a multiple of renderer.limits.minUniformBufferOffsetAlignment ({0#}). WebGL will not bind it.",
+  "raw": "[GlShaderSystem] uniform block \"${t}\" has a BufferResource offset of ${o}, which is not a multiple of renderer.limits.minUniformBufferOffsetAlignment (${c}). WebGL will not bind it.",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "[Gpu3dMipmapGenerator] format '{0#}' can't be downsampled. Use ${jf.join(",
+  "raw": "[Gpu3dMipmapGenerator] format '${e}' can't be downsampled. Use ${jf.join(",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "[Pixi Texture] {0#}px {0#}px",
+  "raw": "[Pixi Texture] ${n.width}px ${n.height}px",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "norm": "[RenderTargetSystem] a stencil mask is being used, but the render target's depthStencilTexture format '{0#}' has no stencil aspect, so masking cannot work here. Use a 'depth24plus-stencil8' texture instead.",
+  "raw": "[RenderTargetSystem] a stencil mask is being used, but the render target's depthStencilTexture format '${this.renderTarget.depthStencilTexture.format}' has no stencil aspect, so masking cannot work here. Use a 'depth24plus-stencil8' texture instead.",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "norm": "[RenderTargetSystem] color attachment {0#} is {0#}, an integer format, and integer formats can't be antialiased. Create the render target's textures without antialias.",
+  "raw": "[RenderTargetSystem] color attachment ${e} is ${t[e].texture.format}, an integer format, and integer formats can't be antialiased. Create the render target's textures without antialias.",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "norm": "[RenderTargetSystem] copyDepthTexture: copying from an antialiased target or a region copies depth only, so both textures need a depth aspect (got '{0#}' to '{0#}')",
+  "raw": "[RenderTargetSystem] copyDepthTexture: copying from an antialiased target or a region copies depth only, so both textures need a depth aspect (got '${o.format}' to '${s.format}')",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "[RenderTargetSystem] copyDepthTexture: the destination texture must have a depth/stencil format (got '{0#}')",
+  "raw": "[RenderTargetSystem] copyDepthTexture: the destination texture must have a depth/stencil format (got '${o.format}')",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "norm": "[Resolver] alias is undefined for this asset: {0#}",
+  "raw": "[Resolver] alias is undefined for this asset: ${n.src}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "[Resolver] already has key: {0#} overwriting",
+  "raw": "[Resolver] already has key: ${e} overwriting",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "[Shader] the resource '{0#}' matches no binding in the WGSL source \\u2014 is the name correct?",
+  "raw": "[Shader] the resource '${a}' matches no binding in the WGSL source \\u2014 is the name correct?",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "[TextureSource] depth is a 3D texture's depth in texels, but got {0#}. For a depth buffer, use the depth option of a RenderTarget or the renderer.",
+  "raw": "[TextureSource] depth is a 3D texture's depth in texels, but got ${e.depth}. For a depth buffer, use the depth option of a RenderTarget or the renderer.",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "[TextureSource] depth makes a 3D texture, but viewDimension is '{0#}'. Use arrayLayerCount for layered textures.",
+  "raw": "[TextureSource] depth makes a 3D texture, but viewDimension is '${t}'. Use arrayLayerCount for layered textures.",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "[WebGPU] CanvasSource format '{0#}' is not a valid GPUCanvasContext format. Falling back to '{0#}'. Allowed formats are: bgra8unorm, rgba8unorm, rgba16float.",
+  "raw": "[WebGPU] CanvasSource format '${e}' is not a valid GPUCanvasContext format. Falling back to '${t}'. Allowed formats are: bgra8unorm, rgba8unorm, rgba16float.",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "\\n\\nKind regards,\\n{0#}",
+  "raw": "\\n\\nKind regards,\\n${n.sign}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "buy in {0#}",
+  "raw": "buy in ${u(H).ports[e.via]}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "calc(100% - {0#}px)",
+  "raw": "calc(100% - ${I(r).inspect&&I(h)?24:g.value+(x.value?x.value+44:34)}px)",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "calc(max({0#}%, 48px) + 8px)",
+  "raw": "calc(max(${q(e)}%, 48px) + 8px)",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "calc({0#} + 48px)",
+  "raw": "calc(${s.value} + 48px)",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "calc({0#} + {0#}px)",
+  "raw": "calc(${p[c.value]} + ${-l.value}px)",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "calc({0#}% + 4px)",
+  "raw": "calc(${q(d)}% + 4px)",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "color({0#} {0#} {0#} {0#})",
+  "raw": "color(${e} ${t.toFixed(3)} ${n.toFixed(3)} ${r.toFixed(3)})",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "color-mix(in oklab, {0#} 72%, var(--ci-abyss-100))",
+  "raw": "color-mix(in oklab, ${t[e[0]]} 72%, var(--ci-abyss-100))",
+  "file": "colors-pobNeLbp.js"
+ },
+ {
+  "norm": "factories to level {0#}",
+  "raw": "factories to level ${e}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "getChildAt: Index ({0#}) does not exist.",
+  "raw": "getChildAt: Index (${e}) does not exist.",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "inset 0 0 0 1px {0#}",
+  "raw": "inset 0 0 0 1px ${u(He)[e]}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "inset 3px 0 0 {0#}",
+  "raw": "inset 3px 0 0 ${c(X)[c(S).color]}",
+  "file": "FactoryInspector-Tq8x_gkT.js"
+ },
+ {
+  "norm": "it carries {0#}",
+  "raw": "it carries ${d(w).hold}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "it has no Neo-Panamax any more (${a||",
+  "raw": "it has no Neo-Panamax any more (${a||",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "keep {0#}% of boxes",
+  "raw": "keep ${Math.round(e.boxes*100)}% of boxes",
+  "file": "FactoryInspector-Tq8x_gkT.js"
+ },
+ {
+  "norm": "max({0#}%, 24px)",
+  "raw": "max(${e/I.value*100}%, 24px)",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "near {0#}",
+  "raw": "near ${t.city.name}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "others {0#}",
+  "raw": "others ${i(x)(i(O).lose)}",
+  "file": "EventView-BQElJrhC.js"
+ },
+ {
+  "norm": "rank--{0#} py-2.5",
+  "raw": "rank--${n+1} py-2.5",
+  "file": "CompanyView-CcbRyOgN.js"
+ },
+ {
+  "norm": "repeat({0#}, 1fr)",
+  "raw": "repeat(${l.value}, 1fr)",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "repeat({0#}, calc(15 * var(--u)))",
+  "raw": "repeat(${i.value}, calc(15 * var(--u)))",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "repeat({0#}, minmax(0, 1fr))",
+  "raw": "repeat(${u.value.length}, minmax(0, 1fr))",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "saturate({0#}) brightness({0#})",
+  "raw": "saturate(${1-t.hurt*.6}) brightness(${1-t.hurt*.25})",
+  "file": "FightReplay-D5_IjfGk.js"
+ },
+ {
+  "norm": "shader and geometry incompatible, geometry missing the \"{0#}\" attribute",
+  "raw": "shader and geometry incompatible, geometry missing the \"${e}\" attribute",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "sold to a buy order in {0#}",
+  "raw": "sold to a buy order in ${u(H).ports[e.via]}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "sold to port in {0#}",
+  "raw": "sold to port in ${u(H).ports[e.via]}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "the Neo-Panamax of {0#}",
+  "raw": "the Neo-Panamax of ${L(e,t.owner)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "the alliance ship of ${co(e,t.ally)?.name??",
+  "raw": "the alliance ship of ${co(e,t.ally)?.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "the {0#} alliance base",
+  "raw": "the ${Te[t].name} alliance base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "the {0#} base",
+  "raw": "the ${Te[t.base].name} base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "the {0#} territory",
+  "raw": "the ${I(e,t.land)} territory",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "translate({0#} 53) scale({0#})",
+  "raw": "translate(${e} 53) scale(${t})",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "translate({0#} 92)",
+  "raw": "translate(${t.x+t.len/2} 92)",
+  "file": "GuideArt-BVaYCnpW.js"
+ },
+ {
+  "norm": "use new {0#}({ text: \"hi!\", style }) instead",
+  "raw": "use new ${t}({ text: \"hi!\", style }) instead",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "vec4 {0#}( vec4 value ) {",
+  "raw": "vec4 ${e}( vec4 value ) {",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "you are level {0#}",
+  "raw": "you are level ${o(g).level}",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "{0#} ${String(e).padStart(2,",
+  "raw": "${r} ${String(e).padStart(2,",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} ({0#}) delivered to {0#}",
+  "raw": "${F.value.nextName} (${T[e].name}) delivered to ${F.value.home}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "{0#} ({0#}) is docked at the {0#} shipyard — it needs a captain before it can sail",
+  "raw": "${c} (${s.name}) is docked at the ${u} shipyard — it needs a captain before it can sail",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} ({0#}) is docked in {0#} — ${a?",
+  "raw": "${p} (${n.name}) is docked in ${e.w.port[c.home].name} — ${a?",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} +{0#}",
+  "raw": "${sn(this.deps.ctx.sim(),t)} +${m.length}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} / h",
+  "raw": "${xn(_,n).toFixed(1)} / h",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} / {0#} XP",
+  "raw": "${I(Ns)(I(t).xp)} / ${I(Ns)(n.value.to)} XP",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} / {0#} boxes",
+  "raw": "${_.stock} / ${s} boxes",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} / {0#} · {0#} left",
+  "raw": "${Rn(o)} / ${e.target} · ${Ct(Math.max(0,(e.end-d)/6e4))} left",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} Container Exchange",
+  "raw": "${r} Container Exchange",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} XP earned",
+  "raw": "${a(v)(a(T).xp)} XP earned",
+  "file": "CompanyView-CcbRyOgN.js"
+ },
+ {
+  "norm": "{0#} [${r(t)?.tag??",
+  "raw": "${r(t)?.name??t} [${r(t)?.tag??",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} [{0#}]",
+  "raw": "${u.name} [${u.tag}]",
+  "file": "OceanInspector-D4HrBBd8.js"
+ },
+ {
+  "norm": "{0#} [{0#}] is founded",
+  "raw": "${l} [${u}] is founded",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} a box",
+  "raw": "${u(D)(u(G).pay)} a box",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#} a point",
+  "raw": "${d(L)(i.reward)} a point",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "{0#} aboard the alliance ship, {0#} more ready in your ship and depots",
+  "raw": "${e.got} aboard the alliance ship, ${e.have} more ready in your ship and depots",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#} accepted you into the alliance {0#} [{0#}].",
+  "raw": "${e.s.companies[t].name} accepted you into the alliance ${a.name} [${a.tag}].",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} alliance base",
+  "raw": "${nr[r.id].name} alliance base",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} alliance ship",
+  "raw": "${a.name} alliance ship",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} already holds a contract",
+  "raw": "${t.name} already holds a contract",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} arrived in {0#}",
+  "raw": "${t.name} arrived in ${I(e,t.at)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} asks to join",
+  "raw": "${s.name} asks to join",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} attacked the convoy of {0#}.",
+  "raw": "${a.name} attacked the convoy of ${u}.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} attacked us",
+  "raw": "${a} attacked us",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} attacked you at sea.",
+  "raw": "${i.name} attacked you at sea.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} attacks {0#} for the {0#} territory: the most containers to {0#} wins. It starts in {0#}h",
+  "raw": "${a.name} attacks ${f.name} for the ${g} territory: the most containers to ${g} wins. It starts in ${w.prepH}h",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} banned",
+  "raw": "${e.email} banned",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} base",
+  "raw": "${R[e].name} base",
+  "file": "ShipInspector-DUeqVI1q.js"
+ },
+ {
+  "norm": "{0#} bases around Europe. Cargo ships bring supplies here, war ships and the alliance ship load them.",
+  "raw": "${Ae.length} bases around Europe. Cargo ships bring supplies here, war ships and the alliance ship load them.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "{0#} beat the convoy and sank {0#}. {0#}{0#}",
+  "raw": "${o} beat the convoy and sank ${a}. ${m}${p}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} beat the {0#} {0#}: the alliance ship and base depots hold {0#}% more, and the alliance fund got $${c.toLocaleString(",
+  "raw": "${t.name} beat the ${s} ${r+1}: the alliance ship and base depots hold ${+(Na(r+1)*100).toFixed(1)}% more, and the alliance fund got $${c.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} beat your convoy",
+  "raw": "${a.name} beat your convoy",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} became Harbour master of {0#}",
+  "raw": "${t} became Harbour master of ${c}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} bought your {0#} for $${u.toLocaleString(",
+  "raw": "${L(e,t)} bought your ${c.name} for $${u.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} bought {0#} for {0#}",
+  "raw": "${L(e,t)} bought ${mv(a)} for ${pv(c)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} bought {0#} for {0#}.",
+  "raw": "${L(e,t)} bought ${mv(a)} for ${pv(c)}.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} bought {0#} {0#} from your order in {0#}",
+  "raw": "${L(e,t.owner)} bought ${i} ${n.color} from your order in ${I(e,n.port)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} bought {0#} {0#} from your order in {0#} for {0#}",
+  "raw": "${L(e,t.owner)} bought ${o} ${n} from your order in ${I(e,i)} for ${mf(o*s.price)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} box${e.cap>1?",
+  "raw": "${e.cap} box${e.cap>1?",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} boxes · $${n.cost.toLocaleString(",
+  "raw": "${n.cap} boxes · $${n.cost.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} boxes × {0#} / {0#} min",
+  "raw": "${o} boxes × ${a.storeFee} / ${a.tick} min",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} boxes/h × {0#}",
+  "raw": "${n.toFixed(1)} boxes/h × ${a.prodCost}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} brings a Neo-Panamax along",
+  "raw": "${L(e,t)} brings a Neo-Panamax along",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} brought {0#} containers to the open sea base",
+  "raw": "${L(e,t.owner)} brought ${r} containers to the open sea base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} can chat again",
+  "raw": "${z(e)} can chat again",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} can fight the bosses again",
+  "raw": "${z(e)} can fight the bosses again",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} can join from level {0#}",
+  "raw": "${o.name} can join from level ${D.foundLvl}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} can't chat any more",
+  "raw": "${z(e)} can't chat any more",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} can’t hold more containers",
+  "raw": "${u(G).ship} can’t hold more containers",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#} changed course",
+  "raw": "${Y.value.name} changed course",
+  "file": "ShipInspector-DUeqVI1q.js"
+ },
+ {
+  "norm": "{0#} companies on this team",
+  "raw": "${n.members} companies on this team",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} container",
+  "raw": "${r.color} container",
+  "file": "ContainerBox-C8lbiyx9.js"
+ },
+ {
+  "norm": "{0#} containers aboard",
+  "raw": "${En(o.boxes)} containers aboard",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} containers aboard the alliance ship",
+  "raw": "${Rn(n.ship)} containers aboard the alliance ship",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} containers are aboard your war ship",
+  "raw": "${a.n+a.b} containers are aboard your war ship",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} contracts",
+  "raw": "${n.name} contracts",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} couldn’t find all the boxes for {0#}",
+  "raw": "${t.name} couldn’t find all the boxes for ${I(e,i.port)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} d ago",
+  "raw": "${Math.round(e/1440)} d ago",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} declared on us",
+  "raw": "${a} declared on us",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} deleted",
+  "raw": "${e.email} deleted",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} delivered a contract to {0#} for {0#}",
+  "raw": "${t.name} delivered a contract to ${I(e,n.port)} for ${mf(r)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} delivered to {0#} for {0#}",
+  "raw": "${t.name} delivered to ${I(e,n.port)} for ${mf(r)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} delivered {0#} boxes to the {0#} tender for {0#}",
+  "raw": "${a.name} delivered ${c} boxes to the ${d} tender for ${$(u)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} delivered {0#} containers to the {0#} event for $${u.toLocaleString(",
+  "raw": "${o.name} delivered ${l} containers to the ${I(e,a.port)} event for $${u.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} delivered {0#} to {0#} for $${u.toLocaleString(",
+  "raw": "${o.name} delivered ${l} to ${I(e,a.port)} for $${u.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} delivered {0#} war containers in {0#}: {0#} points against {0#}",
+  "raw": "${n.name} delivered ${r} war containers in ${I(e,t.port)}: ${t.got[a.id]??0} points against ${t.got[n.id]}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} delivered {0#} war containers to {0#}",
+  "raw": "${s.name} delivered ${u} war containers to ${I(e,c.port)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} delivered {0#} {0#} containers to the King of the hill island",
+  "raw": "${t.name} delivered ${a} ${i} containers to the King of the hill island",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} deposit paid",
+  "raw": "${s(x)(o.deposit)} deposit paid",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "{0#} event: {0#} containers delivered, bonus {0#}",
+  "raw": "${i} event: ${o.n} containers delivered, bonus ${l}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} factories × {0#} a day",
+  "raw": "${e.factories} factories × ${d(L)(d(G).perFactory)} a day",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "{0#} fetches the boxes from your depots, then delivers",
+  "raw": "${o.shipName} fetches the boxes from your depots, then delivers",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "{0#} fight set",
+  "raw": "${H.allyBoss.name} fight set",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "{0#} fought the {0#} {0#}: it got away with {0#} health left",
+  "raw": "${t.name} fought the ${s} ${r+1}: it got away with ${o.left} health left",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} h ago",
+  "raw": "${Math.round(e/60)} h ago",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} has no captain — assign one at HQ › Crew",
+  "raw": "${t.name} has no captain — assign one at HQ › Crew",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} has none of the boxes the tender still needs",
+  "raw": "${a.name} has none of the boxes the tender still needs",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} has the boxes: it takes over the contract (and the deposit) and sails",
+  "raw": "${o.alt.name} has the boxes: it takes over the contract (and the deposit) and sails",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "{0#} has what it needs",
+  "raw": "${i} has what it needs",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} has what it needs: bonus {0#}",
+  "raw": "${i} has what it needs: bonus ${l}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} has {0#} already",
+  "raw": "${o.name} has ${s.name} already",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} has {0#} floating containers aboard",
+  "raw": "${n.name} has ${o} floating containers aboard",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} hauled {0#} of your {0#} and kept {0#} as payment",
+  "raw": "${L(e,i)} hauled ${s} of your ${c} and kept ${d} as payment",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} hauled {0#} of your {0#} to the depot (−{0#})",
+  "raw": "${L(e,i)} hauled ${c} of your ${t.load.c} to the depot (−${mf(c*l)})",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} health left",
+  "raw": "${d(w).boss.log.left} health left",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "{0#} holds {0#} containers",
+  "raw": "${u(G).ship} holds ${u(G).cap} containers",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#} invites you to join the alliance {0#} [{0#}]. Answer in the Alliance tab. The invite is open for {0#} hours.",
+  "raw": "${e.s.companies[t].name} invites you to join the alliance ${a.name} [${a.tag}]. Answer in the Alliance tab. The invite is open for ${D.askH} hours.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is a {0#}'s skill",
+  "raw": "${s.name} is a ${s.job}'s skill",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is already a member",
+  "raw": "${o.name} is already a member",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is already at the Black terminal",
+  "raw": "${r.name} is already at the Black terminal",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is already at the base",
+  "raw": "${u.name} is already at the base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is already at {0#}",
+  "raw": "${u.name} is already at ${El(e,l)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is already collecting",
+  "raw": "${t.name} is already collecting",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is already heading there",
+  "raw": "${t.name} is already heading there",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is already invited",
+  "raw": "${o.name} is already invited",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is at its top rank",
+  "raw": "${r.name} is at its top rank",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is at sea",
+  "raw": "${r.name} is at sea",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is at sea — switch once the ship docks",
+  "raw": "${n.name} is at sea — switch once the ship docks",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is at sea — wait until the ship docks",
+  "raw": "${n.name} is at sea — wait until the ship docks",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is at sea: wait until it is in a port",
+  "raw": "${t.name} is at sea: wait until it is in a port",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is at the Black terminal",
+  "raw": "${t.name} is at the Black terminal",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is at the top level",
+  "raw": "${o.name} is at the top level",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is back in {0#}",
+  "raw": "${n.name} is back in ${e.w.port[r].name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is chasing ${",
+  "raw": "${L(e,t.owner)} is chasing ${",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is for sale",
+  "raw": "${n.name} is for sale",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is in a convoy",
+  "raw": "${n.name} is in a convoy",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is in another alliance",
+  "raw": "${o.name} is in another alliance",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is invited",
+  "raw": "${t} is invited",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "{0#} is no longer Harbour master of {0#}",
+  "raw": "${t} is no longer Harbour master of ${c}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is no longer in {0#}",
+  "raw": "${o} is no longer in ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is now Harbour master of {0#}",
+  "raw": "${t} is now Harbour master of ${c}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is now level {0#}",
+  "raw": "${z(e)} is now level ${t}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} is off to pick up the boxes",
+  "raw": "${W.value.ship} is off to pick up the boxes",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#} is off to pick up the boxes for the alliance",
+  "raw": "${G.value.ship} is off to pick up the boxes for the alliance",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#} is on it",
+  "raw": "${u(W).ship} is on it",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#} is on its way",
+  "raw": "${e.name} is on its way",
+  "file": "AllyBaseView-I--9wD-s.js"
+ },
+ {
+  "norm": "{0#} is on the road",
+  "raw": "${r.name} is on the road",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is on the road — switch once the truck is back",
+  "raw": "${n.name} is on the road — switch once the truck is back",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is on the road — wait until the truck is back",
+  "raw": "${n.name} is on the road — wait until the truck is back",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is open for business",
+  "raw": "${c} is open for business",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is out of the convoy: {0#}",
+  "raw": "${n.name} is out of the convoy: ${r}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is picking up containers for the alliance",
+  "raw": "${r.shipName(n.ship)} is picking up containers for the alliance",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is sailing in a convoy",
+  "raw": "${n.name} is sailing in a convoy",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is sailing to the island",
+  "raw": "${e.name} is sailing to the island",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} is sailing to {0#}",
+  "raw": "${t} is sailing to ${g.value.on.portName}",
+  "file": "EventView-BQElJrhC.js"
+ },
+ {
+  "norm": "{0#} is salvaging at sea",
+  "raw": "${n.name} is salvaging at sea",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is too far for {0#}: a coaster contract has to fit in {0#} min with the boxes",
+  "raw": "${e.w.port[n.port].name} is too far for ${t.name}: a coaster contract has to fit in ${a.coasterTripMax} min with the boxes",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is too far from {0#}",
+  "raw": "${e.w.port[n.port].name} is too far from ${t.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is waiting at the alliance base: {0#}",
+  "raw": "${t.name} is waiting at the alliance base: ${n.error}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is waiting in {0#}: {0#}",
+  "raw": "${t.name} is waiting in ${I(e,t.at)}: ${i}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} is waiting: {0#}",
+  "raw": "${t.name} is waiting: ${l.error}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} isn't a valid view type",
+  "raw": "${e} isn't a valid view type",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "norm": "{0#} joined another alliance",
+  "raw": "${c.name} joined another alliance",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} joined the convoy",
+  "raw": "${L(e,t)} joined the convoy",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} joined the war for {0#}",
+  "raw": "${a.name} joined the war for ${Tm(e,o)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} joined the war ship: it reached level {0#}",
+  "raw": "${s.name} joined the war ship: it reached level ${c+1}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} joined the war ship: {0#} of {0#} workers for level {0#}",
+  "raw": "${s.name} joined the war ship: ${u} of ${l} workers for level ${c+1}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} joined with your invite: your ship comes when they reach level {0#}",
+  "raw": "${a.name} joined with your invite: your ship comes when they reach level ${ke.lvl}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} joined your war ship",
+  "raw": "${L(e,t.owner)} joined your war ship",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} joined {0#}",
+  "raw": "${r.name} joined ${t.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} km from your HQ",
+  "raw": "${o} km from your HQ",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} km from {0#}",
+  "raw": "${a} km from ${r.w.port[n].name}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} learned {0#}",
+  "raw": "${o.name} learned ${s.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} left",
+  "raw": "${d(N)(e.war.endIn)} left",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "{0#} left the Black terminal in a convoy",
+  "raw": "${t.name} left the Black terminal in a convoy",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} left {0#}",
+  "raw": "${a} left ${n.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} loaded containers from the alliance depot",
+  "raw": "${r.shipName(n.ship)} loaded containers from the alliance depot",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} loaded {0#} in ${e?.at?a(e.at):",
+  "raw": "${r.shipName(n.ship)} loaded ${n.color} in ${e?.at?a(e.at):",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} logged out",
+  "raw": "${e.email} logged out",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} lost Harbour master of {0#}",
+  "raw": "${t} lost Harbour master of ${c}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} lost the war for {0#} to ${d?.name??",
+  "raw": "${r.name} lost the war for ${Tm(e,t)} to ${d?.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} lost {0#} to {0#}",
+  "raw": "${t} lost ${c} to ${zu(e,a)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} made {0#}",
+  "raw": "${t.name} made ${n}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} made {0#} and got the hazmat licence",
+  "raw": "${t.name} made ${n} and got the hazmat licence",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} made {0#} the leader of {0#}",
+  "raw": "${e.s.companies[t].name} made ${e.s.companies[n].name} the leader of ${a.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} members",
+  "raw": "${e.members} members",
+  "file": "LeaderboardView-DrFOhWjs.js"
+ },
+ {
+  "norm": "{0#} min ago",
+  "raw": "${e} min ago",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} moves to {0#} after its trip",
+  "raw": "${r.truckName(n.truck)} moves to ${a(n.port)} after its trip",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} must be docked in {0#}",
+  "raw": "${a.name} must be docked in ${I(e,o.port)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} must reach the top rank ({0#}) first",
+  "raw": "${r.name} must reach the top rank (${ar(r,ca)}) first",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} must reach the top rank to work on a {0#}",
+  "raw": "${n.name} must reach the top rank to work on a ${h[t.cls].name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} need attention",
+  "raw": "${c(Y).info[e.key].alert} need attention",
+  "file": "HqView-DMH5-dVu.js"
+ },
+ {
+  "norm": "{0#} needs a higher rank for another skill",
+  "raw": "${o.name} needs a higher rank for another skill",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} needs the boxes aboard",
+  "raw": "${o.shipName} needs the boxes aboard",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "{0#} needs the boxes aboard first",
+  "raw": "${s(z).shipName} needs the boxes aboard first",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "{0#} needs {0#} first",
+  "raw": "${r.name} needs ${b.node[r.parent].name} first",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} needs {0#} points in {0#}",
+  "raw": "${r.name} needs ${i} points in ${a}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} needs {0#} workers of the top rank aboard — assign them at HQ › Crew",
+  "raw": "${t.name} needs ${br(t)} workers of the top rank aboard — assign them at HQ › Crew",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} of {0#}",
+  "raw": "${Zi(d.km)} of ${Zi(d.life)}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "{0#} of {0#} boxes aboard",
+  "raw": "${d.n} of ${d.cap} boxes aboard",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "{0#} of {0#} boxes · {0#} left",
+  "raw": "${f} of ${p} boxes · ${Ct(o.t)} left",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} of {0#} containers arrived. You delivered {0#} and keep what you earned.",
+  "raw": "${n.done} of ${n.target} containers arrived. You delivered ${r.n} and keep what you earned.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} opened the present first",
+  "raw": "${L(e,r)} opened the present first",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} picked up ${a.join(",
+  "raw": "${t.name} picked up ${a.join(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} picked up ${s.join(",
+  "raw": "${t.name} picked up ${s.join(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} placement hook does not exist in shader",
+  "raw": "${r} placement hook does not exist in shader",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "norm": "{0#} points a box",
+  "raw": "${u(Se).shipPoints} points a box",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#} put {0#} containers aboard the alliance ship and {0#} into the depot at {0#}",
+  "raw": "${t.name} put ${f} containers aboard the alliance ship and ${p} into the depot at ${a}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} put {0#} containers aboard the alliance ship at {0#}",
+  "raw": "${t.name} put ${f} containers aboard the alliance ship at ${a}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} put {0#} containers into the alliance depot at {0#}",
+  "raw": "${t.name} put ${p} containers into the alliance depot at ${a}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} put {0#} containers into the depot at the {0#} alliance base",
+  "raw": "${t.name} put ${i} containers into the depot at the ${a} alliance base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} reached level {0#}: your free {0#} {0#} is docked in {0#}. It needs no captain.",
+  "raw": "${n} reached level ${ke.lvl}: your free ${i.name} ${a} is docked in ${e.w.port[r.home].name}. It needs no captain.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} reached the island, but King of the hill is over: the boxes stay aboard",
+  "raw": "${t.name} reached the island, but King of the hill is over: the boxes stay aboard",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} reached the {0#} alliance base, but the depot is full",
+  "raw": "${t.name} reached the ${a} alliance base, but the depot is full",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} reached {0#}, but the alliance needs nothing there now",
+  "raw": "${t.name} reached ${a}, but the alliance needs nothing there now",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} reached {0#}, but the war needs nothing there now",
+  "raw": "${t.name} reached ${a}, but the war needs nothing there now",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} reached {0#}: no room aboard the alliance ship or in the depot",
+  "raw": "${t.name} reached ${a}: no room aboard the alliance ship or in the depot",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} ready in your ship and depots",
+  "raw": "${e.have} ready in your ship and depots",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#} removed you from the alliance {0#}. You can join another one right away.",
+  "raw": "${e.s.companies[t].name} removed you from the alliance ${a.name}. You can join another one right away.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} rented {0#} slots in your {0#} depot: +{0#}",
+  "raw": "${L(e,t)} rented ${i} slots in your ${I(e,r)} depot: +${mf(s)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} research points",
+  "raw": "${c(e)} research points",
+  "file": "hq-kzpLcrL5.js"
+ },
+ {
+  "norm": "{0#} reset",
+  "raw": "${e.email} reset",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} sail",
+  "raw": "${s(v)(o.sail)} sail",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "{0#} sailed${e?.from?",
+  "raw": "${r.shipName(n.ship)} sailed${e?.from?",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} sailing to {0#} to deliver",
+  "raw": "${t.name} sailing to ${I(e,n.port)} to deliver",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} sank your war ship",
+  "raw": "${n} sank your war ship",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} sank your war ship in the open ocean. Repairs take {0#} minutes. You keep all its items and upgrades.",
+  "raw": "${n} sank your war ship in the open ocean. Repairs take ${u} minutes. You keep all its items and upgrades.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} sank your war ship: repairs take {0#} minutes",
+  "raw": "${n} sank your war ship: repairs take ${u} minutes",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} sank {0#}: it was towed home",
+  "raw": "${n} sank ${i.name}: it was towed home",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} sank {0#}: it was towed home, repair it to sail again",
+  "raw": "${n} sank ${i.name}: it was towed home, repair it to sail again",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} scheduled the {0#} fight",
+  "raw": "${L(e,t)} scheduled the ${x.allyBoss.name} fight",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} set out for floating containers",
+  "raw": "${s.name} set out for floating containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} set sail",
+  "raw": "${e.name} set sail",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "{0#} ships · {0#} trucks",
+  "raw": "${e.company.ships} ships · ${e.company.trucks} trucks",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} slots × {0#} / 24h",
+  "raw": "${r.slots} slots × ${r.price} / 24h",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} sold {0#} {0#} containers in the {0#} Gold rush for {0#}",
+  "raw": "${o.name} sold ${s} ${a.color} containers in the ${I(e,a.port)} Gold rush for ${Ed(u)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} sold {0#} {0#} in the Gold rush for {0#}",
+  "raw": "${o.name} sold ${s} ${a.color} in the Gold rush for ${Ed(u)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} started a war for the unclaimed {0#} territory. Any alliance may join it: Alliance › War",
+  "raw": "${a.name} started a war for the unclaimed ${g} territory. Any alliance may join it: Alliance › War",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} started a war for the {0#} territory: the most containers to {0#} wins. It starts in {0#}h",
+  "raw": "${a.name} started a war for the ${g} territory: the most containers to ${g} wins. It starts in ${w.prepH}h",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} stopped collecting for the alliance: {0#}",
+  "raw": "${t.name} stopped collecting for the alliance: ${r}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} sunk: {0#} bounty",
+  "raw": "${a} sunk: ${Ps(s)} bounty",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} to deliver",
+  "raw": "${s(v)(o.window)} to deliver",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "{0#} to pick up and deliver",
+  "raw": "${u(T)(u(G).minutes)} to pick up and deliver",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#} to reserve",
+  "raw": "${s(x)(o.deposit)} to reserve",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "{0#} to {0#}",
+  "raw": "${d(r).a.score.toNext} to ${d(W).rank.leagues[d(r).a.score.league+1].name}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "norm": "{0#} took a contract to {0#} ($${n.reward.toLocaleString(",
+  "raw": "${t.name} took a contract to ${I(e,n.port)} ($${n.reward.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} turned back and is sailing to ${s(n.ship)?.dest?a(s(n.ship).dest):",
+  "raw": "${r.shipName(n.ship)} turned back and is sailing to ${s(n.ship)?.dest?a(s(n.ship).dest):",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} turned back to the nearest port",
+  "raw": "${Y.value.name} turned back to the nearest port",
+  "file": "ShipInspector-DUeqVI1q.js"
+ },
+ {
+  "norm": "{0#} unbanned",
+  "raw": "${e.email} unbanned",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} unloaded ${n.color??",
+  "raw": "${r.shipName(n.ship)} unloaded ${n.color??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} unloaded containers into the alliance depot",
+  "raw": "${r.shipName(n.ship)} unloaded containers into the alliance depot",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} unlocks at level {0#}",
+  "raw": "${n.name} unlocks at level ${n.lvl}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} upgraded to level {0#}",
+  "raw": "${j.value.name} upgraded to level ${(M.value?.lvl??0)+1}",
+  "file": "HqInspector-DGhMh-n6.js"
+ },
+ {
+  "norm": "{0#} wars won · {0#} territories · {0#} Harbour master ports · {0#} alliance contracts · {0#} containers",
+  "raw": "${e.wars} wars won · ${e.lands} territories · ${e.ports} Harbour master ports · ${e.deals} alliance contracts · ${e.boxes} containers",
+  "file": "LeaderboardView-DrFOhWjs.js"
+ },
+ {
+  "norm": "{0#} was repaired in {0#} for $${Math.round(r).toLocaleString(",
+  "raw": "${t.name} was repaired in ${i} for $${Math.round(r).toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} won the war for {0#} with {0#} points{0#}{0#}",
+  "raw": "${r.name} won the war for ${Tm(e,t)} with ${i} points${u}${s}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} would like to join {0#}. Answer in the Alliance tab. The request is open for {0#} hours.",
+  "raw": "${s.name} would like to join ${o.name}. Answer in the Alliance tab. The request is open for ${D.askH} hours.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} {0#}",
+  "raw": "${Ws(e,t)} ${Gs(e)}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} {0#} from your home depot${e.ok?",
+  "raw": "${e.n} ${e.c} from your home depot${e.ok?",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} {0#} from {0#} arrived in your {0#} storage (−{0#})",
+  "raw": "${s} ${c} from ${L(e,i)} arrived in your ${I(e,a.dest)} storage (−${mf(t)})",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} {0#} {0#} {0#} ${n.join(",
+  "raw": "${e.fontStyle} ${e.fontVariant} ${e.fontWeight} ${t} ${n.join(",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} {0#} · {0#}",
+  "raw": "${Nr(t.item.rar)} ${Pr(t.item)} · ${jr(t.item)}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} {0#}%",
+  "raw": "${e.name} ${e.chance}%",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} {0#}/hour · $50 per box",
+  "raw": "${xn(r,this.deps.ctx.sim()).toFixed(1)} ${r.color}/hour · $50 per box",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} · ${t.companies[e.owner]?.name??",
+  "raw": "${e.name} · ${t.companies[e.owner]?.name??",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} · Idle Containers",
+  "raw": "${e.meta.title} · Idle Containers",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} · black level {0#}",
+  "raw": "${lr[e].name} · black level ${t}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} · hull low",
+  "raw": "${e.route} · hull low",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} · level {0#}",
+  "raw": "${lr[e].name} · level ${t}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} · level {0#} of {0#}",
+  "raw": "${t.label} · level ${r.floors[t.k]} of ${s(D)}",
+  "file": "LeaderboardView-DrFOhWjs.js"
+ },
+ {
+  "norm": "{0#} · you have {0#} here",
+  "raw": "${e.c} · you have ${e.have} here",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#} · {0#}",
+  "raw": "${c(W).convoy.owner} · ${c(W).convoy.ally}",
+  "file": "OceanInspector-D4HrBBd8.js"
+ },
+ {
+  "norm": "{0#} · {0#} of {0#} boxes · {0#}",
+  "raw": "${h} · ${f} of ${p} boxes · ${b.toLowerCase()}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} · {0#} of {0#} boxes${_.back?",
+  "raw": "${h} · ${f} of ${p} boxes${_.back?",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} · {0#} · {0#}/{0#} boxes",
+  "raw": "${t.kind} · ${t.port} · ${t.done}/${t.target} boxes",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} · {0#} · {0#}h · {0#} boxes",
+  "raw": "${t.kind} · ${t.port} · ${t.hours}h · ${t.target} boxes",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#} · {0#}/{0#} boxes",
+  "raw": "${fn[a.cls].name} · ${o}/${a.cap} boxes",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} · {0#}×",
+  "raw": "${i.rush.color} · ${Pn(i.rush,Date.now()).toFixed(2)}×",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} × $${c.each.toLocaleString(",
+  "raw": "${c.n} × $${c.each.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#} ×{0#}",
+  "raw": "${e.name} ×${e.haul}",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "norm": "{0#} → ",
+  "raw": "${uv(n.drop.base)} → ",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} → ${n.drop?.stay?uv(n.drop.base):",
+  "raw": "${tn(r,n)} → ${n.drop?.stay?uv(n.drop.base):",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#} → {0#}",
+  "raw": "${t.from} → ${t.to}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "{0#}% less ship damage · +{0#}% ship speed",
+  "raw": "${Math.round(l.fleetWearCut*100*e)}% less ship damage · +${Math.round(l.fleetSpeed*e*100)}% ship speed",
+  "file": "hq-kzpLcrL5.js"
+ },
+ {
+  "norm": "{0#}% of service life used",
+  "raw": "${Qi(d)}% of service life used",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "{0#}% used of {0#}",
+  "raw": "${Math.round(e.km/e.life*100)}% used of ${c(e.life)}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "norm": "{0#}'s hull is under {0#}%: it sails slower until repaired",
+  "raw": "${r.name}'s hull is under ${a.hullSlow[a.hullSlow.length-1][0]}%: it sails slower until repaired",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#}'s hull is worn out — repair it to deliver",
+  "raw": "${t.name}'s hull is worn out — repair it to deliver",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#}'s hull is worn out — repair it to sail",
+  "raw": "${e}'s hull is worn out — repair it to sail",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#}'s hull is worn out — repair it to sell",
+  "raw": "${n.name}'s hull is worn out — repair it to sell",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#}'s hull is worn out: repair it in port",
+  "raw": "${r.name}'s hull is worn out: repair it in port",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#}'s hull would wear out on the way — repair it first",
+  "raw": "${e}'s hull would wear out on the way — repair it first",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#})} · {0#}",
+  "raw": "${r.n+En(r.boxes??{})} · ${Ct(Math.max(0,r.until-i)/6e4)}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#}, {0#} new",
+  "raw": "${e.title}, ${e.badge} new",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#}/box · {0#}",
+  "raw": "${c(D)(e.pay)}/box · ${c(D)(e.pay*e.qty)}",
+  "file": "FactoryInspector-Tq8x_gkT.js"
+ },
+ {
+  "norm": "{0#}/{0#} aboard",
+  "raw": "${u(H).ship.aboard}/${u(H).ship.cap} aboard",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "{0#}/{0#} boxes",
+  "raw": "${i.relief.done}/${i.relief.target} boxes",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#}/{0#} boxes aboard",
+  "raw": "${o}/${n.cap} boxes aboard",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#}/{0#} people",
+  "raw": "${s.length}/${le(t,n)} people",
+  "file": "HqView-DMH5-dVu.js"
+ },
+ {
+  "norm": "{0#}/{0#} {0#} waiting for a truck",
+  "raw": "${r.stock}/${bn(r)} ${r.color} waiting for a truck",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "{0#}: a golden container is waiting in your inbox",
+  "raw": "${n}: a golden container is waiting in your inbox",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#}: black level {0#}",
+  "raw": "${a}: black level ${u}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#}: empty",
+  "raw": "${bn[n.value].name}: empty",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "{0#}: you won a golden container. Open it here or in the War dock: it holds one item for your war ship or its captain.",
+  "raw": "${n}: you won a golden container. Open it here or in the War dock: it holds one item for your war ship or its captain.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#}: {0#} ({0#}%)",
+  "raw": "${s(E)(e)}: ${s(S)(l)} (${Math.round(l/c.value*100)}%)",
+  "file": "StatisticsView-CHsF3mH7.js"
+ },
+ {
+  "norm": "{0#}: {0#} evolved",
+  "raw": "${o.name}: ${s} evolved",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#}: {0#} is level {0#} now",
+  "raw": "${a.name}: ${o.name} is level ${a.lvl[n]} now",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "{0#}addChildAt: The index {0#} supplied is out of bounds {0#}",
+  "raw": "${e}addChildAt: The index ${t} supplied is out of bounds ${n.length}",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "norm": "{0#}d {0#}h",
+  "raw": "${Math.floor(e/1440)}d ${Math.floor(e%1440/60)}h",
+  "file": "TendersView-nb_yu61_.js"
+ },
+ {
+  "norm": "{0#}h ${String(Math.floor(e%60)).padStart(2,",
+  "raw": "${Math.floor(e/60)}h ${String(Math.floor(e%60)).padStart(2,",
+  "file": "TendersView-nb_yu61_.js"
+ },
+ {
+  "norm": "{0#}h of port charter",
+  "raw": "${u(e)}h of port charter",
+  "file": "hq-kzpLcrL5.js"
+ },
+ {
+  "norm": "{0#}h to get ready, then {0#}h of fighting.",
+  "raw": "${w.prepH}h to get ready, then ${w.fightH}h of fighting.",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "{0#}k km",
+  "raw": "${e.life/1e3}k km",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "{0#}–{0#} boxes · {0#} · own a {0#}",
+  "raw": "${e.q[0]}–${e.q[1]} boxes · ${r} · own a ${n.name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} ${n.name??e.w.port[n.region].name+",
+  "raw": "} ${n.name??e.w.port[n.region].name+",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} HQ${s?.city?",
+  "raw": "} HQ${s?.city?",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "} delivered to {0#} · {0#}",
+  "raw": "} delivered to ${i.w.port[a.port].name} · ${Ps(a.reward)}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "} for $${s.toLocaleString(",
+  "raw": "} for $${s.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} for {0#}${r.order?",
+  "raw": "} for ${r.shipName(n.ship)}${r.order?",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} in ${e?.at?a(e.at):",
+  "raw": "} in ${e?.at?a(e.at):",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} in your {0#} depot. Rent of {0#} has been paid to your account.",
+  "raw": "} in your ${r} depot. Rent of ${Ei(t)} has been paid to your account.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} into your depot${r.order?",
+  "raw": "} into your depot${r.order?",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} leads {0#} now: the leader ${r?.name??",
+  "raw": "} leads ${t.name} now: the leader ${r?.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} to a buy order${r.order?",
+  "raw": "} to a buy order${r.order?",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} to level {0#}",
+  "raw": "} to level ${n.lvl+1}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} to the dealer for $${ci(n).toLocaleString(",
+  "raw": "} to the dealer for $${ci(n).toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} to {0#}",
+  "raw": "} to ${a(n.to)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} {0#} to the port in {0#} for {0#}",
+  "raw": "} ${n.color} to the port in ${a(n.port)} for ${q_(-o)}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} · $${e.cost.toLocaleString(",
+  "raw": "} · $${e.cost.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "} · {0#}",
+  "raw": "} · ${n.w.port[_.region].name}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "} – {0#}",
+  "raw": "} – ${e.w.port[t.region].name}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "}*. Press *${e.loaded?",
+  "raw": "}*. Press *${e.loaded?",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "norm": "}: {0#}",
+  "raw": "}: ${n.subject.trim()}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "}: {0#} boxes",
+  "raw": "}: ${En(c.stock)} boxes",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "}{0#} $${e.amt.toLocaleString(",
+  "raw": "}${e.name} $${e.amt.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "norm": "}{0#} left",
+  "raw": "}${Ct(o.t)} left",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "}{0#} {0#}",
+  "raw": "}${j(t)} ${O[e].label.toLowerCase()}",
+  "file": "CaptainView-BSLXomwY.js"
+ },
+ {
+  "norm": "}{0#}% · ${v>1?",
+  "raw": "}${Math.round((v-1)*100)}% · ${v>1?",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "norm": "· {0#}",
+  "raw": "· ${u(D)(mr(e,Y(e.key,q(e.color,u(H).ship.free),J(e.color,u(H).ship.free,1))))}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "norm": "· {0#} in depots",
+  "raw": "· ${e.depot} in depots",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "norm": "“{0#}” by {0#}",
+  "raw": "“${t.text}” by ${t.company}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "“{0#}” to {0#} companies",
+  "raw": "“${t.text}” to ${t.companies} companies",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "norm": "−{0#} / +{0#}",
+  "raw": "−${q(j.logisticsFuelCut*e)} / +${q(j.logisticsSpeed*e)}",
+  "file": "GuideView-GsMncSMN.js"
+ },
+ {
+  "norm": "−{0#} fuel",
+  "raw": "−${n(r.logistics.fuel*i)} fuel",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "−{0#} ship damage",
+  "raw": "−${n(r.fleet.wear*i)} ship damage",
+  "file": "evolve-D10UA7On.js"
+ },
+ {
+  "norm": "−{0#}% fuel per km · +{0#}% truck speed",
+  "raw": "−${Math.round(l.logisticsFuelCut*e*100)}% fuel per km · +${Math.round(l.logisticsSpeed*e*100)}% truck speed",
+  "file": "hq-kzpLcrL5.js"
+ }
+]

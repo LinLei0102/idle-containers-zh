@@ -1,0 +1,226 @@
+[
+ {
+  "key": "It opens at level {0?}: found one for {1?}, or ask to join one.",
+  "raw": "It opens at level ${M.foundLvl}: found one for ${K(M.foundCost)}, or ask to join one."
+ },
+ {
+  "key": "Pin a note: up to {0?} notes stay on the board until the leader removes them.",
+  "raw": "Pin a note: up to ${M.board.notes} notes stay on the board until the leader removes them."
+ },
+ {
+  "key": "Message all: the message lands in every member's inbox, up to {0?} times an hour.",
+  "raw": "Message all: the message lands in every member's inbox, up to ${M.board.perHour} times an hour."
+ },
+ {
+  "key": "Rally call: a banner at the top of every member's screen for {0?} hours, with a button to the right page. A new one can be sent {1?} minutes after the last.",
+  "raw": "Rally call: a banner at the top of every member's screen for ${M.board.rallyH} hours, with a button to the right page. A new one can be sent ${M.board.rallyGapMin} minutes after the last."
+ },
+ {
+  "key": "The fund gets {0?} of that pay when the ship was filled in time, and {1?} when it was not.",
+  "raw": "The fund gets ${q(M.deal.fundHit)} of that pay when the ship was filled in time, and ${q(M.deal.fundMiss)} when it was not."
+ },
+ {
+  "key": "Their trucks there drive {0?} faster and earn {1?} more on haul jobs.",
+  "raw": "Their trucks there drive ${q(I.truckSpeed)} faster and earn ${q(I.haulBonus)} more on haul jobs."
+ },
+ {
+  "key": "Every day at {0?}:00 (Vienna time) the fund gets {1?} for every player factory standing in it.",
+  "raw": "Every day at ${I.payHour}:00 (Vienna time) the fund gets ${K(I.perFactory)} for every player factory standing in it."
+ },
+ {
+  "key": "An alliance can hold {0?} ports, a company on its own {1?}.",
+  "raw": "An alliance can hold ${v.maxPorts} ports, a company on its own ${v.maxSolo}."
+ },
+ {
+  "key": "{0?}h to get ready, then {1?}h of fighting.",
+  "raw": "${w.prepH}h to get ready, then ${w.fightH}h of fighting."
+ },
+ {
+  "key": "The fund gets {0?} a point for a win and {1?} a point for a loss.",
+  "raw": "The fund gets ${K(w.fundWin)} a point for a win and ${K(w.fundLose)} a point for a loss."
+ },
+ {
+  "key": "It must be more than {0?} km from every port and more than {1?} km from another company's headquarters.",
+  "raw": "It must be more than ${N.hqPortKm} km from every port and more than ${N.hqGapKm} km from another company's headquarters."
+ },
+ {
+  "key": "A new factory makes {0?} containers an hour, and every level adds {1?} more.",
+  "raw": "A new factory makes ${N.facRate} containers an hour, and every level adds ${N.facRatePerLvl} more."
+ },
+ {
+  "key": "The yard holds {0?} containers, plus {1?} for every level.",
+  "raw": "The yard holds ${N.facCap} containers, plus ${N.facCapPerLvl} for every level."
+ },
+ {
+  "key": "A factory can stand up to {0?} km from its port and at least {1?} km from any other factory.",
+  "raw": "A factory can stand up to ${A.maxKm} km from its port and at least ${A.gapKm} km from any other factory."
+ },
+ {
+  "key": "The further inland, the more it makes: up to +{0?} at {1?} km.",
+  "raw": "The further inland, the more it makes: up to +${q(A.maxBoost)} at ${A.maxKm} km."
+ },
+ {
+  "key": "From level {0?} you can open a depot in any port for {1?}.",
+  "raw": "From level ${D.depotAbroad} you can open a depot in any port for ${K(N.magCost)}."
+ },
+ {
+  "key": "It holds only {0?} containers and costs {1?} a container every {2?}.",
+  "raw": "It holds only ${N.publicCap} containers and costs ${K(N.storeFee)} a container every ${J(N.tick)}."
+ },
+ {
+  "key": "It carries {0?} containers and {1?} black one. It loads regular ones only at the five alliance bases, from your alliance's depot there.",
+  "raw": "It carries ${R.boxes} containers and ${R.black} black one. It loads regular ones only at the five alliance bases, from your alliance's depot there."
+ },
+ {
+  "key": "Your war ship takes {0?} at a time from a base depot to the open sea base. A Neo-Panamax takes {1?} and the alliance ship its whole hold, both in a convoy.",
+  "raw": "Your war ship takes ${R.boxes} at a time from a base depot to the open sea base. A Neo-Panamax takes ${Z.cap} and the alliance ship its whole hold, both in a convoy."
+ },
+ {
+  "key": "Once {0?} containers are there, the leader builds it for {1?} from the alliance fund. Before that it makes nothing.",
+  "raw": "Once ${Y.levels[0].boxes} containers are there, the leader builds it for ${K(Y.levels[0].cost)} from the alliance fund. Before that it makes nothing."
+ },
+ {
+  "key": "At most {0?} wait for each member and {1?} for the alliance. Then it stops making more.",
+  "raw": "At most ${Y.room} wait for each member and ${Y.allyRoom} for the alliance. Then it stops making more."
+ },
+ {
+  "key": "It opens at level {0?}, costs {1?} and needs {2?} workers of the top rank.",
+  "raw": "It opens at level ${Z.lvl}, costs ${K(Z.cost)} and needs ${R.neo.crew} workers of the top rank."
+ },
+ {
+  "key": "It needs at least one cargo ship and 1 to {0?} war ships of the alliance. Up to {1?} Neo-Panamaxes can sail together.",
+  "raw": "It needs at least one cargo ship and 1 to ${X.max} war ships of the alliance. Up to ${X.max} Neo-Panamaxes can sail together."
+ },
+ {
+  "key": "The departure is {0?} minutes to {1?} hours ahead, and never before the first cargo ship can be at the Black terminal.",
+  "raw": "The departure is ${X.minMin} minutes to ${X.maxH} hours ahead, and never before the first cargo ship can be at the Black terminal."
+ },
+ {
+  "key": "A Neo-Panamax brings up to {0?} black containers for its owner, the alliance ship up to {1?} for the alliance.",
+  "raw": "A Neo-Panamax brings up to ${R.neo.hold} black containers for its owner, the alliance ship up to ${X.allyHold} for the alliance."
+ },
+ {
+  "key": "A war ship takes up to {0?} containers and {1?} black one.",
+  "raw": "A war ship takes up to ${R.boxes} containers and ${R.black} black one."
+ },
+ {
+  "key": "You can sell them on the Market for {0?} to {1?} each.",
+  "raw": "You can sell them on the Market for ${K(R.market.min)} to ${K(R.market.max)} each."
+ },
+ {
+  "key": "The Fleet, Logistics, Crew, Legal and Idle buildings, the Academy and the Research lab evolve at level {0?}. They turn black and get {1?} black levels, paid with black containers and money.",
+  "raw": "The Fleet, Logistics, Crew, Legal and Idle buildings, the Academy and the Research lab evolve at level ${j.maxLevel}. They turn black and get ${F.black.length} black levels, paid with black containers and money."
+ },
+ {
+  "key": "The war ship evolves at ship level {0?}: more attack and health, and {1?} black levels after it.",
+  "raw": "The war ship evolves at ship level ${F.ship.lvl}: more attack and health, and ${F.black.length} black levels after it."
+ },
+ {
+  "key": "An alliance upgrade, the alliance ship and the open sea base evolve once at their top level, for {0?} black containers of the alliance and {1?} from the fund. It counts as one more level.",
+  "raw": "An alliance upgrade, the alliance ship and the open sea base evolve once at their top level, for ${F.ally.black} black containers of the alliance and ${K(F.ally.cost)} from the fund. It counts as one more level."
+ },
+ {
+  "key": "The Crew building decides how many workers you can have, from {0?} to {1?} beds.",
+  "raw": "The Crew building decides how many workers you can have, from ${j.crewBeds[0]} to ${j.crewBeds[j.crewBeds.length-1]} beds."
+ },
+ {
+  "key": "The wage is {0?} plus {1?} for every company level.",
+  "raw": "The wage is ${K(N.wageBase)} plus ${K(N.wagePerLvl)} for every company level."
+ },
+ {
+  "key": "In an alliance, Shared crews adds up to {0?} more beds.",
+  "raw": "In an alliance, Shared crews adds up to ${M.perks.crew.cost.length} more beds."
+ },
+ {
+  "key": "The lab gives {0?} points in all, spread over its {1?} levels: {2?} of every rank in the three trees.",
+  "raw": "The lab gives ${xe(L.maxLevel)} points in all, spread over its ${L.maxLevel} levels: ${q(L.share)} of every rank in the three trees."
+ },
+ {
+  "key": "The War dock holds your war ship. It opens at company level {0?} for {1?}.",
+  "raw": "The War dock holds your war ship. It opens at company level ${T.unlock} for ${K(T.price)}."
+ },
+ {
+  "key": "The war ship starts with {0?} attack and {1?} health.",
+  "raw": "The war ship starts with ${T.atk} attack and ${T.hp} health."
+ },
+ {
+  "key": "A money upgrade adds {0?} attack or {1?} health. There is no top level.",
+  "raw": "A money upgrade adds ${T.up.atk.per} attack or ${T.up.hp.per} health. There is no top level."
+ },
+ {
+  "key": "Level 2 needs {0?} worker, level 3 needs {1?}, level 4 needs {2?}, and every level far more than the last.",
+  "raw": "Level 2 needs ${b(1)} worker, level 3 needs ${b(2)}, level 4 needs ${b(3)}, and every level far more than the last."
+ },
+ {
+  "key": "An item can go up to +{0?}, but never higher than your ship level.",
+  "raw": "An item can go up to +${T.itemUp.max}, but never higher than your ship level."
+ },
+ {
+  "key": "Each + adds {0?} of the item's strength and costs money and Megalodon teeth.",
+  "raw": "Each + adds ${q(T.itemUp.per)} of the item's strength and costs money and Megalodon teeth."
+ },
+ {
+  "key": "Each level up to {0?} is {1?} stronger than the one before, each level after that {2?}.",
+  "raw": "Each level up to ${T.boss.until} is ${q(T.boss.grow-1)} stronger than the one before, each level after that ${q(T.boss.then-1)}."
+ },
+ {
+  "key": "It adds {0?} to alliance contract pay and {1?} to war points.",
+  "raw": "It adds ${q(T.allyDeal)} to alliance contract pay and ${q(T.allyWar)} to war points."
+ },
+ {
+  "key": "Your ship hits first, then the monster. Each hit does {0?} to {1?} of the attack.",
+  "raw": "Your ship hits first, then the monster. Each hit does ${q(1-T.spread)} to ${q(1+T.spread)} of the attack."
+ },
+ {
+  "key": "A quiet city pays up to {0?} more, a busy one up to {1?} less.",
+  "raw": "A quiet city pays up to ${q(Oe.max-1)} more, a busy one up to ${q(1-Oe.min)} less."
+ },
+ {
+  "key": "Tenders stay open for {0?} to {1?}.",
+  "raw": "Tenders stay open for ${J(E.open[0])} to ${J(E.open[1])}."
+ },
+ {
+  "key": "A job pays {0?} to {1?} a container, multiplied by the truck's haul pay.",
+  "raw": "A job pays ${K(N.jobPay[0])} to ${K(N.jobPay[1])} a container, multiplied by the truck's haul pay."
+ },
+ {
+  "key": "Now and then a local shipyard sells one new ship {0?} to {1?} below list price for {2?} to {3?} hours.",
+  "raw": "Now and then a local shipyard sells one new ship ${q(z.off[0])} to ${q(z.off[1])} below list price for ${z.hours[0]} to ${z.hours[1]} hours."
+ },
+ {
+  "key": "Bring {0?} or more and your fuel is {1?} cheaper for {2?} hours.",
+  "raw": "Bring ${N.relief.fuelBoxes} or more and your fuel is ${q(e.fuelCut)} cheaper for ${e.fuelH} hours."
+ },
+ {
+  "key": "Winners are paid {0?} a container and get a golden container, everyone else {1?} a container.",
+  "raw": "Winners are paid ${K(ke.pay)} a container and get a golden container, everyone else ${K(ke.lose)} a container."
+ },
+ {
+  "key": "The price starts at {0?} times the event pay and never goes below {1?} times.",
+  "raw": "The price starts at ${k.start} times the event pay and never goes below ${k.floor} times."
+ },
+ {
+  "key": "Every {0?} to {1?} hours the rush moves to another port and colour, shown {2?} minutes ahead.",
+  "raw": "Every ${k.every[0]} to ${k.every[1]} hours the rush moves to another port and colour, shown ${k.previewMin} minutes ahead."
+ },
+ {
+  "key": "A present holds between {0?} and {1?}. Nobody knows how much before it is opened.",
+  "raw": "A present holds between ${K(O.cash[0])} and ${K(O.cash[1])}. Nobody knows how much before it is opened."
+ },
+ {
+  "key": "Up to {0?} float at once, and a new one comes every {1?} minutes.",
+  "raw": "Up to ${O.max} float at once, and a new one comes every ${O.everyMin} minutes."
+ },
+ {
+  "key": "With less than {0?} and no loan, the Loan button next to your balance gives you {1?}.",
+  "raw": "With less than ${K(N.loanTrigger)} and no loan, the Loan button next to your balance gives you ${K(N.loanAmount)}."
+ },
+ {
+  "key": "You pay it back with {0?} on top: {1?} of everything you earn goes to it until it is paid.",
+  "raw": "You pay it back with ${q(N.loanFee)} on top: ${q(N.loanRepayCut)} of everything you earn goes to it until it is paid."
+ },
+ {
+  "key": "Send your invite link from Settings. When a new player who joined with it reaches level {0?}, you get a free {1?}.",
+  "raw": "Send your invite link from Settings. When a new player who joined with it reaches level ${we.lvl}, you get a free ${x[we.cls].name}."
+ }
+]

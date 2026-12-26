@@ -1,0 +1,2302 @@
+[
+{
+"i": 0,
+"s": "text",
+"en": "Online now"
+},
+{
+"i": 1,
+"s": "text",
+"en": "Online: one shared world with real players. Your company is saved on the server, so log in from any browser."
+},
+{
+"i": 2,
+"s": "text",
+"en": "Only a Neo-Panamax convoy takes more cargo ships"
+},
+{
+"i": 3,
+"s": "text",
+"en": "Only a Neo-Panamax fetches what waits for you, in a convoy."
+},
+{
+"i": 4,
+"s": "text",
+"en": "Only a convoy brings black containers home: cargo ships and the war ships that guard them."
+},
+{
+"i": 5,
+"s": "text",
+"en": "Only a parked truck can be moved"
+},
+{
+"i": 6,
+"s": "text",
+"en": "Only a parked truck can be sold"
+},
+{
+"i": 7,
+"s": "text",
+"en": "Only free ships join: not on a contract, not for sale, not under repair."
+},
+{
+"i": 8,
+"s": "text",
+"en": "Only free ships join: not on a contract, not for sale, not under repair. Any other order takes a ship out of its convoy."
+},
+{
+"i": 9,
+"s": "text",
+"en": "Only the Harbour master of this port sees it: pays more"
+},
+{
+"i": 10,
+"s": "text",
+"en": "Only the leader builds and upgrades it"
+},
+{
+"i": 11,
+"s": "text",
+"en": "Only the leader builds and upgrades it."
+},
+{
+"i": 12,
+"s": "text",
+"en": "Only the leader buys upgrades"
+},
+{
+"i": 13,
+"s": "text",
+"en": "Only the leader can declare a war"
+},
+{
+"i": 14,
+"s": "text",
+"en": "Only the leader can do that"
+},
+{
+"i": 15,
+"s": "text",
+"en": "Only the leader can send the alliance ship"
+},
+{
+"i": 16,
+"s": "text",
+"en": "Only the leader evolves it"
+},
+{
+"i": 17,
+"s": "text",
+"en": "Only the leader schedules the alliance boss"
+},
+{
+"i": 18,
+"s": "text",
+"en": "Only the other player steers the group. You can leave at any time."
+},
+{
+"i": 19,
+"s": "text",
+"en": "Only the ships you picked go out while you're away."
+},
+{
+"i": 20,
+"s": "text",
+"en": "Only war containers can go straight to a port"
+},
+{
+"i": 21,
+"s": "text",
+"en": "Only war ships and Neo-Panamaxes sail the open ocean"
+},
+{
+"i": 22,
+"s": "text",
+"en": "Only war ships, Neo-Panamaxes and the alliance ship can sail to the open sea base. Your other ships bring containers as far as the alliance bases."
+},
+{
+"i": 23,
+"s": "text",
+"en": "Only who planned it can call it off"
+},
+{
+"i": 24,
+"s": "text",
+"en": "Only who planned it can do that"
+},
+{
+"i": 25,
+"s": "text",
+"en": "Only your alliance's members read this."
+},
+{
+"i": 26,
+"s": "text",
+"en": "Open"
+},
+{
+"i": 27,
+"s": "text",
+"en": "Open a depot in any harbour"
+},
+{
+"i": 28,
+"s": "text",
+"en": "Open a factory first"
+},
+{
+"i": 29,
+"s": "text",
+"en": "Open a factory first: your team is its colour."
+},
+{
+"i": 30,
+"s": "text",
+"en": "Open all ({0})"
+},
+{
+"i": 31,
+"s": "text",
+"en": "Open all your golden containers at once, or skip the opening to see what you got."
+},
+{
+"i": 32,
+"s": "text",
+"en": "Open contracts"
+},
+{
+"i": 33,
+"s": "text",
+"en": "Open factory"
+},
+{
+"i": 34,
+"s": "text",
+"en": "Open ocean"
+},
+{
+"i": 35,
+"s": "text",
+"en": "Open port"
+},
+{
+"i": 36,
+"s": "text",
+"en": "Open sea"
+},
+{
+"i": 37,
+"s": "text",
+"en": "Open sea and convoys"
+},
+{
+"i": 38,
+"s": "text",
+"en": "Open sea base"
+},
+{
+"i": 39,
+"s": "text",
+"en": "Open sea base and convoys"
+},
+{
+"i": 40,
+"s": "text",
+"en": "Open ship"
+},
+{
+"i": 41,
+"s": "text",
+"en": "Open the Alliance tab"
+},
+{
+"i": 42,
+"s": "text",
+"en": "Open the HQ"
+},
+{
+"i": 43,
+"s": "text",
+"en": "Open the Open sea tab"
+},
+{
+"i": 44,
+"s": "text",
+"en": "Open the Overview"
+},
+{
+"i": 45,
+"s": "text",
+"en": "Open the Research lab"
+},
+{
+"i": 46,
+"s": "text",
+"en": "Open the Research lab on your HQ campus (company level {0}) to get research points."
+},
+{
+"i": 47,
+"s": "text",
+"en": "Open the War dock"
+},
+{
+"i": 48,
+"s": "text",
+"en": "Open the War dock first"
+},
+{
+"i": 49,
+"s": "text",
+"en": "Open the War dock on your HQ campus (company level {0}, {1})."
+},
+{
+"i": 50,
+"s": "text",
+"en": "Open the War dock on your HQ campus to join the fight."
+},
+{
+"i": 51,
+"s": "text",
+"en": "Open the convoys"
+},
+{
+"i": 52,
+"s": "text",
+"en": "Open the factory gate"
+},
+{
+"i": 53,
+"s": "text",
+"en": "Open the fleet"
+},
+{
+"i": 54,
+"s": "text",
+"en": "Open the map"
+},
+{
+"i": 55,
+"s": "text",
+"en": "Open the skill tree"
+},
+{
+"i": 56,
+"s": "text",
+"en": "Open the whole fleet"
+},
+{
+"i": 57,
+"s": "text",
+"en": "Open to wars"
+},
+{
+"i": 58,
+"s": "text",
+"en": "Open to wars, an alliance can challenge another open one with an alliance ship of the same level. In 8 hours the most points wins: a box the alliance ship delivers counts 2, one from your own ship 1. Wars won are the alliance ranking."
+},
+{
+"i": 59,
+"s": "text",
+"en": "Open truck"
+},
+{
+"i": 60,
+"s": "text",
+"en": "Open your alliance to wars first"
+},
+{
+"i": 61,
+"s": "text",
+"en": "Open your alliance to wars to challenge others and be challenged. Wars won are the alliance ranking."
+},
+{
+"i": 62,
+"s": "text",
+"en": "Open ·"
+},
+{
+"i": 63,
+"s": "text",
+"en": "Opened"
+},
+{
+"i": 64,
+"s": "text",
+"en": "Opened the Academy"
+},
+{
+"i": 65,
+"s": "text",
+"en": "Opened the Research lab"
+},
+{
+"i": 66,
+"s": "text",
+"en": "Opened the War dock"
+},
+{
+"i": 67,
+"s": "text",
+"en": "Opened the alliance to wars"
+},
+{
+"i": 68,
+"s": "text",
+"en": "Opened today"
+},
+{
+"i": 69,
+"s": "text",
+"en": "Opened today:"
+},
+{
+"i": 70,
+"s": "text",
+"en": "Opening the golden container…"
+},
+{
+"i": 71,
+"s": "text",
+"en": "Optical sight"
+},
+{
+"i": 72,
+"s": "text",
+"en": "Optional"
+},
+{
+"i": 73,
+"s": "text",
+"en": "Or send a Neo-Panamax"
+},
+{
+"i": 74,
+"s": "text",
+"en": "Order is gone"
+},
+{
+"i": 75,
+"s": "text",
+"en": "Order of the deep"
+},
+{
+"i": 76,
+"s": "text",
+"en": "Order {0}"
+},
+{
+"i": 77,
+"s": "text",
+"en": "Orders"
+},
+{
+"i": 78,
+"s": "text",
+"en": "Origin not allowed"
+},
+{
+"i": 79,
+"s": "text",
+"en": "Other"
+},
+{
+"i": 80,
+"s": "text",
+"en": "Other members can bring their own Neo-Panamax and war ship into a Neo-Panamax convoy."
+},
+{
+"i": 81,
+"s": "text",
+"en": "Others are sailing with you"
+},
+{
+"i": 82,
+"s": "text",
+"en": "Others pay per slot per 24h."
+},
+{
+"i": 83,
+"s": "text",
+"en": "Our Discord"
+},
+{
+"i": 84,
+"s": "text",
+"en": "Output"
+},
+{
+"i": 85,
+"s": "text",
+"en": "Outsource hauling"
+},
+{
+"i": 86,
+"s": "text",
+"en": "Overtime"
+},
+{
+"i": 87,
+"s": "text",
+"en": "Overview"
+},
+{
+"i": 88,
+"s": "text",
+"en": "Own boxes"
+},
+{
+"i": 89,
+"s": "text",
+"en": "Own depot · level {0}"
+},
+{
+"i": 90,
+"s": "text",
+"en": "Own depot: list orders, no fees"
+},
+{
+"i": 91,
+"s": "text",
+"en": "Own factory run"
+},
+{
+"i": 92,
+"s": "text",
+"en": "Owned by another alliance, it must defend it."
+},
+{
+"i": 93,
+"s": "text",
+"en": "Owned by nobody, it's a global war: every alliance hears about it and any can join until it ends."
+},
+{
+"i": 94,
+"s": "text",
+"en": "Owned by nobody, it's a global war: every alliance hears about it and any that isn't in another war can join until it ends."
+},
+{
+"i": 95,
+"s": "text",
+"en": "PAID"
+},
+{
+"i": 96,
+"s": "text",
+"en": "PORT"
+},
+{
+"i": 97,
+"s": "text",
+"en": "PORT SUPPLY"
+},
+{
+"i": 98,
+"s": "text",
+"en": "Pack your Neo-Panamax: it brings them to the base and helps to upgrade it."
+},
+{
+"i": 99,
+"s": "text",
+"en": "Paid box by box"
+},
+{
+"i": 100,
+"s": "text",
+"en": "Paid off the emergency loan"
+},
+{
+"i": 101,
+"s": "text",
+"en": "Paid on delivery"
+},
+{
+"i": 102,
+"s": "text",
+"en": "Paid to you for each of your containers"
+},
+{
+"i": 103,
+"s": "text",
+"en": "Paid truck work"
+},
+{
+"i": 104,
+"s": "text",
+"en": "Paid work for your trucks when they aren't busy with your own boxes. Take a job and a free truck here drives it: you earn per box, or keep a share of the boxes in box mode. Reserve one and the next truck that frees up takes it."
+},
+{
+"i": 105,
+"s": "text",
+"en": "Paid!"
+},
+{
+"i": 106,
+"s": "text",
+"en": "Pamplona"
+},
+{
+"i": 107,
+"s": "text",
+"en": "Panamax"
+},
+{
+"i": 108,
+"s": "text",
+"en": "Paris"
+},
+{
+"i": 109,
+"s": "text",
+"en": "Parked"
+},
+{
+"i": 110,
+"s": "text",
+"en": "Parked trucks can also be moved from the Fleet page and from the truck panel."
+},
+{
+"i": 111,
+"s": "text",
+"en": "Password"
+},
+{
+"i": 112,
+"s": "text",
+"en": "Password reset is not available yet"
+},
+{
+"i": 113,
+"s": "text",
+"en": "Past its service life: wears twice as fast"
+},
+{
+"i": 114,
+"s": "text",
+"en": "Patch notes"
+},
+{
+"i": 115,
+"s": "text",
+"en": "Patch notes: click the version number to read them."
+},
+{
+"i": 116,
+"s": "text",
+"en": "Patched hull"
+},
+{
+"i": 117,
+"s": "text",
+"en": "Pause"
+},
+{
+"i": 118,
+"s": "text",
+"en": "Pause the tour"
+},
+{
+"i": 119,
+"s": "text",
+"en": "Pause the tour (Esc)"
+},
+{
+"i": 120,
+"s": "text",
+"en": "Paused for the war"
+},
+{
+"i": 121,
+"s": "text",
+"en": "Pay back your current loan first"
+},
+{
+"i": 122,
+"s": "text",
+"en": "Pay cash"
+},
+{
+"i": 123,
+"s": "text",
+"en": "Pay heat"
+},
+{
+"i": 124,
+"s": "text",
+"en": "Pay in boxes"
+},
+{
+"i": 125,
+"s": "text",
+"en": "Pay per box"
+},
+{
+"i": 126,
+"s": "text",
+"en": "Pays for every ship you own while you are offline, for a few hours. Every level adds hours."
+},
+{
+"i": 127,
+"s": "text",
+"en": "Pays per ship per hour, by model: {0}."
+},
+{
+"i": 128,
+"s": "text",
+"en": "Pea coat"
+},
+{
+"i": 129,
+"s": "text",
+"en": "Per hour"
+},
+{
+"i": 130,
+"s": "text",
+"en": "Pick & sail"
+},
+{
+"i": 131,
+"s": "text",
+"en": "Pick & sail and Take & sail no longer take a long way round when you have boxes in many places."
+},
+{
+"i": 132,
+"s": "text",
+"en": "Pick a Neo-Panamax"
+},
+{
+"i": 133,
+"s": "text",
+"en": "Pick a colour"
+},
+{
+"i": 134,
+"s": "text",
+"en": "Pick a company to write to"
+},
+{
+"i": 135,
+"s": "text",
+"en": "Pick a logo"
+},
+{
+"i": 136,
+"s": "text",
+"en": "Pick a message to read it, or write a new one."
+},
+{
+"i": 137,
+"s": "text",
+"en": "Pick a name of your own"
+},
+{
+"i": 138,
+"s": "text",
+"en": "Pick a port for your first factory"
+},
+{
+"i": 139,
+"s": "text",
+"en": "Pick a port. Your factory makes its colour."
+},
+{
+"i": 140,
+"s": "text",
+"en": "Pick a spot on the map"
+},
+{
+"i": 141,
+"s": "text",
+"en": "Pick a tender on the left."
+},
+{
+"i": 142,
+"s": "text",
+"en": "Pick a time that is still to come"
+},
+{
+"i": 143,
+"s": "text",
+"en": "Pick a time within the next two days"
+},
+{
+"i": 144,
+"s": "text",
+"en": "Pick an image file"
+},
+{
+"i": 145,
+"s": "text",
+"en": "Pick an item to see it, equip it or scrap it."
+},
+{
+"i": 146,
+"s": "text",
+"en": "Pick another alliance"
+},
+{
+"i": 147,
+"s": "text",
+"en": "Pick another port"
+},
+{
+"i": 148,
+"s": "text",
+"en": "Pick its port and spot on the world map: further inland makes more, but trucks drive further."
+},
+{
+"i": 149,
+"s": "text",
+"en": "Pick one domain and specialise in it. You can only run one at a time. Demolishing gives back {0}% of what you spent, and you can then build another."
+},
+{
+"i": 150,
+"s": "text",
+"en": "Pick up + deliver"
+},
+{
+"i": 151,
+"s": "text",
+"en": "Pick up:"
+},
+{
+"i": 152,
+"s": "text",
+"en": "Pick your own name when you create an account."
+},
+{
+"i": 153,
+"s": "text",
+"en": "Pick-ups are blue on the timeline and the delivery is yellow."
+},
+{
+"i": 154,
+"s": "text",
+"en": "Pin a note"
+},
+{
+"i": 155,
+"s": "text",
+"en": "Pinned a note on the alliance board"
+},
+{
+"i": 156,
+"s": "text",
+"en": "Piraeus"
+},
+{
+"i": 157,
+"s": "text",
+"en": "Pirate boat"
+},
+{
+"i": 158,
+"s": "text",
+"en": "Pirate bounty"
+},
+{
+"i": 159,
+"s": "text",
+"en": "Pirate flagship"
+},
+{
+"i": 160,
+"s": "text",
+"en": "Pirate raider"
+},
+{
+"i": 161,
+"s": "text",
+"en": "Pirates"
+},
+{
+"i": 162,
+"s": "text",
+"en": "Place a new factory anywhere on the map, up to 300 km from its port. Further inland makes up to 50% more, but trucks drive further."
+},
+{
+"i": 163,
+"s": "text",
+"en": "Place your HQ"
+},
+{
+"i": 164,
+"s": "text",
+"en": "Place your headquarters on the map"
+},
+{
+"i": 165,
+"s": "text",
+"en": "Plan a convoy"
+},
+{
+"i": 166,
+"s": "text",
+"en": "Plan convoys: up to five Neo-Panamaxes and five war ships gather at the Black terminal and sail together."
+},
+{
+"i": 167,
+"s": "text",
+"en": "Plan it on Alliance › Open sea › Convoys. A Neo-Panamax convoy can be planned by its owner, one with the alliance ship only by the leader."
+},
+{
+"i": 168,
+"s": "text",
+"en": "Plan the departure"
+},
+{
+"i": 169,
+"s": "text",
+"en": "Planned"
+},
+{
+"i": 170,
+"s": "text",
+"en": "Planning a convoy"
+},
+{
+"i": 171,
+"s": "text",
+"en": "Plant deals"
+},
+{
+"i": 172,
+"s": "text",
+"en": "Plate"
+},
+{
+"i": 173,
+"s": "text",
+"en": "Plate changed"
+},
+{
+"i": 174,
+"s": "text",
+"en": "Platinum"
+},
+{
+"i": 175,
+"s": "text",
+"en": "Play as a guest without an account: your company is Guest and a number for one day, and you can create an account any time to keep it."
+},
+{
+"i": 176,
+"s": "text",
+"en": "Play as guest"
+},
+{
+"i": 177,
+"s": "text",
+"en": "Play on your phone"
+},
+{
+"i": 178,
+"s": "text",
+"en": "Player"
+},
+{
+"i": 179,
+"s": "text",
+"en": "Players only"
+},
+{
+"i": 180,
+"s": "text",
+"en": "Plum"
+},
+{
+"i": 181,
+"s": "text",
+"en": "Points"
+},
+{
+"i": 182,
+"s": "text",
+"en": "Points stay until you reset the whole tree. Double-click a node to learn it."
+},
+{
+"i": 183,
+"s": "text",
+"en": "Poland"
+},
+{
+"i": 184,
+"s": "text",
+"en": "Port"
+},
+{
+"i": 185,
+"s": "text",
+"en": "Port buyers"
+},
+{
+"i": 186,
+"s": "text",
+"en": "Port charter"
+},
+{
+"i": 187,
+"s": "text",
+"en": "Port fees"
+},
+{
+"i": 188,
+"s": "text",
+"en": "Port jobs at a time here: {0}."
+},
+{
+"i": 189,
+"s": "text",
+"en": "Port jobs at a time here: {0}. Each Haulage Terminal level adds one."
+},
+{
+"i": 190,
+"s": "text",
+"en": "Port jobs pay more per box with a bigger truck"
+},
+{
+"i": 191,
+"s": "text",
+"en": "Port names on the map can be clicked."
+},
+{
+"i": 192,
+"s": "text",
+"en": "Port pays"
+},
+{
+"i": 193,
+"s": "text",
+"en": "Port strike"
+},
+{
+"i": 194,
+"s": "text",
+"en": "Port supply"
+},
+{
+"i": 195,
+"s": "text",
+"en": "Port supply sells local colours only"
+},
+{
+"i": 196,
+"s": "text",
+"en": "Port · company"
+},
+{
+"i": 197,
+"s": "text",
+"en": "Ports"
+},
+{
+"i": 198,
+"s": "text",
+"en": "Ports by contract pay:"
+},
+{
+"i": 199,
+"s": "text",
+"en": "Ports held"
+},
+{
+"i": 200,
+"s": "text",
+"en": "Ports pay you to bring them boxes."
+},
+{
+"i": 201,
+"s": "text",
+"en": "Portugal"
+},
+{
+"i": 202,
+"s": "text",
+"en": "Post"
+},
+{
+"i": 203,
+"s": "text",
+"en": "Post buy order"
+},
+{
+"i": 204,
+"s": "text",
+"en": "Post sale order"
+},
+{
+"i": 205,
+"s": "text",
+"en": "Prague"
+},
+{
+"i": 206,
+"s": "text",
+"en": "Premium freight"
+},
+{
+"i": 207,
+"s": "text",
+"en": "Press Control war ship on the world map, then click any water: it sails there from your home port, round the land."
+},
+{
+"i": 208,
+"s": "text",
+"en": "Press a container of the contract: the Market opens with its colours selected. Buy them into a ship or a depot, then press Pick & bring: the ship picks them up from your depots, sails to the base, hands them over and waits there."
+},
+{
+"i": 209,
+"s": "text",
+"en": "Press a war colour: the Market opens with the colours selected. Buy them into a ship or a depot, choose where they go, then press Pick & bring."
+},
+{
+"i": 210,
+"s": "text",
+"en": "Press a war colour: the Market opens with the colours selected. Buy them into a ship or a depot, then press Pick & bring: the ship picks them up and takes them to the war base."
+},
+{
+"i": 211,
+"s": "text",
+"en": "Price"
+},
+{
+"i": 212,
+"s": "text",
+"en": "Price / box"
+},
+{
+"i": 213,
+"s": "text",
+"en": "Price / box ($)"
+},
+{
+"i": 214,
+"s": "text",
+"en": "Price a container"
+},
+{
+"i": 215,
+"s": "text",
+"en": "Price drops as the port fills up and recovers over time. imported colours pay more."
+},
+{
+"i": 216,
+"s": "text",
+"en": "Price now"
+},
+{
+"i": 217,
+"s": "text",
+"en": "Priced well above the market, few will order."
+},
+{
+"i": 218,
+"s": "text",
+"en": "Privacy policy"
+},
+{
+"i": 219,
+"s": "text",
+"en": "Produce, haul by truck, sail contracts between 30+ ports."
+},
+{
+"i": 220,
+"s": "text",
+"en": "Production"
+},
+{
+"i": 221,
+"s": "text",
+"en": "Profile"
+},
+{
+"i": 222,
+"s": "text",
+"en": "Profile and settings"
+},
+{
+"i": 223,
+"s": "text",
+"en": "Profit / box"
+},
+{
+"i": 224,
+"s": "text",
+"en": "Profit per box"
+},
+{
+"i": 225,
+"s": "text",
+"en": "Profit/box"
+},
+{
+"i": 226,
+"s": "text",
+"en": "Profit/h"
+},
+{
+"i": 227,
+"s": "text",
+"en": "Progress"
+},
+{
+"i": 228,
+"s": "text",
+"en": "Public"
+},
+{
+"i": 229,
+"s": "text",
+"en": "Public storage"
+},
+{
+"i": 230,
+"s": "text",
+"en": "Public storage fees"
+},
+{
+"i": 231,
+"s": "text",
+"en": "Public storage ·"
+},
+{
+"i": 232,
+"s": "text",
+"en": "Pull"
+},
+{
+"i": 233,
+"s": "text",
+"en": "Pull down · {0}"
+},
+{
+"i": 234,
+"s": "text",
+"en": "Pull it down, then build one anywhere (another colour too)"
+},
+{
+"i": 235,
+"s": "text",
+"en": "Pull this factory down for {0}? Its boxes are lost. You can build another one anywhere."
+},
+{
+"i": 236,
+"s": "text",
+"en": "Pulling a factory down costs {0}"
+},
+{
+"i": 237,
+"s": "text",
+"en": "Pulling it down costs {0}. Then you can build a new one at any port, and so choose another colour."
+},
+{
+"i": 238,
+"s": "text",
+"en": "Put in"
+},
+{
+"i": 239,
+"s": "text",
+"en": "Put into the fund"
+},
+{
+"i": 240,
+"s": "text",
+"en": "Put it beside the port"
+},
+{
+"i": 241,
+"s": "text",
+"en": "Put your HQ here"
+},
+{
+"i": 242,
+"s": "text",
+"en": "Qty"
+},
+{
+"i": 243,
+"s": "text",
+"en": "Quantity"
+},
+{
+"i": 244,
+"s": "text",
+"en": "Quartermaster"
+},
+{
+"i": 245,
+"s": "text",
+"en": "Quick start"
+},
+{
+"i": 246,
+"s": "text",
+"en": "Quick start and double events"
+},
+{
+"i": 247,
+"s": "text",
+"en": "Raise minimum"
+},
+{
+"i": 248,
+"s": "text",
+"en": "Raise price"
+},
+{
+"i": 249,
+"s": "text",
+"en": "Raise the ship level to go higher."
+},
+{
+"i": 250,
+"s": "text",
+"en": "Raise the ship level to upgrade it further"
+},
+{
+"i": 251,
+"s": "text",
+"en": "Raise your war ship's level by giving it a fully trained Master."
+},
+{
+"i": 252,
+"s": "text",
+"en": "Raised by recent buying; it cools off"
+},
+{
+"i": 253,
+"s": "text",
+"en": "Rally call"
+},
+{
+"i": 254,
+"s": "text",
+"en": "Rally call sent"
+},
+{
+"i": 255,
+"s": "text",
+"en": "Random"
+},
+{
+"i": 256,
+"s": "text",
+"en": "Random island"
+},
+{
+"i": 257,
+"s": "text",
+"en": "Random name"
+},
+{
+"i": 258,
+"s": "text",
+"en": "Random port"
+},
+{
+"i": 259,
+"s": "text",
+"en": "Rangefinder"
+},
+{
+"i": 260,
+"s": "text",
+"en": "Rank"
+},
+{
+"i": 261,
+"s": "text",
+"en": "Rank {0} of {1}"
+},
+{
+"i": 262,
+"s": "text",
+"en": "Ranked by score"
+},
+{
+"i": 263,
+"s": "text",
+"en": "Ranked by wars won"
+},
+{
+"i": 264,
+"s": "text",
+"en": "Ranking and leagues"
+},
+{
+"i": 265,
+"s": "text",
+"en": "Rankings"
+},
+{
+"i": 266,
+"s": "text",
+"en": "Rare"
+},
+{
+"i": 267,
+"s": "text",
+"en": "Rare finds"
+},
+{
+"i": 268,
+"s": "text",
+"en": "Rare, epic and legendary items from golden containers are this much likelier. Up to +{0}%."
+},
+{
+"i": 269,
+"s": "text",
+"en": "Reach 25 HQ building levels"
+},
+{
+"i": 270,
+"s": "text",
+"en": "Reach your members"
+},
+{
+"i": 271,
+"s": "text",
+"en": "Read the full guide"
+},
+{
+"i": 272,
+"s": "text",
+"en": "Ready"
+},
+{
+"i": 273,
+"s": "text",
+"en": "Ready for {0}: upgrade the Academy"
+},
+{
+"i": 274,
+"s": "text",
+"en": "Ready in"
+},
+{
+"i": 275,
+"s": "text",
+"en": "Ready to open"
+},
+{
+"i": 276,
+"s": "text",
+"en": "Ready to sail"
+},
+{
+"i": 277,
+"s": "text",
+"en": "Real-time shipping tycoon"
+},
+{
+"i": 278,
+"s": "text",
+"en": "Reason"
+},
+{
+"i": 279,
+"s": "text",
+"en": "Reason (the player sees it)"
+},
+{
+"i": 280,
+"s": "text",
+"en": "Recent tenders"
+},
+{
+"i": 281,
+"s": "text",
+"en": "Recipient"
+},
+{
+"i": 282,
+"s": "text",
+"en": "Reconnecting to the game server…"
+},
+{
+"i": 283,
+"s": "text",
+"en": "Recurring costs"
+},
+{
+"i": 284,
+"s": "text",
+"en": "Refresh"
+},
+{
+"i": 285,
+"s": "text",
+"en": "Regional brewery"
+},
+{
+"i": 286,
+"s": "text",
+"en": "Regular containers for the base"
+},
+{
+"i": 287,
+"s": "text",
+"en": "Remove"
+},
+{
+"i": 288,
+"s": "text",
+"en": "Remove admin"
+},
+{
+"i": 289,
+"s": "text",
+"en": "Remove from the world"
+},
+{
+"i": 290,
+"s": "text",
+"en": "Remove note"
+},
+{
+"i": 291,
+"s": "text",
+"en": "Remove their admin role first"
+},
+{
+"i": 292,
+"s": "text",
+"en": "Removed a note from the alliance board"
+},
+{
+"i": 293,
+"s": "text",
+"en": "Removed leftover companies"
+},
+{
+"i": 294,
+"s": "text",
+"en": "Rename"
+},
+{
+"i": 295,
+"s": "text",
+"en": "Rename factory"
+},
+{
+"i": 296,
+"s": "text",
+"en": "Rename ship"
+},
+{
+"i": 297,
+"s": "text",
+"en": "Rename the group"
+},
+{
+"i": 298,
+"s": "text",
+"en": "Renamed company"
+},
+{
+"i": 299,
+"s": "text",
+"en": "Renew \\${0}"
+},
+{
+"i": 300,
+"s": "text",
+"en": "Renewed a depot lease"
+},
+{
+"i": 301,
+"s": "text",
+"en": "Rent depot space"
+},
+{
+"i": 302,
+"s": "text",
+"en": "Rent income"
+},
+{
+"i": 303,
+"s": "text",
+"en": "Rent out space"
+},
+{
+"i": 304,
+"s": "text",
+"en": "Rent out spare depot space"
+},
+{
+"i": 305,
+"s": "text",
+"en": "Rent paid"
+},
+{
+"i": 306,
+"s": "text",
+"en": "Rented"
+},
+{
+"i": 307,
+"s": "text",
+"en": "Rented space"
+},
+{
+"i": 308,
+"s": "text",
+"en": "Repair"
+},
+{
+"i": 309,
+"s": "text",
+"en": "Repair all"
+},
+{
+"i": 310,
+"s": "text",
+"en": "Repair all on the Fleet page repairs every docked ship at once."
+},
+{
+"i": 311,
+"s": "text",
+"en": "Repair your ships at any alliance base straight from the alliance Overview."
+},
+{
+"i": 312,
+"s": "text",
+"en": "Repair {0}"
+},
+{
+"i": 313,
+"s": "text",
+"en": "Repair {0} to sail"
+},
+{
+"i": 314,
+"s": "text",
+"en": "Repairs"
+},
+{
+"i": 315,
+"s": "text",
+"en": "Repairs happen in port"
+},
+{
+"i": 316,
+"s": "text",
+"en": "Replay"
+},
+{
+"i": 317,
+"s": "text",
+"en": "Reply"
+},
+{
+"i": 318,
+"s": "text",
+"en": "Research"
+},
+{
+"i": 319,
+"s": "text",
+"en": "Research lab and Gold rush"
+},
+{
+"i": 320,
+"s": "text",
+"en": "Research lab · level {0}/{1}"
+},
+{
+"i": 321,
+"s": "text",
+"en": "Research points"
+},
+{
+"i": 322,
+"s": "text",
+"en": "Research ranks now cost money too; a reset gives half of it back."
+},
+{
+"i": 323,
+"s": "text",
+"en": "Research refund"
+},
+{
+"i": 324,
+"s": "text",
+"en": "Reserve"
+},
+{
+"i": 325,
+"s": "text",
+"en": "Reserve · {0} deposit"
+},
+{
+"i": 326,
+"s": "text",
+"en": "Reserved"
+},
+{
+"i": 327,
+"s": "text",
+"en": "Reserved a haul job"
+},
+{
+"i": 328,
+"s": "text",
+"en": "Reserved port jobs wait {n} min longer for a truck"
+},
+{
+"i": 329,
+"s": "text",
+"en": "Reserved: held for your next free truck here"
+},
+{
+"i": 330,
+"s": "text",
+"en": "Reset account"
+},
+{
+"i": 331,
+"s": "text",
+"en": "Reset all"
+},
+{
+"i": 332,
+"s": "text",
+"en": "Reset boss fights"
+},
+{
+"i": 333,
+"s": "text",
+"en": "Reset lets them fight their boss and their alliance's boss again now."
+},
+{
+"i": 334,
+"s": "text",
+"en": "Reset my account"
+},
+{
+"i": 335,
+"s": "text",
+"en": "Reset the research tree: every point is back"
+},
+{
+"i": 336,
+"s": "text",
+"en": "Reset view"
+},
+{
+"i": 337,
+"s": "text",
+"en": "Result"
+},
+{
+"i": 338,
+"s": "text",
+"en": "Resume"
+},
+{
+"i": 339,
+"s": "text",
+"en": "Returning"
+},
+{
+"i": 340,
+"s": "text",
+"en": "Reward per friend"
+},
+{
+"i": 341,
+"s": "text",
+"en": "Reward received"
+},
+{
+"i": 342,
+"s": "text",
+"en": "Riga"
+},
+{
+"i": 343,
+"s": "text",
+"en": "Right now"
+},
+{
+"i": 344,
+"s": "text",
+"en": "Right-click a ship on the map to join, attack or look at it."
+},
+{
+"i": 345,
+"s": "text",
+"en": "Riveted hull"
+},
+{
+"i": 346,
+"s": "text",
+"en": "Road captain"
+},
+{
+"i": 347,
+"s": "text",
+"en": "Road km"
+},
+{
+"i": 348,
+"s": "text",
+"en": "Road master"
+},
+{
+"i": 349,
+"s": "text",
+"en": "Road rates"
+},
+{
+"i": 350,
+"s": "text",
+"en": "Road train"
+},
+{
+"i": 351,
+"s": "text",
+"en": "Road union"
+},
+{
+"i": 352,
+"s": "text",
+"en": "Roadmap"
+},
+{
+"i": 353,
+"s": "text",
+"en": "Role"
+},
+{
+"i": 354,
+"s": "text",
+"en": "Role must be player or admin"
+},
+{
+"i": 355,
+"s": "text",
+"en": "Romania"
+},
+{
+"i": 356,
+"s": "text",
+"en": "Rome"
+},
+{
+"i": 357,
+"s": "text",
+"en": "Room"
+},
+{
+"i": 358,
+"s": "text",
+"en": "Room on your ship"
+},
+{
+"i": 359,
+"s": "text",
+"en": "Rose"
+},
+{
+"i": 360,
+"s": "text",
+"en": "Route planner"
+},
+{
+"i": 361,
+"s": "text",
+"en": "Run a container line across Europe."
+},
+{
+"i": 362,
+"s": "text",
+"en": "Running"
+},
+{
+"i": 363,
+"s": "text",
+"en": "Running now"
+},
+{
+"i": 364,
+"s": "text",
+"en": "Runs while you’re away"
+},
+{
+"i": 365,
+"s": "text",
+"en": "Russia"
+},
+{
+"i": 366,
+"s": "text",
+"en": "SALE ORDER"
+},
+{
+"i": 367,
+"s": "text",
+"en": "SHIP"
+},
+{
+"i": 368,
+"s": "text",
+"en": "Sabre"
+},
+{
+"i": 369,
+"s": "text",
+"en": "Safe"
+},
+{
+"i": 370,
+"s": "text",
+"en": "Safe from attack here"
+},
+{
+"i": 371,
+"s": "text",
+"en": "Safe now: it can be attacked only while it sails in the open ocean."
+},
+{
+"i": 372,
+"s": "text",
+"en": "Safe outside the open ocean"
+},
+{
+"i": 373,
+"s": "text",
+"en": "Safe there"
+},
+{
+"i": 374,
+"s": "text",
+"en": "Safe: outside the open ocean or by the open sea base."
+},
+{
+"i": 375,
+"s": "text",
+"en": "Safe: outside the open ocean or in the open sea base."
+},
+{
+"i": 376,
+"s": "text",
+"en": "Sail"
+},
+{
+"i": 377,
+"s": "text",
+"en": "Sail & deliver"
+},
+{
+"i": 378,
+"s": "text",
+"en": "Sail a convoy"
+},
+{
+"i": 379,
+"s": "text",
+"en": "Sail here"
+},
+{
+"i": 380,
+"s": "text",
+"en": "Sail home"
+},
+{
+"i": 381,
+"s": "text",
+"en": "Sail somewhere else"
+},
+{
+"i": 382,
+"s": "text",
+"en": "Sail the alliance ship here"
+},
+{
+"i": 383,
+"s": "text",
+"en": "Sail the alliance ship here from the Alliance tab to store or pick up containers."
+},
+{
+"i": 384,
+"s": "text",
+"en": "Sail there"
+},
+{
+"i": 385,
+"s": "text",
+"en": "Sail to"
+},
+{
+"i": 386,
+"s": "text",
+"en": "Sail to the Black terminal"
+},
+{
+"i": 387,
+"s": "text",
+"en": "Sail to the open sea base"
+},
+{
+"i": 388,
+"s": "text",
+"en": "Sail to {0}"
+},
+{
+"i": 389,
+"s": "text",
+"en": "Sail together"
+},
+{
+"i": 390,
+"s": "text",
+"en": "Sail your war ship to an alliance base first"
+},
+{
+"i": 391,
+"s": "text",
+"en": "Sailed / driven"
+},
+{
+"i": 392,
+"s": "text",
+"en": "Sailing"
+},
+{
+"i": 393,
+"s": "text",
+"en": "Sailing empty"
+},
+{
+"i": 394,
+"s": "text",
+"en": "Sailing home"
+},
+{
+"i": 395,
+"s": "text",
+"en": "Sailing the war ship"
+},
+{
+"i": 396,
+"s": "text",
+"en": "Sailing there for the containers and on to where they are delivered"
+},
+{
+"i": 397,
+"s": "text",
+"en": "Sailing there now"
+},
+{
+"i": 398,
+"s": "text",
+"en": "Sailing to"
+},
+{
+"i": 399,
+"s": "text",
+"en": "Sailing to a Christmas present"
+},
+{
+"i": 400,
+"s": "text",
+"en": "Sailing to deliver"
+},
+{
+"i": 401,
+"s": "text",
+"en": "Sailing to join"
+},
+{
+"i": 402,
+"s": "text",
+"en": "Sailing to the"
+},
+{
+"i": 403,
+"s": "text",
+"en": "Sailing to the Black terminal"
+},
+{
+"i": 404,
+"s": "text",
+"en": "Sailing to the floating containers"
+},
+{
+"i": 405,
+"s": "text",
+"en": "Sailing to the open sea base"
+},
+{
+"i": 406,
+"s": "text",
+"en": "Sailing to {0} ·"
+},
+{
+"i": 407,
+"s": "text",
+"en": "Sailing with"
+},
+{
+"i": 408,
+"s": "text",
+"en": "Sailor cap"
+},
+{
+"i": 409,
+"s": "text",
+"en": "Sails to deliver once it docks"
+},
+{
+"i": 410,
+"s": "text",
+"en": "Sale messages now show only in the Trade tab of your inbox."
+},
+{
+"i": 411,
+"s": "text",
+"en": "Sale order"
+},
+{
+"i": 412,
+"s": "text",
+"en": "Sale order cancelled"
+},
+{
+"i": 413,
+"s": "text",
+"en": "Sale order posted"
+},
+{
+"i": 414,
+"s": "text",
+"en": "Sale order price fix"
+},
+{
+"i": 415,
+"s": "text",
+"en": "Sale orders"
+},
+{
+"i": 416,
+"s": "text",
+"en": "Sale orders & port supply"
+},
+{
+"i": 417,
+"s": "text",
+"en": "Sale orders and port supply share one market tab, and port supply stands out and shows as unlimited."
+},
+{
+"i": 418,
+"s": "text",
+"en": "Sale orders and port supply: what you'd make per box if you buy it here and sell it to the port in the harbour shown underneath (or to a buy order there, when one pays more), after the 3% tax. Buy orders: their price minus the cheapest place to buy the box."
+},
+{
+"i": 419,
+"s": "text",
+"en": "Sales arrive under Trade. News about suggestions arrives under Messages."
+},
+{
+"i": 420,
+"s": "text",
+"en": "Sales have their own Trade tab. News about suggestions arrives here too."
+},
+{
+"i": 421,
+"s": "text",
+"en": "Salvaging at sea"
+},
+{
+"i": 422,
+"s": "text",
+"en": "Sarajevo"
+},
+{
+"i": 423,
+"s": "text",
+"en": "Save"
+},
+{
+"i": 424,
+"s": "text",
+"en": "Save name"
+},
+{
+"i": 425,
+"s": "text",
+"en": "Save now"
+},
+{
+"i": 426,
+"s": "text",
+"en": "Saved"
+},
+{
+"i": 427,
+"s": "text",
+"en": "Saved the world"
+},
+{
+"i": 428,
+"s": "text",
+"en": "Schedule"
+},
+{
+"i": 429,
+"s": "text",
+"en": "Scheduled the alliance boss fight"
+},
+{
+"i": 430,
+"s": "text",
+"en": "Score"
+},
+{
+"i": 431,
+"s": "text",
+"en": "Scrap"
+},
+{
+"i": 432,
+"s": "text",
+"en": "Sea base"
+},
+{
+"i": 433,
+"s": "text",
+"en": "Sea king blade"
+},
+{
+"i": 434,
+"s": "text",
+"en": "Sea km"
+},
+{
+"i": 435,
+"s": "text",
+"en": "Sea monsters get much stronger in the first levels, and none falls in a single fight."
+},
+{
+"i": 436,
+"s": "text",
+"en": "Sealed bid sent"
+},
+{
+"i": 437,
+"s": "text",
+"en": "Sealed bids"
+},
+{
+"i": 438,
+"s": "text",
+"en": "Sealed bids · lowest wins"
+},
+{
+"i": 439,
+"s": "text",
+"en": "Search colour, port or company…"
+},
+{
+"i": 440,
+"s": "text",
+"en": "Search email or company"
+},
+{
+"i": 441,
+"s": "text",
+"en": "Search players"
+},
+{
+"i": 442,
+"s": "text",
+"en": "Second product line"
+},
+{
+"i": 443,
+"s": "text",
+"en": "See all"
+},
+{
+"i": 444,
+"s": "text",
+"en": "See contracts"
+},
+{
+"i": 445,
+"s": "text",
+"en": "See one more port job at every port"
+},
+{
+"i": 446,
+"s": "text",
+"en": "See who sells them on the market"
+},
+{
+"i": 447,
+"s": "text",
+"en": "Select a ship, then pick a port on the map to plan a trip."
+},
+{
+"i": 448,
+"s": "text",
+"en": "Sell"
+},
+{
+"i": 449,
+"s": "text",
+"en": "Sell boxes at your price"
+},
+{
+"i": 450,
+"s": "text",
+"en": "Sell boxes straight from this yard to other companies, without shipping them. You set the price; they order; your truck in {0} drives the boxes to their port and you're paid when they arrive."
+},
+{
+"i": 451,
+"s": "text",
+"en": "Sell now"
+},
+{
+"i": 452,
+"s": "text",
+"en": "Sell straight from the factory yard"
+},
+{
+"i": 453,
+"s": "text",
+"en": "Sell to dealer"
+},
+{
+"i": 454,
+"s": "text",
+"en": "Sell to the port"
+},
+{
+"i": 455,
+"s": "text",
+"en": "Sell while you are away"
+},
+{
+"i": 456,
+"s": "text",
+"en": "Sell {0}"
+},
+{
+"i": 457,
+"s": "text",
+"en": "Sell {0} containers from a ship docked here. Every box anyone sells lowers the price for everybody; it creeps back up while nobody sells. Top {1} sellers get a bonus at the end."
+},
+{
+"i": 458,
+"s": "text",
+"en": "Sell · {0}"
+},
+{
+"i": 459,
+"s": "text",
+"en": "Selling a ship or truck pays a share of what you paid for it, not of the new, higher price."
+}
+]

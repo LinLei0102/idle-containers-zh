@@ -1,0 +1,85 @@
+{
+  "lang": "zh",
+  "info": {
+    "title": "放置集装箱",
+    "lang": "en",
+    "readyState": "interactive",
+    "resources": [
+      "https://idlecontainers.com/cdn-cgi/speculation",
+      "https://idlecontainers.com/assets/index-B2jWRgAK.js",
+      "https://idlecontainers.com/assets/runtime-core.esm-bundler-Crw1qfvL.js",
+      "https://idlecontainers.com/assets/ui-BaWeNi6M.js",
+      "https://idlecontainers.com/assets/_plugin-vue_export-helper-BDNMzG2s.js",
+      "https://idlecontainers.com/assets/createLucideIcon-DnvS2HrD.js",
+      "https://idlecontainers.com/assets/game-CLg58ytB.js",
+      "https://idlecontainers.com/assets/colors-pobNeLbp.js",
+      "https://idlecontainers.com/assets/AppButton-DkgPoKZE.js",
+      "https://idlecontainers.com/assets/useSelect-DHIi9Xkz.js",
+      "https://idlecontainers.com/assets/i18n-C6WwWIj4.js",
+      "https://idlecontainers.com/assets/users-DSHLYr69.js",
+      "https://idlecontainers.com/assets/info-BgRYleks.js",
+      "https://idlecontainers.com/assets/swords-EyukN3Yn.js",
+      "https://idlecontainers.com/assets/FightReplay-D5_IjfGk.js",
+      "https://idlecontainers.com/assets/ContainerBox-C8lbiyx9.js",
+      "https://idlecontainers.com/assets/crown-8aagFT0Q.js",
+      "https://idlecontainers.com/assets/index-KJ4jwek3.css",
+      "https://idlecontainers.com/assets/FightReplay-9OZkKS27.css",
+      "https://idlecontainers.com/assets/AppButton-B5_5XO4p.css",
+      "https://idlecontainers.com/assets/ContainerBox-BgnKgqlq.css",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ],
+    "scripts": [
+      "https://idlecontainers.com/assets/index-B2jWRgAK.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ],
+    "headHtml": "<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n    <meta name=\"theme-color\" content=\"#0d1217\">\n    <meta name=\"description\" content=\"放置集装箱 - 经营航运公司：生产、运输、交易、交付与战斗。\">\n    <meta property=\"og:title\" content=\"放置集装箱\">\n    <meta property=\"og:description\" content=\"放置集装箱 - 经营航运公司：生产、运输、交易、交付与战斗。\">\n    <meta property=\"og:site_name\" content=\"Idle Containers\">\n    <meta name=\"application-name\" content=\"放置集装箱\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <link rel=\"manifest\" href=\"/manifest.webmanifest\">\n    <meta name=\"mobile-web-app-capable\" content=\"yes\">\n    <meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n    <meta name=\"apple-mobile-web-app-title\" content=\"Idle Containers\">\n    <meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\">\n    <link rel=\"apple-touch-icon\" href=\"/brand/apple-touch-icon.png\">\n    <title>放置集装箱</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-B2jWRgAK.js\"></script>\n    <link rel=\"modulepreload\" crossorigin=\"\" href=\"/assets/runtime-core.esm-bundler-Crw1qfvL.js\">\n    <link rel=\"modulepreload\" crossorigin=\"\" href=\"/a",
+    "zh": {
+      "version": "1.0.0",
+      "lang": "zh",
+      "stats": {
+        "text": 5542,
+        "patterns": 1357
+      }
+    },
+    "vueApp": false,
+    "zhGlobal": false,
+    "bodyLen": 0,
+    "bodySample": "",
+    "selects": []
+  },
+  "errors": [
+    "console.error: Executing inline script violates the following Content Security Policy directive 'script-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-154qV1JMpG8Xu47xq6dq5KDVDfcqj1YpAPq+fF/LRYo='), or a nonce ('nonce-...') is required t",
+    "console.error: Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not expli",
+    "requestfailed: https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 csp"
+  ],
+  "responses": [
+    "200 https://idlecontainers.com/",
+    "200 https://idlecontainers.com/cdn-cgi/speculation",
+    "200 https://idlecontainers.com/assets/_plugin-vue_export-helper-BDNMzG2s.js",
+    "200 https://idlecontainers.com/assets/index-KJ4jwek3.css",
+    "200 https://idlecontainers.com/assets/game-CLg58ytB.js",
+    "200 https://idlecontainers.com/assets/ui-BaWeNi6M.js",
+    "200 https://idlecontainers.com/assets/FightReplay-9OZkKS27.css",
+    "200 https://idlecontainers.com/assets/users-DSHLYr69.js",
+    "200 https://idlecontainers.com/assets/colors-pobNeLbp.js",
+    "200 https://idlecontainers.com/assets/AppButton-DkgPoKZE.js",
+    "200 https://idlecontainers.com/assets/crown-8aagFT0Q.js",
+    "200 https://idlecontainers.com/assets/useSelect-DHIi9Xkz.js",
+    "200 https://idlecontainers.com/assets/i18n-C6WwWIj4.js",
+    "200 https://idlecontainers.com/assets/index-B2jWRgAK.js",
+    "200 https://idlecontainers.com/assets/AppButton-B5_5XO4p.css",
+    "200 https://idlecontainers.com/assets/ContainerBox-BgnKgqlq.css",
+    "200 https://idlecontainers.com/assets/createLucideIcon-DnvS2HrD.js",
+    "200 https://idlecontainers.com/assets/info-BgRYleks.js",
+    "200 https://idlecontainers.com/assets/swords-EyukN3Yn.js",
+    "200 https://idlecontainers.com/assets/FightReplay-D5_IjfGk.js",
+    "200 https://idlecontainers.com/assets/ContainerBox-C8lbiyx9.js",
+    "200 https://idlecontainers.com/assets/runtime-core.esm-bundler-Crw1qfvL.js"
+  ],
+  "totalNodes": 1,
+  "residualCount": 1,
+  "residualSamples": [
+    "(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a6ffbeba791cd1be',t:'MTc5ODI4NDUzNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6ffbeba791cd1be',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();"
+  ]
+}

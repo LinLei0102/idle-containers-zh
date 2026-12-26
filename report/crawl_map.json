@@ -1,0 +1,86 @@
+{
+  "info": {
+    "title": "World · Idle Containers",
+    "vueApp": true,
+    "radioGroups": [
+      {
+        "text": "English",
+        "checked": "false"
+      },
+      {
+        "text": "Polski",
+        "checked": "false"
+      },
+      {
+        "text": "Deutsch",
+        "checked": "false"
+      },
+      {
+        "text": "Español",
+        "checked": "false"
+      },
+      {
+        "text": "简体中文",
+        "checked": "true"
+      }
+    ],
+    "canvasUnique": [],
+    "geoHit": 145,
+    "geoTotal": 145,
+    "geoMiss": [],
+    "bodyLen": 229,
+    "bodySample": "你的浏览器无法启动 WebGL，因此无法绘制地图。其余功能仍可通过面板使用。\n放置集装箱\nEnglish\nPolski\nDeutsch\nEspañol\n简体中文\n01\n总部\n02\n工厂\n03\n名称\n放置你的总部\n\n陆地上任意位置均可。 总部无需靠近港口：下一步再选择港口。\n\n点击地图上的城市或任意位置。港口周围的红色圆圈区域禁止进入。\n\n总部统筹一切：船员、船队、法务……\n下一个\n有可用更新\n刷新\n正在重新连接游戏服务器…\n游客\nNaNd已离开\n创建账号"
+  },
+  "afterEn": {
+    "pref": "en",
+    "lang": "en",
+    "title": "World · Idle Containers",
+    "ready": "complete",
+    "bodyLen": 521,
+    "radios": [
+      "English",
+      "Polski",
+      "Deutsch",
+      "Español",
+      "简体中文"
+    ],
+    "bodySample": "Your browser couldn't start WebGL, so the map can't be drawn. Everything else still works from the panel.\nIdle Containers\nEnglish\nPolski\nDeutsch\nEspañol\n简体中文\n01\nHQ\n02\nFactory\n03\nName\nPlace your HQ\n\nAn"
+  },
+  "afterZh": {
+    "pref": "zh",
+    "lang": "zh",
+    "title": "放置集装箱",
+    "zhBtn": false
+  },
+  "errors": [
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "console.error: [stage] WebGL renderer failed to start TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:8765/assets/WebGLRenderer-D0RUt8vm.js",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "console.error: [stage] WebGL renderer failed to start TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:8765/assets/WebGLRenderer-D0RUt8vm.js",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404",
+    "console.error: WebSocket connection to 'ws://127.0.0.1:8765/ws?v=14' failed: Error during WebSocket handshake: Unexpected response code: 404"
+  ],
+  "logs": [
+    "[Idle Containers ZH] native U/W replaced: 5642 1606",
+    "[Idle Containers ZH] i18n attached, entries=5642, patterns=1606",
+    "[Idle Containers ZH] i18n attached, entries=5642, patterns=1606",
+    "[Idle Containers ZH] native U/W replaced: 5642 1606"
+  ]
+}

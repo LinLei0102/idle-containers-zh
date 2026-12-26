@@ -1,0 +1,2302 @@
+[
+{
+"i": 0,
+"s": "text",
+"en": "Level rewards"
+},
+{
+"i": 1,
+"s": "text",
+"en": "Level up"
+},
+{
+"i": 2,
+"s": "text",
+"en": "Level {0}"
+},
+{
+"i": 3,
+"s": "text",
+"en": "Level {0}/{1}"
+},
+{
+"i": 4,
+"s": "text",
+"en": "Level · now {0}"
+},
+{
+"i": 5,
+"s": "text",
+"en": "Levels"
+},
+{
+"i": 6,
+"s": "text",
+"en": "Leviathan hull"
+},
+{
+"i": 7,
+"s": "text",
+"en": "Life"
+},
+{
+"i": 8,
+"s": "text",
+"en": "Light"
+},
+{
+"i": 9,
+"s": "text",
+"en": "Light truck"
+},
+{
+"i": 10,
+"s": "text",
+"en": "Line speed"
+},
+{
+"i": 11,
+"s": "text",
+"en": "Liner Office"
+},
+{
+"i": 12,
+"s": "text",
+"en": "Liner Office, Haulage Terminal or Industrial Park"
+},
+{
+"i": 13,
+"s": "text",
+"en": "Lisbon"
+},
+{
+"i": 14,
+"s": "text",
+"en": "List for sale"
+},
+{
+"i": 15,
+"s": "text",
+"en": "List here for 24 h without a depot."
+},
+{
+"i": 16,
+"s": "text",
+"en": "Listed at"
+},
+{
+"i": 17,
+"s": "text",
+"en": "Listing needs a depot here."
+},
+{
+"i": 18,
+"s": "text",
+"en": "Lithuania"
+},
+{
+"i": 19,
+"s": "text",
+"en": "Live"
+},
+{
+"i": 20,
+"s": "text",
+"en": "Ljubljana"
+},
+{
+"i": 21,
+"s": "text",
+"en": "Load"
+},
+{
+"i": 22,
+"s": "text",
+"en": "Load & trade"
+},
+{
+"i": 23,
+"s": "text",
+"en": "Load at the {0}"
+},
+{
+"i": 24,
+"s": "text",
+"en": "Load containers the base needs first"
+},
+{
+"i": 25,
+"s": "text",
+"en": "Load exactly what you want"
+},
+{
+"i": 26,
+"s": "text",
+"en": "Load from depot"
+},
+{
+"i": 27,
+"s": "text",
+"en": "Load from storage"
+},
+{
+"i": 28,
+"s": "text",
+"en": "Load it from your ships or storage in the port panel of {0}. Each container is paid to whoever loaded it."
+},
+{
+"i": 29,
+"s": "text",
+"en": "Load port supply from the market when your ship is in that port."
+},
+{
+"i": 30,
+"s": "text",
+"en": "Load the alliance ship in a port"
+},
+{
+"i": 31,
+"s": "text",
+"en": "Load the boxes aboard first. The ship sails one way to the alliance base and waits there"
+},
+{
+"i": 32,
+"s": "text",
+"en": "Load your Neo-Panamax and the alliance ship with regular containers to build and upgrade the base."
+},
+{
+"i": 33,
+"s": "text",
+"en": "Load your containers: you are paid for each one it delivers to the alliance contract."
+},
+{
+"i": 34,
+"s": "text",
+"en": "Load your ship"
+},
+{
+"i": 35,
+"s": "text",
+"en": "Load your ship and sail it to another port."
+},
+{
+"i": 36,
+"s": "text",
+"en": "Load {0}"
+},
+{
+"i": 37,
+"s": "text",
+"en": "Loading"
+},
+{
+"i": 38,
+"s": "text",
+"en": "Loading at alliance bases"
+},
+{
+"i": 39,
+"s": "text",
+"en": "Loading at the"
+},
+{
+"i": 40,
+"s": "text",
+"en": "Loading at the factory"
+},
+{
+"i": 41,
+"s": "text",
+"en": "Loading at the factory · leaves in"
+},
+{
+"i": 42,
+"s": "text",
+"en": "Loading at the open sea base"
+},
+{
+"i": 43,
+"s": "text",
+"en": "Loading here ·"
+},
+{
+"i": 44,
+"s": "text",
+"en": "Loading the boxes"
+},
+{
+"i": 45,
+"s": "text",
+"en": "Loading ·"
+},
+{
+"i": 46,
+"s": "text",
+"en": "Loading…"
+},
+{
+"i": 47,
+"s": "text",
+"en": "Loan"
+},
+{
+"i": 48,
+"s": "text",
+"en": "Loan paid off"
+},
+{
+"i": 49,
+"s": "text",
+"en": "Loan repayment"
+},
+{
+"i": 50,
+"s": "text",
+"en": "Loan {0}"
+},
+{
+"i": 51,
+"s": "text",
+"en": "Local client"
+},
+{
+"i": 52,
+"s": "text",
+"en": "Local freight"
+},
+{
+"i": 53,
+"s": "text",
+"en": "Local mill"
+},
+{
+"i": 54,
+"s": "text",
+"en": "Location"
+},
+{
+"i": 55,
+"s": "text",
+"en": "Log book"
+},
+{
+"i": 56,
+"s": "text",
+"en": "Log in"
+},
+{
+"i": 57,
+"s": "text",
+"en": "Log in & play"
+},
+{
+"i": 58,
+"s": "text",
+"en": "Log out"
+},
+{
+"i": 59,
+"s": "text",
+"en": "Logbook"
+},
+{
+"i": 60,
+"s": "text",
+"en": "Logged out"
+},
+{
+"i": 61,
+"s": "text",
+"en": "Logi"
+},
+{
+"i": 62,
+"s": "text",
+"en": "Logistics"
+},
+{
+"i": 63,
+"s": "text",
+"en": "Logo"
+},
+{
+"i": 64,
+"s": "text",
+"en": "Logo uploaded"
+},
+{
+"i": 65,
+"s": "text",
+"en": "London"
+},
+{
+"i": 66,
+"s": "text",
+"en": "Long hauler"
+},
+{
+"i": 67,
+"s": "text",
+"en": "Long ship and truck names show in full on the fleet bar."
+},
+{
+"i": 68,
+"s": "text",
+"en": "Lost"
+},
+{
+"i": 69,
+"s": "text",
+"en": "Low"
+},
+{
+"i": 70,
+"s": "text",
+"en": "Low halves resolution and caps animation at 30 fps — for older laptops and phones."
+},
+{
+"i": 71,
+"s": "text",
+"en": "Lower minimum"
+},
+{
+"i": 72,
+"s": "text",
+"en": "Lower price"
+},
+{
+"i": 73,
+"s": "text",
+"en": "Luxembourg"
+},
+{
+"i": 74,
+"s": "text",
+"en": "Lv 1"
+},
+{
+"i": 75,
+"s": "text",
+"en": "Lv 5"
+},
+{
+"i": 76,
+"s": "text",
+"en": "Lviv"
+},
+{
+"i": 77,
+"s": "text",
+"en": "MARKET"
+},
+{
+"i": 78,
+"s": "text",
+"en": "MAXED"
+},
+{
+"i": 79,
+"s": "text",
+"en": "MISSION"
+},
+{
+"i": 80,
+"s": "text",
+"en": "Madrid"
+},
+{
+"i": 81,
+"s": "text",
+"en": "Make a group, then drag vehicles into it"
+},
+{
+"i": 82,
+"s": "text",
+"en": "Make admin"
+},
+{
+"i": 83,
+"s": "text",
+"en": "Make home base"
+},
+{
+"i": 84,
+"s": "text",
+"en": "Make leader"
+},
+{
+"i": 85,
+"s": "text",
+"en": "Make, load, deliver, get paid. Next stop: your second ship."
+},
+{
+"i": 86,
+"s": "text",
+"en": "Makes"
+},
+{
+"i": 87,
+"s": "text",
+"en": "Makes nothing and costs nothing"
+},
+{
+"i": 88,
+"s": "text",
+"en": "Making boxes and paying production costs"
+},
+{
+"i": 89,
+"s": "text",
+"en": "Many contracts go to this city lately, so it pays less"
+},
+{
+"i": 90,
+"s": "text",
+"en": "Map"
+},
+{
+"i": 91,
+"s": "text",
+"en": "Map layers"
+},
+{
+"i": 92,
+"s": "text",
+"en": "Mark all read"
+},
+{
+"i": 93,
+"s": "text",
+"en": "Market"
+},
+{
+"i": 94,
+"s": "text",
+"en": "Market leader"
+},
+{
+"i": 95,
+"s": "text",
+"en": "Marseille"
+},
+{
+"i": 96,
+"s": "text",
+"en": "Master"
+},
+{
+"i": 97,
+"s": "text",
+"en": "Master · {0} skills"
+},
+{
+"i": 98,
+"s": "text",
+"en": "Max"
+},
+{
+"i": 99,
+"s": "text",
+"en": "Max level"
+},
+{
+"i": 100,
+"s": "text",
+"en": "Max per absence"
+},
+{
+"i": 101,
+"s": "text",
+"en": "Maxed"
+},
+{
+"i": 102,
+"s": "text",
+"en": "Mechanic"
+},
+{
+"i": 103,
+"s": "text",
+"en": "Medal"
+},
+{
+"i": 104,
+"s": "text",
+"en": "Medallion"
+},
+{
+"i": 105,
+"s": "text",
+"en": "Megalodon"
+},
+{
+"i": 106,
+"s": "text",
+"en": "Megalodon teeth: item upgrades cost them"
+},
+{
+"i": 107,
+"s": "text",
+"en": "Member"
+},
+{
+"i": 108,
+"s": "text",
+"en": "Member ships hold"
+},
+{
+"i": 109,
+"s": "text",
+"en": "Members"
+},
+{
+"i": 110,
+"s": "text",
+"en": "Members bring containers there with their own ships. Each one is paid to whoever brought it."
+},
+{
+"i": 111,
+"s": "text",
+"en": "Members bring the alliance contract's containers to it with their own ships."
+},
+{
+"i": 112,
+"s": "text",
+"en": "Members deliver alliance contracts together and buy upgrades from a shared fund that help every member: more contract pay, cheaper fuel, faster ships and more."
+},
+{
+"i": 113,
+"s": "text",
+"en": "Members put money into the alliance fund, and the leader buys upgrades from it that help every member."
+},
+{
+"i": 114,
+"s": "text",
+"en": "Members {0}/{1}"
+},
+{
+"i": 115,
+"s": "text",
+"en": "Menu"
+},
+{
+"i": 116,
+"s": "text",
+"en": "Message"
+},
+{
+"i": 117,
+"s": "text",
+"en": "Message all"
+},
+{
+"i": 118,
+"s": "text",
+"en": "Message everyone"
+},
+{
+"i": 119,
+"s": "text",
+"en": "Message sent to your alliance"
+},
+{
+"i": 120,
+"s": "text",
+"en": "Message to the alliance"
+},
+{
+"i": 121,
+"s": "text",
+"en": "Message to their inbox"
+},
+{
+"i": 122,
+"s": "text",
+"en": "Message your alliance"
+},
+{
+"i": 123,
+"s": "text",
+"en": "Messages"
+},
+{
+"i": 124,
+"s": "text",
+"en": "Milan"
+},
+{
+"i": 125,
+"s": "text",
+"en": "Minimum"
+},
+{
+"i": 126,
+"s": "text",
+"en": "Minsk"
+},
+{
+"i": 127,
+"s": "text",
+"en": "Mint"
+},
+{
+"i": 128,
+"s": "text",
+"en": "Missing boxes?"
+},
+{
+"i": 129,
+"s": "text",
+"en": "Mission"
+},
+{
+"i": 130,
+"s": "text",
+"en": "Missions"
+},
+{
+"i": 131,
+"s": "text",
+"en": "Missions done"
+},
+{
+"i": 132,
+"s": "text",
+"en": "Missions go in order and are the only way to earn XP. Each one pays cash and adds a permanent bonus. Mission 100 takes you to level 20."
+},
+{
+"i": 133,
+"s": "text",
+"en": "Missions jump to that level. Uses the reason above."
+},
+{
+"i": 134,
+"s": "text",
+"en": "Missions pay cash and XP. Levels unlock bigger ships."
+},
+{
+"i": 135,
+"s": "text",
+"en": "Mode:"
+},
+{
+"i": 136,
+"s": "text",
+"en": "Moldova"
+},
+{
+"i": 137,
+"s": "text",
+"en": "Money"
+},
+{
+"i": 138,
+"s": "text",
+"en": "Money in"
+},
+{
+"i": 139,
+"s": "text",
+"en": "Money in the fund only buys upgrades and can't be taken out."
+},
+{
+"i": 140,
+"s": "text",
+"en": "Money out"
+},
+{
+"i": 141,
+"s": "text",
+"en": "Money · balance {0}{1}"
+},
+{
+"i": 142,
+"s": "text",
+"en": "More"
+},
+{
+"i": 143,
+"s": "text",
+"en": "Morocco"
+},
+{
+"i": 144,
+"s": "text",
+"en": "Most points wins the territory; on a tie, the alliance that got there first. A defender that holds keeps it."
+},
+{
+"i": 145,
+"s": "text",
+"en": "Move"
+},
+{
+"i": 146,
+"s": "text",
+"en": "Move a parked truck to another of your factories from HQ › Logistics."
+},
+{
+"i": 147,
+"s": "text",
+"en": "Move called off"
+},
+{
+"i": 148,
+"s": "text",
+"en": "Move down"
+},
+{
+"i": 149,
+"s": "text",
+"en": "Move factory · {0}"
+},
+{
+"i": 150,
+"s": "text",
+"en": "Move here · {0}"
+},
+{
+"i": 151,
+"s": "text",
+"en": "Move it inside its port's reach"
+},
+{
+"i": 152,
+"s": "text",
+"en": "Move to"
+},
+{
+"i": 153,
+"s": "text",
+"en": "Move to {0}"
+},
+{
+"i": 154,
+"s": "text",
+"en": "Move up"
+},
+{
+"i": 155,
+"s": "text",
+"en": "Move your containers"
+},
+{
+"i": 156,
+"s": "text",
+"en": "Move · {0}"
+},
+{
+"i": 157,
+"s": "text",
+"en": "Moves in {0}"
+},
+{
+"i": 158,
+"s": "text",
+"en": "Moving a factory costs {0}"
+},
+{
+"i": 159,
+"s": "text",
+"en": "Moving and pulling down"
+},
+{
+"i": 160,
+"s": "text",
+"en": "Moving to a free berth"
+},
+{
+"i": 161,
+"s": "text",
+"en": "Moving to {0}"
+},
+{
+"i": 162,
+"s": "text",
+"en": "Much appreciated. It is always a pleasure to hear from a fellow shipping line."
+},
+{
+"i": 163,
+"s": "text",
+"en": "Munich"
+},
+{
+"i": 164,
+"s": "text",
+"en": "Music"
+},
+{
+"i": 165,
+"s": "text",
+"en": "NO CAPTAIN"
+},
+{
+"i": 166,
+"s": "text",
+"en": "NPC traders"
+},
+{
+"i": 167,
+"s": "text",
+"en": "Name"
+},
+{
+"i": 168,
+"s": "text",
+"en": "Name it"
+},
+{
+"i": 169,
+"s": "text",
+"en": "Name must be at least 2 characters"
+},
+{
+"i": 170,
+"s": "text",
+"en": "Naples"
+},
+{
+"i": 171,
+"s": "text",
+"en": "Naval gun"
+},
+{
+"i": 172,
+"s": "text",
+"en": "Naval sabre"
+},
+{
+"i": 173,
+"s": "text",
+"en": "Navigator"
+},
+{
+"i": 174,
+"s": "text",
+"en": "Navy"
+},
+{
+"i": 175,
+"s": "text",
+"en": "Nearest base"
+},
+{
+"i": 176,
+"s": "text",
+"en": "Needs 3 workers of the top rank"
+},
+{
+"i": 177,
+"s": "text",
+"en": "Needs a captain (HQ › Crew)"
+},
+{
+"i": 178,
+"s": "text",
+"en": "Needs crew"
+},
+{
+"i": 179,
+"s": "text",
+"en": "Needs repair"
+},
+{
+"i": 180,
+"s": "text",
+"en": "Needs your ship docked here"
+},
+{
+"i": 181,
+"s": "text",
+"en": "Needs {0} workers of the top rank, you have {1}."
+},
+{
+"i": 182,
+"s": "text",
+"en": "Neo-Panamax"
+},
+{
+"i": 183,
+"s": "text",
+"en": "Neo-Panamaxes"
+},
+{
+"i": 184,
+"s": "text",
+"en": "Net"
+},
+{
+"i": 185,
+"s": "text",
+"en": "Net result"
+},
+{
+"i": 186,
+"s": "text",
+"en": "Net reward"
+},
+{
+"i": 187,
+"s": "text",
+"en": "Net worth"
+},
+{
+"i": 188,
+"s": "text",
+"en": "Net ≈"
+},
+{
+"i": 189,
+"s": "text",
+"en": "Netherlands"
+},
+{
+"i": 190,
+"s": "text",
+"en": "New"
+},
+{
+"i": 191,
+"s": "text",
+"en": "New alliance upgrade Contract level: +8% alliance contract pay a level, 6 levels."
+},
+{
+"i": 192,
+"s": "text",
+"en": "New alliance upgrade War rewards: the winners earn money for every war point they scored, 6 levels."
+},
+{
+"i": 193,
+"s": "text",
+"en": "New alliance upgrades: Bigger hold (+6% alliance ship hold a level) and Stronger engines (+8% alliance ship speed a level)."
+},
+{
+"i": 194,
+"s": "text",
+"en": "New boxes wait here for a truck. When it is full, the factory stops."
+},
+{
+"i": 195,
+"s": "text",
+"en": "New buy order"
+},
+{
+"i": 196,
+"s": "text",
+"en": "New captain missions"
+},
+{
+"i": 197,
+"s": "text",
+"en": "New code"
+},
+{
+"i": 198,
+"s": "text",
+"en": "New comment on your suggestion"
+},
+{
+"i": 199,
+"s": "text",
+"en": "New depot opened"
+},
+{
+"i": 200,
+"s": "text",
+"en": "New event: Gold rush. One port pays up to 3 times for one colour, and every box sold lowers the price for everyone."
+},
+{
+"i": 201,
+"s": "text",
+"en": "New event: King of the hill. An island comes up at sea and every team ships its own colour there."
+},
+{
+"i": 202,
+"s": "text",
+"en": "New factory"
+},
+{
+"i": 203,
+"s": "text",
+"en": "New group"
+},
+{
+"i": 204,
+"s": "text",
+"en": "New here? The ? in the top bar opens the game guide."
+},
+{
+"i": 205,
+"s": "text",
+"en": "New here? The game guide is in the More menu."
+},
+{
+"i": 206,
+"s": "text",
+"en": "New message"
+},
+{
+"i": 207,
+"s": "text",
+"en": "New missions and fleet bar"
+},
+{
+"i": 208,
+"s": "text",
+"en": "New note on your alliance board"
+},
+{
+"i": 209,
+"s": "text",
+"en": "New password"
+},
+{
+"i": 210,
+"s": "text",
+"en": "New research in Trucking & storage: Bigger public storage, Dispatch radio, City runs, Bulk diesel and a Fourth port job."
+},
+{
+"i": 211,
+"s": "text",
+"en": "New sale order"
+},
+{
+"i": 212,
+"s": "text",
+"en": "New ship prices: Feeder $20,000, Large feeder $65,000, Handysize $350,000, Panamax $1,000,000."
+},
+{
+"i": 213,
+"s": "text",
+"en": "New ships below list price, for a few hours. First come, first served."
+},
+{
+"i": 214,
+"s": "text",
+"en": "New suggestion"
+},
+{
+"i": 215,
+"s": "text",
+"en": "New suggestions"
+},
+{
+"i": 216,
+"s": "text",
+"en": "New suggestions are posted to our Discord."
+},
+{
+"i": 217,
+"s": "text",
+"en": "New this level"
+},
+{
+"i": 218,
+"s": "text",
+"en": "New tree unlocks: Express lane for big ships, a third port job, a second product line and a fourth factory."
+},
+{
+"i": 219,
+"s": "text",
+"en": "New truck delivered"
+},
+{
+"i": 220,
+"s": "text",
+"en": "New worker hired"
+},
+{
+"i": 221,
+"s": "text",
+"en": "News, tips and the other captains"
+},
+{
+"i": 222,
+"s": "text",
+"en": "News, tips and the other captains are there."
+},
+{
+"i": 223,
+"s": "text",
+"en": "Next"
+},
+{
+"i": 224,
+"s": "text",
+"en": "Next box"
+},
+{
+"i": 225,
+"s": "text",
+"en": "Next convoys"
+},
+{
+"i": 226,
+"s": "text",
+"en": "Next fight in {0}"
+},
+{
+"i": 227,
+"s": "text",
+"en": "Next fight {0} · in {1}, then every day"
+},
+{
+"i": 228,
+"s": "text",
+"en": "Next in"
+},
+{
+"i": 229,
+"s": "text",
+"en": "Next level"
+},
+{
+"i": 230,
+"s": "text",
+"en": "Next one"
+},
+{
+"i": 231,
+"s": "text",
+"en": "Next size"
+},
+{
+"i": 232,
+"s": "text",
+"en": "Next · LV {0}"
+},
+{
+"i": 233,
+"s": "text",
+"en": "Next · Lv {0}"
+},
+{
+"i": 234,
+"s": "text",
+"en": "Next:"
+},
+{
+"i": 235,
+"s": "text",
+"en": "Next: {0}"
+},
+{
+"i": 236,
+"s": "text",
+"en": "Night driver"
+},
+{
+"i": 237,
+"s": "text",
+"en": "Night shift"
+},
+{
+"i": 238,
+"s": "text",
+"en": "No"
+},
+{
+"i": 239,
+"s": "text",
+"en": "No HQ here"
+},
+{
+"i": 240,
+"s": "text",
+"en": "No King of the hill is running"
+},
+{
+"i": 241,
+"s": "text",
+"en": "No Master yet: workers rank up while they sail or drive."
+},
+{
+"i": 242,
+"s": "text",
+"en": "No Neo-Panamax in port with its workers and room."
+},
+{
+"i": 243,
+"s": "text",
+"en": "No War dock"
+},
+{
+"i": 244,
+"s": "text",
+"en": "No account needed. A guest game lasts 1 day unless you create an account."
+},
+{
+"i": 245,
+"s": "text",
+"en": "No accounts match."
+},
+{
+"i": 246,
+"s": "text",
+"en": "No alliance contracts during a war."
+},
+{
+"i": 247,
+"s": "text",
+"en": "No alliances yet."
+},
+{
+"i": 248,
+"s": "text",
+"en": "No alliances yet. Found the first one."
+},
+{
+"i": 249,
+"s": "text",
+"en": "No bid on this tender"
+},
+{
+"i": 250,
+"s": "text",
+"en": "No bids"
+},
+{
+"i": 251,
+"s": "text",
+"en": "No bonus yet"
+},
+{
+"i": 252,
+"s": "text",
+"en": "No buy orders here yet."
+},
+{
+"i": 253,
+"s": "text",
+"en": "No captain"
+},
+{
+"i": 254,
+"s": "text",
+"en": "No captain — assign"
+},
+{
+"i": 255,
+"s": "text",
+"en": "No captain — can't sail"
+},
+{
+"i": 256,
+"s": "text",
+"en": "No cargo ship is at the Black terminal yet"
+},
+{
+"i": 257,
+"s": "text",
+"en": "No chat"
+},
+{
+"i": 258,
+"s": "text",
+"en": "No company"
+},
+{
+"i": 259,
+"s": "text",
+"en": "No company called “{0}”"
+},
+{
+"i": 260,
+"s": "text",
+"en": "No company without an alliance by that name."
+},
+{
+"i": 261,
+"s": "text",
+"en": "No company yet"
+},
+{
+"i": 262,
+"s": "text",
+"en": "No containers of this colour in the depot"
+},
+{
+"i": 263,
+"s": "text",
+"en": "No contracts during a war"
+},
+{
+"i": 264,
+"s": "text",
+"en": "No contracts match these filters right now; new ones come in every few minutes."
+},
+{
+"i": 265,
+"s": "text",
+"en": "No costs"
+},
+{
+"i": 266,
+"s": "text",
+"en": "No departure planned."
+},
+{
+"i": 267,
+"s": "text",
+"en": "No depot here: it holds 5 boxes and charges a fee every 10 minutes. Collect them quickly."
+},
+{
+"i": 268,
+"s": "text",
+"en": "No depot there"
+},
+{
+"i": 269,
+"s": "text",
+"en": "No docked ship needs repairs"
+},
+{
+"i": 270,
+"s": "text",
+"en": "No driver"
+},
+{
+"i": 271,
+"s": "text",
+"en": "No email set"
+},
+{
+"i": 272,
+"s": "text",
+"en": "No entries this day."
+},
+{
+"i": 273,
+"s": "text",
+"en": "No event right now"
+},
+{
+"i": 274,
+"s": "text",
+"en": "No factory at their port"
+},
+{
+"i": 275,
+"s": "text",
+"en": "No factory here"
+},
+{
+"i": 276,
+"s": "text",
+"en": "No fight scheduled."
+},
+{
+"i": 277,
+"s": "text",
+"en": "No fights yet. Every fight at sea or against a boss lands here."
+},
+{
+"i": 278,
+"s": "text",
+"en": "No free beds — upgrade the Crew building"
+},
+{
+"i": 279,
+"s": "text",
+"en": "No free truck with a driver here"
+},
+{
+"i": 280,
+"s": "text",
+"en": "No guns"
+},
+{
+"i": 281,
+"s": "text",
+"en": "No idle truck in that region"
+},
+{
+"i": 282,
+"s": "text",
+"en": "No income yet."
+},
+{
+"i": 283,
+"s": "text",
+"en": "No items yet. Golden containers come from events that reach their target, King of the hill and Gold rush wins, and won alliance wars."
+},
+{
+"i": 284,
+"s": "text",
+"en": "No jobs at this port right now. New ones appear every few minutes."
+},
+{
+"i": 285,
+"s": "text",
+"en": "No jobs right now."
+},
+{
+"i": 286,
+"s": "text",
+"en": "No messages yet."
+},
+{
+"i": 287,
+"s": "text",
+"en": "No messages yet. When someone buys from you, you get a message here."
+},
+{
+"i": 288,
+"s": "text",
+"en": "No milestones yet — they're written here as you build, upgrade and level up."
+},
+{
+"i": 289,
+"s": "text",
+"en": "No orders yet. Buyers see your gate on the Market page under \"Factory gate\"."
+},
+{
+"i": 290,
+"s": "text",
+"en": "No other alliance is open to wars yet."
+},
+{
+"i": 291,
+"s": "text",
+"en": "No other companies are trading yet — post your own sale order, or try"
+},
+{
+"i": 292,
+"s": "text",
+"en": "No port to turn back to"
+},
+{
+"i": 293,
+"s": "text",
+"en": "No research points left"
+},
+{
+"i": 294,
+"s": "text",
+"en": "No room aboard for these boxes: pick another ship"
+},
+{
+"i": 295,
+"s": "text",
+"en": "No room aboard the alliance ship or in the depot at the war base"
+},
+{
+"i": 296,
+"s": "text",
+"en": "No room at the war base"
+},
+{
+"i": 297,
+"s": "text",
+"en": "No sale order for that vehicle"
+},
+{
+"i": 298,
+"s": "text",
+"en": "No sale orders from other companies right now."
+},
+{
+"i": 299,
+"s": "text",
+"en": "No sale orders here yet."
+},
+{
+"i": 300,
+"s": "text",
+"en": "No sale orders right now."
+},
+{
+"i": 301,
+"s": "text",
+"en": "No ship"
+},
+{
+"i": 302,
+"s": "text",
+"en": "No ship for this contract"
+},
+{
+"i": 303,
+"s": "text",
+"en": "No ship is on its way. Bring containers with your ships below."
+},
+{
+"i": 304,
+"s": "text",
+"en": "No ship of yours is docked here."
+},
+{
+"i": 305,
+"s": "text",
+"en": "No ship of yours is in port right now."
+},
+{
+"i": 306,
+"s": "text",
+"en": "No ships when you left. Up to {0}h per visit."
+},
+{
+"i": 307,
+"s": "text",
+"en": "No shipyard deals right now. They come up now and then."
+},
+{
+"i": 308,
+"s": "text",
+"en": "No space in port"
+},
+{
+"i": 309,
+"s": "text",
+"en": "No space in your storage there"
+},
+{
+"i": 310,
+"s": "text",
+"en": "No such account"
+},
+{
+"i": 311,
+"s": "text",
+"en": "No such island"
+},
+{
+"i": 312,
+"s": "text",
+"en": "No such item"
+},
+{
+"i": 313,
+"s": "text",
+"en": "No such player company"
+},
+{
+"i": 314,
+"s": "text",
+"en": "No suggestions yet. Post the first one."
+},
+{
+"i": 315,
+"s": "text",
+"en": "No tender has closed yet."
+},
+{
+"i": 316,
+"s": "text",
+"en": "No tender open right now. New ones come for every class players sail."
+},
+{
+"i": 317,
+"s": "text",
+"en": "No truck with a driver in {0}: orders will wait. Assign a driver at HQ › Crew."
+},
+{
+"i": 318,
+"s": "text",
+"en": "No trucks at this port yet."
+},
+{
+"i": 319,
+"s": "text",
+"en": "No vehicle sale orders right now."
+},
+{
+"i": 320,
+"s": "text",
+"en": "No war right now"
+},
+{
+"i": 321,
+"s": "text",
+"en": "No war ship is at the Black terminal yet"
+},
+{
+"i": 322,
+"s": "text",
+"en": "No war ship yet. Without one it stays in port."
+},
+{
+"i": 323,
+"s": "text",
+"en": "No war ship yet. Without one the convoy is called off."
+},
+{
+"i": 324,
+"s": "text",
+"en": "No wars yet."
+},
+{
+"i": 325,
+"s": "text",
+"en": "No way there from here"
+},
+{
+"i": 326,
+"s": "text",
+"en": "Nobody"
+},
+{
+"i": 327,
+"s": "text",
+"en": "Nobody can attack here"
+},
+{
+"i": 328,
+"s": "text",
+"en": "Nobody has delivered yet."
+},
+{
+"i": 329,
+"s": "text",
+"en": "Nobody makes black containers until the alliance has built its open sea base."
+},
+{
+"i": 330,
+"s": "text",
+"en": "Nobody offers space here right now."
+},
+{
+"i": 331,
+"s": "text",
+"en": "Nobody puts money in. Contracts fill the fund, and the leader buys upgrades that help every member."
+},
+{
+"i": 332,
+"s": "text",
+"en": "Nobody sank"
+},
+{
+"i": 333,
+"s": "text",
+"en": "Nobody sells black containers right now."
+},
+{
+"i": 334,
+"s": "text",
+"en": "Nobody works for you yet. Hire a worker, then set them as captain or driver."
+},
+{
+"i": 335,
+"s": "text",
+"en": "Nobody yet"
+},
+{
+"i": 336,
+"s": "text",
+"en": "None found"
+},
+{
+"i": 337,
+"s": "text",
+"en": "None of your docked ships has containers to give."
+},
+{
+"i": 338,
+"s": "text",
+"en": "None of your ships can deliver here."
+},
+{
+"i": 339,
+"s": "text",
+"en": "None of your ships carries {0} containers."
+},
+{
+"i": 340,
+"s": "text",
+"en": "None of yours in the depot here"
+},
+{
+"i": 341,
+"s": "text",
+"en": "None yet. Buy the boxes on the Market and load them on a ship."
+},
+{
+"i": 342,
+"s": "text",
+"en": "None. Win a tender to deliver it here."
+},
+{
+"i": 343,
+"s": "text",
+"en": "North Sea"
+},
+{
+"i": 344,
+"s": "text",
+"en": "North Sea alliance base"
+},
+{
+"i": 345,
+"s": "text",
+"en": "North Sea base"
+},
+{
+"i": 346,
+"s": "text",
+"en": "Norway"
+},
+{
+"i": 347,
+"s": "text",
+"en": "Not a member"
+},
+{
+"i": 348,
+"s": "text",
+"en": "Not at the terminal"
+},
+{
+"i": 349,
+"s": "text",
+"en": "Not at this base"
+},
+{
+"i": 350,
+"s": "text",
+"en": "Not built yet"
+},
+{
+"i": 351,
+"s": "text",
+"en": "Not connected to the game server"
+},
+{
+"i": 352,
+"s": "text",
+"en": "Not during a war"
+},
+{
+"i": 353,
+"s": "text",
+"en": "Not enough cash"
+},
+{
+"i": 354,
+"s": "text",
+"en": "Not enough cash for repairs"
+},
+{
+"i": 355,
+"s": "text",
+"en": "Not enough cash to hire"
+},
+{
+"i": 356,
+"s": "text",
+"en": "Not enough in the fund"
+},
+{
+"i": 357,
+"s": "text",
+"en": "Not enough money"
+},
+{
+"i": 358,
+"s": "text",
+"en": "Not enough money or containers"
+},
+{
+"i": 359,
+"s": "text",
+"en": "Not enough time left to collect and deliver"
+},
+{
+"i": 360,
+"s": "text",
+"en": "Not enough — needs"
+},
+{
+"i": 361,
+"s": "text",
+"en": "Not evolved yet"
+},
+{
+"i": 362,
+"s": "text",
+"en": "Not found"
+},
+{
+"i": 363,
+"s": "text",
+"en": "Not in a group"
+},
+{
+"i": 364,
+"s": "text",
+"en": "Not logged in"
+},
+{
+"i": 365,
+"s": "text",
+"en": "Not now"
+},
+{
+"i": 366,
+"s": "text",
+"en": "Not reachable by road"
+},
+{
+"i": 367,
+"s": "text",
+"en": "Not sure what something is? Hover the i next to it."
+},
+{
+"i": 368,
+"s": "text",
+"en": "Not with containers aboard"
+},
+{
+"i": 369,
+"s": "text",
+"en": "Not your comment"
+},
+{
+"i": 370,
+"s": "text",
+"en": "Not your contract"
+},
+{
+"i": 371,
+"s": "text",
+"en": "Not your suggestion"
+},
+{
+"i": 372,
+"s": "text",
+"en": "Note pinned"
+},
+{
+"i": 373,
+"s": "text",
+"en": "Nothing aboard"
+},
+{
+"i": 374,
+"s": "text",
+"en": "Nothing aboard to unload"
+},
+{
+"i": 375,
+"s": "text",
+"en": "Nothing booked yet."
+},
+{
+"i": 376,
+"s": "text",
+"en": "Nothing came in"
+},
+{
+"i": 377,
+"s": "text",
+"en": "Nothing came in."
+},
+{
+"i": 378,
+"s": "text",
+"en": "Nothing here to load. Bring containers with your cargo ships."
+},
+{
+"i": 379,
+"s": "text",
+"en": "Nothing here yet."
+},
+{
+"i": 380,
+"s": "text",
+"en": "Nothing in your depot here to sell."
+},
+{
+"i": 381,
+"s": "text",
+"en": "Nothing is charging you right now."
+},
+{
+"i": 382,
+"s": "text",
+"en": "Nothing it needs"
+},
+{
+"i": 383,
+"s": "text",
+"en": "Nothing logged yet. Everything you do shows up here."
+},
+{
+"i": 384,
+"s": "text",
+"en": "Nothing matches."
+},
+{
+"i": 385,
+"s": "text",
+"en": "Nothing picked: your biggest ships with a captain go out. Pick ships to choose them yourself."
+},
+{
+"i": 386,
+"s": "text",
+"en": "Nothing pinned yet."
+},
+{
+"i": 387,
+"s": "text",
+"en": "Nothing posted: fewer than 2 boxes in the yard."
+},
+{
+"i": 388,
+"s": "text",
+"en": "Nothing posted: your {0} depot is nearly full. Ship or sell boxes to make room."
+},
+{
+"i": 389,
+"s": "text",
+"en": "Nothing sold — the buyer may be out of cash or space"
+},
+{
+"i": 390,
+"s": "text",
+"en": "Nothing spent yet."
+},
+{
+"i": 391,
+"s": "text",
+"en": "Nothing spent."
+},
+{
+"i": 392,
+"s": "text",
+"en": "Nothing to demolish"
+},
+{
+"i": 393,
+"s": "text",
+"en": "Nothing to do now"
+},
+{
+"i": 394,
+"s": "text",
+"en": "Nothing to move: the depot and the hold are empty."
+},
+{
+"i": 395,
+"s": "text",
+"en": "Nothing to sell here"
+},
+{
+"i": 396,
+"s": "text",
+"en": "Nothing to take off"
+},
+{
+"i": 397,
+"s": "text",
+"en": "Nothing yet. Every admin action is recorded here."
+},
+{
+"i": 398,
+"s": "text",
+"en": "Notice board"
+},
+{
+"i": 399,
+"s": "text",
+"en": "Notice board and rally calls"
+},
+{
+"i": 400,
+"s": "text",
+"en": "Now"
+},
+{
+"i": 401,
+"s": "text",
+"en": "Now click the map."
+},
+{
+"i": 402,
+"s": "text",
+"en": "Now · LV {0}"
+},
+{
+"i": 403,
+"s": "text",
+"en": "Now:"
+},
+{
+"i": 404,
+"s": "text",
+"en": "OK"
+},
+{
+"i": 405,
+"s": "text",
+"en": "Ochre"
+},
+{
+"i": 406,
+"s": "text",
+"en": "Of every contract delivered to the port, anyone's, paid by the game into the fund"
+},
+{
+"i": 407,
+"s": "text",
+"en": "Off"
+},
+{
+"i": 408,
+"s": "text",
+"en": "Off western France"
+},
+{
+"i": 409,
+"s": "text",
+"en": "Off western France. Convoys leave from here and come back here. Everybody keeps their black containers here."
+},
+{
+"i": 410,
+"s": "text",
+"en": "Offer boxes you have stored here at your price"
+},
+{
+"i": 411,
+"s": "text",
+"en": "Offer depot slots"
+},
+{
+"i": 412,
+"s": "text",
+"en": "Offer space"
+},
+{
+"i": 413,
+"s": "text",
+"en": "Offers to buy boxes here. Sell into one and get paid at once."
+},
+{
+"i": 414,
+"s": "text",
+"en": "Officer"
+},
+{
+"i": 415,
+"s": "text",
+"en": "Officer cap"
+},
+{
+"i": 416,
+"s": "text",
+"en": "Offline"
+},
+{
+"i": 417,
+"s": "text",
+"en": "Oilskin"
+},
+{
+"i": 418,
+"s": "text",
+"en": "On a contract"
+},
+{
+"i": 419,
+"s": "text",
+"en": "On a phone or tablet"
+},
+{
+"i": 420,
+"s": "text",
+"en": "On a sale order you pick the boxes with a slider and can type the price."
+},
+{
+"i": 421,
+"s": "text",
+"en": "On delivery you earn price × boxes. No fuel, no ship needed."
+},
+{
+"i": 422,
+"s": "text",
+"en": "On every ship's hold, in whole boxes. Up to +{0}%."
+},
+{
+"i": 423,
+"s": "text",
+"en": "On its way"
+},
+{
+"i": 424,
+"s": "text",
+"en": "On its way here"
+},
+{
+"i": 425,
+"s": "text",
+"en": "On its way here ·"
+},
+{
+"i": 426,
+"s": "text",
+"en": "On its way home"
+},
+{
+"i": 427,
+"s": "text",
+"en": "On its way there"
+},
+{
+"i": 428,
+"s": "text",
+"en": "On the Overview the leader pins notes, messages everyone and sends rally calls, and sees who has read them."
+},
+{
+"i": 429,
+"s": "text",
+"en": "On the alliance ship and the base depots."
+},
+{
+"i": 430,
+"s": "text",
+"en": "On the ferry"
+},
+{
+"i": 431,
+"s": "text",
+"en": "On the ferry · arrives in"
+},
+{
+"i": 432,
+"s": "text",
+"en": "On the fleet timeline, collecting boxes is one blue stretch named after the city the ship is heading to."
+},
+{
+"i": 433,
+"s": "text",
+"en": "On the road"
+},
+{
+"i": 434,
+"s": "text",
+"en": "On the water"
+},
+{
+"i": 435,
+"s": "text",
+"en": "On the water shows every company's contract deliveries, not only yours."
+},
+{
+"i": 436,
+"s": "text",
+"en": "On the way"
+},
+{
+"i": 437,
+"s": "text",
+"en": "On the way ·"
+},
+{
+"i": 438,
+"s": "text",
+"en": "On their way"
+},
+{
+"i": 439,
+"s": "text",
+"en": "Once a contract has all the boxes of a colour, the market stops offering more of that colour."
+},
+{
+"i": 440,
+"s": "text",
+"en": "Once all seven have evolved, the head office turns black too."
+},
+{
+"i": 441,
+"s": "text",
+"en": "Once it is full and the fight has started, it sails to the war port and delivers its whole load."
+},
+{
+"i": 442,
+"s": "text",
+"en": "Once you have every container a contract needs, Pick & sail in the market reserves it and sends your ship to collect and deliver."
+},
+{
+"i": 443,
+"s": "text",
+"en": "One alliance contract a day, paying $2,000 for every container."
+},
+{
+"i": 444,
+"s": "text",
+"en": "One base in the middle of the open ocean, for everyone. Every alliance has its own part of it, on the Open sea tab of the alliance."
+},
+{
+"i": 445,
+"s": "text",
+"en": "One base in the middle of the open ocean, for everyone. Every alliance has its own part of it, on the Open sea tab of the alliance. Nobody can attack it."
+},
+{
+"i": 446,
+"s": "text",
+"en": "One colour at a time. It changes every 3 hours."
+},
+{
+"i": 447,
+"s": "text",
+"en": "One domain, big boosts"
+},
+{
+"i": 448,
+"s": "text",
+"en": "One fight a day. A win: +{0}% hold on every ship."
+},
+{
+"i": 449,
+"s": "text",
+"en": "One fight a day. It keeps the damage you do, and the next one is stronger. Teeth upgrade items."
+},
+{
+"i": 450,
+"s": "text",
+"en": "One fight a day. It keeps the damage you do. A kill: +{0}% hold on every ship, and the next one is stronger."
+},
+{
+"i": 451,
+"s": "text",
+"en": "One minute with us, then your first ship sails."
+},
+{
+"i": 452,
+"s": "text",
+"en": "One moment…"
+},
+{
+"i": 453,
+"s": "text",
+"en": "One of your trucks here (with a driver) delivers them by road."
+},
+{
+"i": 454,
+"s": "text",
+"en": "One order at a time"
+},
+{
+"i": 455,
+"s": "text",
+"en": "One port pays {0} times the price for one colour. Every box sold lowers the price for everybody, and the rush moves to another port every few hours. The top 3 sellers get a bonus."
+},
+{
+"i": 456,
+"s": "text",
+"en": "One shared Europe"
+},
+{
+"i": 457,
+"s": "text",
+"en": "One shared ship"
+},
+{
+"i": 458,
+"s": "text",
+"en": "One ship, one trip"
+},
+{
+"i": 459,
+"s": "text",
+"en": "Online"
+}
+]

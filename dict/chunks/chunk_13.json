@@ -1,0 +1,187 @@
+[
+{
+"i": 0,
+"s": "text",
+"en": "· first contract"
+},
+{
+"i": 1,
+"s": "text",
+"en": "· fuel"
+},
+{
+"i": 2,
+"s": "text",
+"en": "· next level at company level {0}"
+},
+{
+"i": 3,
+"s": "text",
+"en": "· own ships"
+},
+{
+"i": 4,
+"s": "text",
+"en": "· pier"
+},
+{
+"i": 5,
+"s": "text",
+"en": "· sails when full"
+},
+{
+"i": 6,
+"s": "text",
+"en": "· the leader buys"
+},
+{
+"i": 7,
+"s": "text",
+"en": "· total {0}"
+},
+{
+"i": 8,
+"s": "text",
+"en": "· {0} back"
+},
+{
+"i": 9,
+"s": "text",
+"en": "· {0} colours"
+},
+{
+"i": 10,
+"s": "text",
+"en": "· {0} delivered"
+},
+{
+"i": 11,
+"s": "text",
+"en": "· {0} in yard"
+},
+{
+"i": 12,
+"s": "text",
+"en": "· {0} on standby"
+},
+{
+"i": 13,
+"s": "text",
+"en": "· {0} sail · fuel {1}"
+},
+{
+"i": 14,
+"s": "text",
+"en": "— always buys, pays less"
+},
+{
+"i": 15,
+"s": "text",
+"en": "…or click any port on the map."
+},
+{
+"i": 16,
+"s": "text",
+"en": "−10% hull wear"
+},
+{
+"i": 17,
+"s": "text",
+"en": "−10% ship insurance"
+},
+{
+"i": 18,
+"s": "text",
+"en": "−10% truck insurance"
+},
+{
+"i": 19,
+"s": "text",
+"en": "−3% fuel"
+},
+{
+"i": 20,
+"s": "text",
+"en": "−5% insurance and repairs"
+},
+{
+"i": 21,
+"s": "text",
+"en": "−5% repair cost"
+},
+{
+"i": 22,
+"s": "text",
+"en": "−5% ship fuel"
+},
+{
+"i": 23,
+"s": "text",
+"en": "−5% truck fuel"
+},
+{
+"i": 24,
+"s": "text",
+"en": "−{0}% on new"
+},
+{
+"i": 25,
+"s": "text",
+"en": "−{v} factory upgrade cost"
+},
+{
+"i": 26,
+"s": "text",
+"en": "−{v} hull wear"
+},
+{
+"i": 27,
+"s": "text",
+"en": "−{v} inland drive time"
+},
+{
+"i": 28,
+"s": "text",
+"en": "−{v} production cost"
+},
+{
+"i": 29,
+"s": "text",
+"en": "−{v} repair cost"
+},
+{
+"i": 30,
+"s": "text",
+"en": "−{v} ship fuel"
+},
+{
+"i": 31,
+"s": "text",
+"en": "−{v} truck fuel"
+},
+{
+"i": 32,
+"s": "text",
+"en": "−{v} truck insurance"
+},
+{
+"i": 33,
+"s": "text",
+"en": "−{v} truck price"
+},
+{
+"i": 34,
+"s": "text",
+"en": "≈ 3 MIN"
+},
+{
+"i": 35,
+"s": "text",
+"en": "≥ {0} pts"
+},
+{
+"i": 36,
+"s": "text",
+"en": "✓ Free"
+}
+]

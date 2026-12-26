@@ -1,0 +1,2302 @@
+[
+{
+"i": 0,
+"s": "patterns",
+"en": "Your team ({0}) won King of the hill in the {1}: {2} for your {3} containers"
+},
+{
+"i": 1,
+"s": "patterns",
+"en": "Your team ({0}) won King of the hill: {1} for your {2} containers"
+},
+{
+"i": 2,
+"s": "patterns",
+"en": "Your team is the colour of your first factory, and only that colour counts."
+},
+{
+"i": 3,
+"s": "patterns",
+"en": "Your truck hauled {0#} for {1}: +{2}"
+},
+{
+"i": 4,
+"s": "patterns",
+"en": "Your trucks take finished containers to your depot at the port by themselves."
+},
+{
+"i": 5,
+"s": "patterns",
+"en": "Your used {0} {1} is waiting in {2} — it needs {3}"
+},
+{
+"i": 6,
+"s": "patterns",
+"en": "Your war ship fought {0}: nobody sank"
+},
+{
+"i": 7,
+"s": "patterns",
+"en": "Your war ship is out of the convoy: {0}"
+},
+{
+"i": 8,
+"s": "patterns",
+"en": "Your war ship now sails with {0}"
+},
+{
+"i": 9,
+"s": "patterns",
+"en": "Your war ship reached the {0} alliance base"
+},
+{
+"i": 10,
+"s": "patterns",
+"en": "Your war ship sails there at once and needs {0}."
+},
+{
+"i": 11,
+"s": "patterns",
+"en": "Your war ship sank {0}, who attacked it"
+},
+{
+"i": 12,
+"s": "patterns",
+"en": "Your war ship takes {0} at a time from a base depot to the open sea base. A Neo-Panamax takes {1} and the alliance ship its whole hold, both in a convoy."
+},
+{
+"i": 13,
+"s": "patterns",
+"en": "Your {0}: {1#} boxes"
+},
+{
+"i": 14,
+"s": "patterns",
+"en": "buy in {0}"
+},
+{
+"i": 15,
+"s": "patterns",
+"en": "client {0}"
+},
+{
+"i": 16,
+"s": "patterns",
+"en": "contract"
+},
+{
+"i": 17,
+"s": "patterns",
+"en": "delivered in full"
+},
+{
+"i": 18,
+"s": "patterns",
+"en": "factories to level {0}"
+},
+{
+"i": 19,
+"s": "patterns",
+"en": "floor {0}"
+},
+{
+"i": 20,
+"s": "patterns",
+"en": "it carries {0}"
+},
+{
+"i": 21,
+"s": "patterns",
+"en": "it has no Neo-Panamax any more ({0})"
+},
+{
+"i": 22,
+"s": "patterns",
+"en": "it has none of the containers the contract still needs"
+},
+{
+"i": 23,
+"s": "patterns",
+"en": "keep {0}% of boxes"
+},
+{
+"i": 24,
+"s": "patterns",
+"en": "level {0#}"
+},
+{
+"i": 25,
+"s": "patterns",
+"en": "loading for a contract"
+},
+{
+"i": 26,
+"s": "patterns",
+"en": "loan {0}"
+},
+{
+"i": 27,
+"s": "patterns",
+"en": "makes {0}"
+},
+{
+"i": 28,
+"s": "patterns",
+"en": "near {0}"
+},
+{
+"i": 29,
+"s": "patterns",
+"en": "no captain, hire one at HQ › Crew"
+},
+{
+"i": 30,
+"s": "patterns",
+"en": "no driver, hire one at HQ › Crew"
+},
+{
+"i": 31,
+"s": "patterns",
+"en": "no results for this class yet"
+},
+{
+"i": 32,
+"s": "patterns",
+"en": "not needed"
+},
+{
+"i": 33,
+"s": "patterns",
+"en": "others {0}"
+},
+{
+"i": 34,
+"s": "patterns",
+"en": "own a {0}"
+},
+{
+"i": 35,
+"s": "patterns",
+"en": "recent winners {0}–{1}%"
+},
+{
+"i": 36,
+"s": "patterns",
+"en": "sold to a buy order in {0}"
+},
+{
+"i": 37,
+"s": "patterns",
+"en": "sold to port in {0}"
+},
+{
+"i": 38,
+"s": "patterns",
+"en": "starts in {0}"
+},
+{
+"i": 39,
+"s": "patterns",
+"en": "the Neo-Panamax of {0}"
+},
+{
+"i": 40,
+"s": "patterns",
+"en": "the alliance contract is over"
+},
+{
+"i": 41,
+"s": "patterns",
+"en": "the alliance ship of {0}"
+},
+{
+"i": 42,
+"s": "patterns",
+"en": "the {0} base"
+},
+{
+"i": 43,
+"s": "patterns",
+"en": "the {0} territory"
+},
+{
+"i": 44,
+"s": "patterns",
+"en": "time ran out"
+},
+{
+"i": 45,
+"s": "patterns",
+"en": "truck {0}"
+},
+{
+"i": 46,
+"s": "patterns",
+"en": "waiting for a job"
+},
+{
+"i": 47,
+"s": "patterns",
+"en": "wholesale at {0} of base"
+},
+{
+"i": 48,
+"s": "patterns",
+"en": "you are level {0}"
+},
+{
+"i": 49,
+"s": "patterns",
+"en": "you have it"
+},
+{
+"i": 50,
+"s": "patterns",
+"en": "{0#} / {1#} boxes"
+},
+{
+"i": 51,
+"s": "patterns",
+"en": "{0#} / {1#} · {2} left"
+},
+{
+"i": 52,
+"s": "patterns",
+"en": "{0#} XP"
+},
+{
+"i": 53,
+"s": "patterns",
+"en": "{0#} beds"
+},
+{
+"i": 54,
+"s": "patterns",
+"en": "{0#} black container"
+},
+{
+"i": 55,
+"s": "patterns",
+"en": "{0#} black containers"
+},
+{
+"i": 56,
+"s": "patterns",
+"en": "{0#} blue"
+},
+{
+"i": 57,
+"s": "patterns",
+"en": "{0#} box"
+},
+{
+"i": 58,
+"s": "patterns",
+"en": "{0#} boxes"
+},
+{
+"i": 59,
+"s": "patterns",
+"en": "{0#} colour"
+},
+{
+"i": 60,
+"s": "patterns",
+"en": "{0#} containers"
+},
+{
+"i": 61,
+"s": "patterns",
+"en": "{0#} factories"
+},
+{
+"i": 62,
+"s": "patterns",
+"en": "{0#} factory"
+},
+{
+"i": 63,
+"s": "patterns",
+"en": "{0#} free bed"
+},
+{
+"i": 64,
+"s": "patterns",
+"en": "{0#} free beds"
+},
+{
+"i": 65,
+"s": "patterns",
+"en": "{0#} green"
+},
+{
+"i": 66,
+"s": "patterns",
+"en": "{0#} in the yard"
+},
+{
+"i": 67,
+"s": "patterns",
+"en": "{0#} km/h"
+},
+{
+"i": 68,
+"s": "patterns",
+"en": "{0#} kn"
+},
+{
+"i": 69,
+"s": "patterns",
+"en": "{0#} new today"
+},
+{
+"i": 70,
+"s": "patterns",
+"en": "{0#} of {1#} boxes"
+},
+{
+"i": 71,
+"s": "patterns",
+"en": "{0#} of {1#} containers arrived in time. Everyone keeps what they were paid; there is no bonus. The next contract comes in {2#} minutes."
+},
+{
+"i": 72,
+"s": "patterns",
+"en": "{0#} of {1#} containers arrived. You delivered {2#} and keep what you earned."
+},
+{
+"i": 73,
+"s": "patterns",
+"en": "{0#} open contract"
+},
+{
+"i": 74,
+"s": "patterns",
+"en": "{0#} open contracts"
+},
+{
+"i": 75,
+"s": "patterns",
+"en": "{0#} orange"
+},
+{
+"i": 76,
+"s": "patterns",
+"en": "{0#} purple"
+},
+{
+"i": 77,
+"s": "patterns",
+"en": "{0#} red"
+},
+{
+"i": 78,
+"s": "patterns",
+"en": "{0#} ship"
+},
+{
+"i": 79,
+"s": "patterns",
+"en": "{0#} ship in port"
+},
+{
+"i": 80,
+"s": "patterns",
+"en": "{0#} ships"
+},
+{
+"i": 81,
+"s": "patterns",
+"en": "{0#} ships in port"
+},
+{
+"i": 82,
+"s": "patterns",
+"en": "{0#} truck"
+},
+{
+"i": 83,
+"s": "patterns",
+"en": "{0#} trucks"
+},
+{
+"i": 84,
+"s": "patterns",
+"en": "{0#} without one yet"
+},
+{
+"i": 85,
+"s": "patterns",
+"en": "{0#} yellow"
+},
+{
+"i": 86,
+"s": "patterns",
+"en": "{0#} {1} from {2} arrived in your {3} storage (−{4})"
+},
+{
+"i": 87,
+"s": "patterns",
+"en": "{0#} × \\${1}"
+},
+{
+"i": 88,
+"s": "patterns",
+"en": "{0#}% speed"
+},
+{
+"i": 89,
+"s": "patterns",
+"en": "{0#}/{1#} aboard"
+},
+{
+"i": 90,
+"s": "patterns",
+"en": "{0#}/{1#} boxes"
+},
+{
+"i": 91,
+"s": "patterns",
+"en": "{0#}/{1#} boxes aboard"
+},
+{
+"i": 92,
+"s": "patterns",
+"en": "{0#}/{1#} people"
+},
+{
+"i": 93,
+"s": "patterns",
+"en": "{0#}/{1#} {2} waiting for a truck"
+},
+{
+"i": 94,
+"s": "patterns",
+"en": "{0#}d ago"
+},
+{
+"i": 95,
+"s": "patterns",
+"en": "{0#}h ago"
+},
+{
+"i": 96,
+"s": "patterns",
+"en": "{0#}m ago"
+},
+{
+"i": 97,
+"s": "patterns",
+"en": "{0} (unclaimed)"
+},
+{
+"i": 98,
+"s": "patterns",
+"en": "{0} ({1}) delivered to {2}"
+},
+{
+"i": 99,
+"s": "patterns",
+"en": "{0} ({1}) is docked at the {2} shipyard — it needs a captain before it can sail"
+},
+{
+"i": 100,
+"s": "patterns",
+"en": "{0} ({1}) is docked in {2} — it needs a captain before it can sail"
+},
+{
+"i": 101,
+"s": "patterns",
+"en": "{0} +{1}"
+},
+{
+"i": 102,
+"s": "patterns",
+"en": "{0} / box"
+},
+{
+"i": 103,
+"s": "patterns",
+"en": "{0} / {1} XP"
+},
+{
+"i": 104,
+"s": "patterns",
+"en": "{0} Container Exchange"
+},
+{
+"i": 105,
+"s": "patterns",
+"en": "{0} Container Storage"
+},
+{
+"i": 106,
+"s": "patterns",
+"en": "{0} HQ"
+},
+{
+"i": 107,
+"s": "patterns",
+"en": "{0} HQ · you"
+},
+{
+"i": 108,
+"s": "patterns",
+"en": "{0} XP earned"
+},
+{
+"i": 109,
+"s": "patterns",
+"en": "{0} [{1}] is founded"
+},
+{
+"i": 110,
+"s": "patterns",
+"en": "{0} a level · now"
+},
+{
+"i": 111,
+"s": "patterns",
+"en": "{0} a point"
+},
+{
+"i": 112,
+"s": "patterns",
+"en": "{0} aboard the alliance ship, {1} more ready in your ship and depots"
+},
+{
+"i": 113,
+"s": "patterns",
+"en": "{0} accepted you into the alliance {1} [{2}]."
+},
+{
+"i": 114,
+"s": "patterns",
+"en": "{0} ago"
+},
+{
+"i": 115,
+"s": "patterns",
+"en": "{0} alliance ship"
+},
+{
+"i": 116,
+"s": "patterns",
+"en": "{0} already holds a contract"
+},
+{
+"i": 117,
+"s": "patterns",
+"en": "{0} arrived in {1}"
+},
+{
+"i": 118,
+"s": "patterns",
+"en": "{0} asks to join"
+},
+{
+"i": 119,
+"s": "patterns",
+"en": "{0} attacked the convoy of {1}."
+},
+{
+"i": 120,
+"s": "patterns",
+"en": "{0} attacked us"
+},
+{
+"i": 121,
+"s": "patterns",
+"en": "{0} attacked you at sea."
+},
+{
+"i": 122,
+"s": "patterns",
+"en": "{0} attacks {1} for the {2} territory: the most containers to {3} wins. It starts in {4}h"
+},
+{
+"i": 123,
+"s": "patterns",
+"en": "{0} banned"
+},
+{
+"i": 124,
+"s": "patterns",
+"en": "{0} base"
+},
+{
+"i": 125,
+"s": "patterns",
+"en": "{0} base →"
+},
+{
+"i": 126,
+"s": "patterns",
+"en": "{0} bases around Europe. Cargo ships bring supplies here, war ships and the alliance ship load them."
+},
+{
+"i": 127,
+"s": "patterns",
+"en": "{0} beat alliance boss {1}: the alliance ship and base depots hold {2}% more"
+},
+{
+"i": 128,
+"s": "patterns",
+"en": "{0} beat the convoy and sank {1}. {2}"
+},
+{
+"i": 129,
+"s": "patterns",
+"en": "{0} beat the {1} {2}: the alliance ship and base depots hold {3}% more"
+},
+{
+"i": 130,
+"s": "patterns",
+"en": "{0} beat the {1} {2}: the alliance ship and base depots hold {3}% more, and the alliance fund got \\${4}"
+},
+{
+"i": 131,
+"s": "patterns",
+"en": "{0} beat your convoy"
+},
+{
+"i": 132,
+"s": "patterns",
+"en": "{0} became Harbour master of {1}"
+},
+{
+"i": 133,
+"s": "patterns",
+"en": "{0} black containers float there for {1} minutes: every war ship can take one."
+},
+{
+"i": 134,
+"s": "patterns",
+"en": "{0} black containers from the Idle Containers team"
+},
+{
+"i": 135,
+"s": "patterns",
+"en": "{0} bought your {1} for \\${2}"
+},
+{
+"i": 136,
+"s": "patterns",
+"en": "{0} bought {1#} {2} from your order in {3}"
+},
+{
+"i": 137,
+"s": "patterns",
+"en": "{0} bought {1#} {2} from your order in {3} for {4}"
+},
+{
+"i": 138,
+"s": "patterns",
+"en": "{0} bought {1} for {2}"
+},
+{
+"i": 139,
+"s": "patterns",
+"en": "{0} bought {1} for {2}."
+},
+{
+"i": 140,
+"s": "patterns",
+"en": "{0} boxes"
+},
+{
+"i": 141,
+"s": "patterns",
+"en": "{0} boxes · a {1} holds {2} · ≈ {3} trips"
+},
+{
+"i": 142,
+"s": "patterns",
+"en": "{0} boxes · one {1}, one trip"
+},
+{
+"i": 143,
+"s": "patterns",
+"en": "{0} boxes · {1}"
+},
+{
+"i": 144,
+"s": "patterns",
+"en": "{0} boxes × {1} / {2} min"
+},
+{
+"i": 145,
+"s": "patterns",
+"en": "{0} boxes/h × {1}"
+},
+{
+"i": 146,
+"s": "patterns",
+"en": "{0} brings a Neo-Panamax along"
+},
+{
+"i": 147,
+"s": "patterns",
+"en": "{0} brought {1} war containers to {2}"
+},
+{
+"i": 148,
+"s": "patterns",
+"en": "{0} can chat again"
+},
+{
+"i": 149,
+"s": "patterns",
+"en": "{0} can fight the bosses again"
+},
+{
+"i": 150,
+"s": "patterns",
+"en": "{0} can join from level {1}"
+},
+{
+"i": 151,
+"s": "patterns",
+"en": "{0} can't be challenged for another {1}h"
+},
+{
+"i": 152,
+"s": "patterns",
+"en": "{0} can't chat any more"
+},
+{
+"i": 153,
+"s": "patterns",
+"en": "{0} can’t hold more containers"
+},
+{
+"i": 154,
+"s": "patterns",
+"en": "{0} changed course"
+},
+{
+"i": 155,
+"s": "patterns",
+"en": "{0} colours"
+},
+{
+"i": 156,
+"s": "patterns",
+"en": "{0} commented on “{1}”:"
+},
+{
+"i": 157,
+"s": "patterns",
+"en": "{0} companies on this team"
+},
+{
+"i": 158,
+"s": "patterns",
+"en": "{0} container"
+},
+{
+"i": 159,
+"s": "patterns",
+"en": "{0} containers aboard"
+},
+{
+"i": 160,
+"s": "patterns",
+"en": "{0} containers are aboard your war ship"
+},
+{
+"i": 161,
+"s": "patterns",
+"en": "{0} containers delivered"
+},
+{
+"i": 162,
+"s": "patterns",
+"en": "{0} containers float there for {1} hours: war ships and Neo-Panamaxes can fetch them."
+},
+{
+"i": 163,
+"s": "patterns",
+"en": "{0} containers stored here"
+},
+{
+"i": 164,
+"s": "patterns",
+"en": "{0} contracts"
+},
+{
+"i": 165,
+"s": "patterns",
+"en": "{0} couldn’t find all the boxes for {1}"
+},
+{
+"i": 166,
+"s": "patterns",
+"en": "{0} d ago"
+},
+{
+"i": 167,
+"s": "patterns",
+"en": "{0} day{1} · {2} entr{3}"
+},
+{
+"i": 168,
+"s": "patterns",
+"en": "{0} declared on us"
+},
+{
+"i": 169,
+"s": "patterns",
+"en": "{0} declared war on {1}: the most containers to {2} wins. It starts in {3}h"
+},
+{
+"i": 170,
+"s": "patterns",
+"en": "{0} deducted by the Container Idle team{1?}"
+},
+{
+"i": 171,
+"s": "patterns",
+"en": "{0} deducted by the Idle Containers team{1?}"
+},
+{
+"i": 172,
+"s": "patterns",
+"en": "{0} deleted"
+},
+{
+"i": 173,
+"s": "patterns",
+"en": "{0} delivered a contract to {1} for {2}"
+},
+{
+"i": 174,
+"s": "patterns",
+"en": "{0} delivered to {1} for {2}"
+},
+{
+"i": 175,
+"s": "patterns",
+"en": "{0} delivered to {1} · {2}"
+},
+{
+"i": 176,
+"s": "patterns",
+"en": "{0} delivered {1#} containers to the alliance contract in {2} for {3}"
+},
+{
+"i": 177,
+"s": "patterns",
+"en": "{0} delivered {1#} containers to the {2} event for \\${3#}"
+},
+{
+"i": 178,
+"s": "patterns",
+"en": "{0} delivered {1#} to the alliance contract in {2} for {3}"
+},
+{
+"i": 179,
+"s": "patterns",
+"en": "{0} delivered {1#} to {2} for \\${3#}"
+},
+{
+"i": 180,
+"s": "patterns",
+"en": "{0} delivered {1} boxes to the {2} tender for {3}"
+},
+{
+"i": 181,
+"s": "patterns",
+"en": "{0} delivered {1} war containers in {2}: {3} against {4}"
+},
+{
+"i": 182,
+"s": "patterns",
+"en": "{0} delivered {1} war containers in {2}: {3} points against {4}"
+},
+{
+"i": 183,
+"s": "patterns",
+"en": "{0} delivered {1} war containers to {2}"
+},
+{
+"i": 184,
+"s": "patterns",
+"en": "{0} delivered {1} {2} containers to the King of the hill island"
+},
+{
+"i": 185,
+"s": "patterns",
+"en": "{0} delivered {1} {2} containers to the King of the hill island in the {3}"
+},
+{
+"i": 186,
+"s": "patterns",
+"en": "{0} deposit paid"
+},
+{
+"i": 187,
+"s": "patterns",
+"en": "{0} depot"
+},
+{
+"i": 188,
+"s": "patterns",
+"en": "{0} dispatchers"
+},
+{
+"i": 189,
+"s": "patterns",
+"en": "{0} dispatchers: your {1} biggest ships take contracts while you’re away · fee {2} of the contract pay"
+},
+{
+"i": 190,
+"s": "patterns",
+"en": "{0} dispatchers: {1} of your ships take contracts while you’re away · fee {2} of the contract pay"
+},
+{
+"i": 191,
+"s": "patterns",
+"en": "{0} entr{1}"
+},
+{
+"i": 192,
+"s": "patterns",
+"en": "{0} event: {1#} containers delivered, bonus {2}"
+},
+{
+"i": 193,
+"s": "patterns",
+"en": "{0} evolved"
+},
+{
+"i": 194,
+"s": "patterns",
+"en": "{0} factories × {1} a day"
+},
+{
+"i": 195,
+"s": "patterns",
+"en": "{0} factory"
+},
+{
+"i": 196,
+"s": "patterns",
+"en": "{0} fetches the boxes from your depots, then delivers"
+},
+{
+"i": 197,
+"s": "patterns",
+"en": "{0} fight set"
+},
+{
+"i": 198,
+"s": "patterns",
+"en": "{0} fought the alliance boss: {1}"
+},
+{
+"i": 199,
+"s": "patterns",
+"en": "{0} fought the {1} {2}: it got away with {3} health left"
+},
+{
+"i": 200,
+"s": "patterns",
+"en": "{0} golden container{1}"
+},
+{
+"i": 201,
+"s": "patterns",
+"en": "{0} h ago"
+},
+{
+"i": 202,
+"s": "patterns",
+"en": "{0} has no captain — assign one at HQ › Crew"
+},
+{
+"i": 203,
+"s": "patterns",
+"en": "{0} has none of the boxes the tender still needs"
+},
+{
+"i": 204,
+"s": "patterns",
+"en": "{0} has ordered {1#} {2} container from your factory gate at {3} each ({4}), for delivery to {5}."
+},
+{
+"i": 205,
+"s": "patterns",
+"en": "{0} has ordered {1#} {2} containers from your factory gate at {3} each ({4}), for delivery to {5}."
+},
+{
+"i": 206,
+"s": "patterns",
+"en": "{0} has rented {1#} slot in your {2} depot. Rent of {3} has been paid to your account."
+},
+{
+"i": 207,
+"s": "patterns",
+"en": "{0} has rented {1#} slots in your {2} depot. Rent of {3} has been paid to your account."
+},
+{
+"i": 208,
+"s": "patterns",
+"en": "{0} has the boxes: it takes over the contract (and the deposit) and sails"
+},
+{
+"i": 209,
+"s": "patterns",
+"en": "{0} has what it needs"
+},
+{
+"i": 210,
+"s": "patterns",
+"en": "{0} has what it needs: bonus {1}"
+},
+{
+"i": 211,
+"s": "patterns",
+"en": "{0} has {1} already"
+},
+{
+"i": 212,
+"s": "patterns",
+"en": "{0} has {1} floating containers aboard"
+},
+{
+"i": 213,
+"s": "patterns",
+"en": "{0} hauled {1#} of your {2} and kept {3} as payment"
+},
+{
+"i": 214,
+"s": "patterns",
+"en": "{0} hauled {1#} of your {2} to the depot (−{3})"
+},
+{
+"i": 215,
+"s": "patterns",
+"en": "{0} holds this contract"
+},
+{
+"i": 216,
+"s": "patterns",
+"en": "{0} holds {1} containers"
+},
+{
+"i": 217,
+"s": "patterns",
+"en": "{0} hours to get ready, then {1} hours of fighting."
+},
+{
+"i": 218,
+"s": "patterns",
+"en": "{0} in depots"
+},
+{
+"i": 219,
+"s": "patterns",
+"en": "{0} in {1#} port"
+},
+{
+"i": 220,
+"s": "patterns",
+"en": "{0} in {1#} ports"
+},
+{
+"i": 221,
+"s": "patterns",
+"en": "{0} in {1}: {2#} containers needed"
+},
+{
+"i": 222,
+"s": "patterns",
+"en": "{0} invites you to join the alliance {1} [{2}]. Answer in the Alliance tab. The invite is open for {3#} hours."
+},
+{
+"i": 223,
+"s": "patterns",
+"en": "{0} is a {1}'s skill"
+},
+{
+"i": 224,
+"s": "patterns",
+"en": "{0} is already a member"
+},
+{
+"i": 225,
+"s": "patterns",
+"en": "{0} is already at the Black terminal"
+},
+{
+"i": 226,
+"s": "patterns",
+"en": "{0} is already at the base"
+},
+{
+"i": 227,
+"s": "patterns",
+"en": "{0} is already at the {1}"
+},
+{
+"i": 228,
+"s": "patterns",
+"en": "{0} is already at {1}"
+},
+{
+"i": 229,
+"s": "patterns",
+"en": "{0} is already collecting"
+},
+{
+"i": 230,
+"s": "patterns",
+"en": "{0} is already heading there"
+},
+{
+"i": 231,
+"s": "patterns",
+"en": "{0} is already invited"
+},
+{
+"i": 232,
+"s": "patterns",
+"en": "{0} is already your home base"
+},
+{
+"i": 233,
+"s": "patterns",
+"en": "{0} is at its top rank"
+},
+{
+"i": 234,
+"s": "patterns",
+"en": "{0} is at sea"
+},
+{
+"i": 235,
+"s": "patterns",
+"en": "{0} is at sea — switch once the ship docks"
+},
+{
+"i": 236,
+"s": "patterns",
+"en": "{0} is at sea — wait until the ship docks"
+},
+{
+"i": 237,
+"s": "patterns",
+"en": "{0} is at sea: wait until it is in a port"
+},
+{
+"i": 238,
+"s": "patterns",
+"en": "{0} is at the Black terminal"
+},
+{
+"i": 239,
+"s": "patterns",
+"en": "{0} is at the top level"
+},
+{
+"i": 240,
+"s": "patterns",
+"en": "{0} is back in {1}"
+},
+{
+"i": 241,
+"s": "patterns",
+"en": "{0} is chasing {1}"
+},
+{
+"i": 242,
+"s": "patterns",
+"en": "{0} is closed to wars now"
+},
+{
+"i": 243,
+"s": "patterns",
+"en": "{0} is fetching the boxes"
+},
+{
+"i": 244,
+"s": "patterns",
+"en": "{0} is for sale"
+},
+{
+"i": 245,
+"s": "patterns",
+"en": "{0} is in a convoy"
+},
+{
+"i": 246,
+"s": "patterns",
+"en": "{0} is in a war already"
+},
+{
+"i": 247,
+"s": "patterns",
+"en": "{0} is in another alliance"
+},
+{
+"i": 248,
+"s": "patterns",
+"en": "{0} is in the fund"
+},
+{
+"i": 249,
+"s": "patterns",
+"en": "{0} is invited"
+},
+{
+"i": 250,
+"s": "patterns",
+"en": "{0} is no longer Harbour master of {1}"
+},
+{
+"i": 251,
+"s": "patterns",
+"en": "{0} is no longer in {1}"
+},
+{
+"i": 252,
+"s": "patterns",
+"en": "{0} is not open to wars"
+},
+{
+"i": 253,
+"s": "patterns",
+"en": "{0} is now Harbour master of {1}"
+},
+{
+"i": 254,
+"s": "patterns",
+"en": "{0} is now {1}"
+},
+{
+"i": 255,
+"s": "patterns",
+"en": "{0} is off to pick up the boxes"
+},
+{
+"i": 256,
+"s": "patterns",
+"en": "{0} is off to pick up the boxes for the alliance"
+},
+{
+"i": 257,
+"s": "patterns",
+"en": "{0} is on it"
+},
+{
+"i": 258,
+"s": "patterns",
+"en": "{0} is on its way"
+},
+{
+"i": 259,
+"s": "patterns",
+"en": "{0} is on the road"
+},
+{
+"i": 260,
+"s": "patterns",
+"en": "{0} is on the road — switch once the truck is back"
+},
+{
+"i": 261,
+"s": "patterns",
+"en": "{0} is on the road — wait until the truck is back"
+},
+{
+"i": 262,
+"s": "patterns",
+"en": "{0} is open for business"
+},
+{
+"i": 263,
+"s": "patterns",
+"en": "{0} is open to wars now"
+},
+{
+"i": 264,
+"s": "patterns",
+"en": "{0} is out of the convoy: {1}"
+},
+{
+"i": 265,
+"s": "patterns",
+"en": "{0} is picking up containers for the alliance"
+},
+{
+"i": 266,
+"s": "patterns",
+"en": "{0} is picking up containers for the alliance contract"
+},
+{
+"i": 267,
+"s": "patterns",
+"en": "{0} is sailing in a convoy"
+},
+{
+"i": 268,
+"s": "patterns",
+"en": "{0} is sailing to deliver"
+},
+{
+"i": 269,
+"s": "patterns",
+"en": "{0} is sailing to the island"
+},
+{
+"i": 270,
+"s": "patterns",
+"en": "{0} is salvaging at sea"
+},
+{
+"i": 271,
+"s": "patterns",
+"en": "{0} is too far for {1}: a coaster contract has to fit in {2} min with the boxes"
+},
+{
+"i": 272,
+"s": "patterns",
+"en": "{0} is too far from {1}"
+},
+{
+"i": 273,
+"s": "patterns",
+"en": "{0} is too far from {1}: take {2} contracts within {3} min of your ship"
+},
+{
+"i": 274,
+"s": "patterns",
+"en": "{0} is waiting at the alliance base: {1}"
+},
+{
+"i": 275,
+"s": "patterns",
+"en": "{0} is waiting in {1}: {2}"
+},
+{
+"i": 276,
+"s": "patterns",
+"en": "{0} is waiting: {1}"
+},
+{
+"i": 277,
+"s": "patterns",
+"en": "{0} island"
+},
+{
+"i": 278,
+"s": "patterns",
+"en": "{0} joined another alliance"
+},
+{
+"i": 279,
+"s": "patterns",
+"en": "{0} joined as {1}"
+},
+{
+"i": 280,
+"s": "patterns",
+"en": "{0} joined the war for {1}"
+},
+{
+"i": 281,
+"s": "patterns",
+"en": "{0} joined the war ship: it reached level {1}"
+},
+{
+"i": 282,
+"s": "patterns",
+"en": "{0} joined the war ship: {1} of {2} workers for level {3}"
+},
+{
+"i": 283,
+"s": "patterns",
+"en": "{0} joined with your invite: your ship comes when they reach level {1}"
+},
+{
+"i": 284,
+"s": "patterns",
+"en": "{0} joined your war ship"
+},
+{
+"i": 285,
+"s": "patterns",
+"en": "{0} joined {1}"
+},
+{
+"i": 286,
+"s": "patterns",
+"en": "{0} km from your HQ"
+},
+{
+"i": 287,
+"s": "patterns",
+"en": "{0} km from {1}"
+},
+{
+"i": 288,
+"s": "patterns",
+"en": "{0} km fuel"
+},
+{
+"i": 289,
+"s": "patterns",
+"en": "{0} km inland"
+},
+{
+"i": 290,
+"s": "patterns",
+"en": "{0} km of fuel: {1}"
+},
+{
+"i": 291,
+"s": "patterns",
+"en": "{0} leads {1} now"
+},
+{
+"i": 292,
+"s": "patterns",
+"en": "{0} leads {1} now: the leader {2} is gone, so the member who brought the most contract containers took over"
+},
+{
+"i": 293,
+"s": "patterns",
+"en": "{0} learned {1}"
+},
+{
+"i": 294,
+"s": "patterns",
+"en": "{0} left"
+},
+{
+"i": 295,
+"s": "patterns",
+"en": "{0} left the company"
+},
+{
+"i": 296,
+"s": "patterns",
+"en": "{0} left {1}"
+},
+{
+"i": 297,
+"s": "patterns",
+"en": "{0} loaded {1} in {2}"
+},
+{
+"i": 298,
+"s": "patterns",
+"en": "{0} logged out"
+},
+{
+"i": 299,
+"s": "patterns",
+"en": "{0} lost Harbour master of {1}"
+},
+{
+"i": 300,
+"s": "patterns",
+"en": "{0} lost the war against {1}: {2} to {3}"
+},
+{
+"i": 301,
+"s": "patterns",
+"en": "{0} lost the war against {1}: {2} to {3}. {4} into the fund"
+},
+{
+"i": 302,
+"s": "patterns",
+"en": "{0} lost the war for {1} to {2}: {3} to {4}{5}"
+},
+{
+"i": 303,
+"s": "patterns",
+"en": "{0} lost to alliance boss {1}"
+},
+{
+"i": 304,
+"s": "patterns",
+"en": "{0} lost {1}"
+},
+{
+"i": 305,
+"s": "patterns",
+"en": "{0} lost {1} to {2}"
+},
+{
+"i": 306,
+"s": "patterns",
+"en": "{0} made {1}"
+},
+{
+"i": 307,
+"s": "patterns",
+"en": "{0} made {1} and got the hazmat licence"
+},
+{
+"i": 308,
+"s": "patterns",
+"en": "{0} made {1} the leader of {2}"
+},
+{
+"i": 309,
+"s": "patterns",
+"en": "{0} management"
+},
+{
+"i": 310,
+"s": "patterns",
+"en": "{0} members"
+},
+{
+"i": 311,
+"s": "patterns",
+"en": "{0} min ago"
+},
+{
+"i": 312,
+"s": "patterns",
+"en": "{0} moves to {1} after its trip"
+},
+{
+"i": 313,
+"s": "patterns",
+"en": "{0} must be a {1} first"
+},
+{
+"i": 314,
+"s": "patterns",
+"en": "{0} must be docked in {1}"
+},
+{
+"i": 315,
+"s": "patterns",
+"en": "{0} must reach the top rank ({1}) first"
+},
+{
+"i": 316,
+"s": "patterns",
+"en": "{0} need attention"
+},
+{
+"i": 317,
+"s": "patterns",
+"en": "{0} needs a higher rank for another skill"
+},
+{
+"i": 318,
+"s": "patterns",
+"en": "{0} needs every skill slot filled"
+},
+{
+"i": 319,
+"s": "patterns",
+"en": "{0} needs the boxes aboard"
+},
+{
+"i": 320,
+"s": "patterns",
+"en": "{0} needs the boxes aboard first"
+},
+{
+"i": 321,
+"s": "patterns",
+"en": "{0} needs {1} first"
+},
+{
+"i": 322,
+"s": "patterns",
+"en": "{0} needs {1} points in {2}"
+},
+{
+"i": 323,
+"s": "patterns",
+"en": "{0} needs {1} workers of the top rank aboard — assign them at HQ › Crew"
+},
+{
+"i": 324,
+"s": "patterns",
+"en": "{0} now works as a {1}"
+},
+{
+"i": 325,
+"s": "patterns",
+"en": "{0} of service life left"
+},
+{
+"i": 326,
+"s": "patterns",
+"en": "{0} of {1} boxes aboard"
+},
+{
+"i": 327,
+"s": "patterns",
+"en": "{0} on delivery"
+},
+{
+"i": 328,
+"s": "patterns",
+"en": "{0} on the road"
+},
+{
+"i": 329,
+"s": "patterns",
+"en": "{0} on the way"
+},
+{
+"i": 330,
+"s": "patterns",
+"en": "{0} opened the present first"
+},
+{
+"i": 331,
+"s": "patterns",
+"en": "{0} ordered {1#} {2} from your factory gate → {3}"
+},
+{
+"i": 332,
+"s": "patterns",
+"en": "{0} picked up {1} in {2}"
+},
+{
+"i": 333,
+"s": "patterns",
+"en": "{0} picked up {1} in {2} for the alliance"
+},
+{
+"i": 334,
+"s": "patterns",
+"en": "{0} players online"
+},
+{
+"i": 335,
+"s": "patterns",
+"en": "{0} put {1#} containers aboard the alliance ship and {2} into the depot at {3}"
+},
+{
+"i": 336,
+"s": "patterns",
+"en": "{0} put {1#} containers aboard the alliance ship at {2}"
+},
+{
+"i": 337,
+"s": "patterns",
+"en": "{0} put {1#} containers into the alliance depot at {2}"
+},
+{
+"i": 338,
+"s": "patterns",
+"en": "{0} put {1#} containers into the depot at the {2} alliance base"
+},
+{
+"i": 339,
+"s": "patterns",
+"en": "{0} ranks: a new title and skill every Academy level"
+},
+{
+"i": 340,
+"s": "patterns",
+"en": "{0} reached level {1}: your free {2} {3} is docked in {4}. It needs no captain."
+},
+{
+"i": 341,
+"s": "patterns",
+"en": "{0} reached the island, but King of the hill is over: the boxes stay aboard"
+},
+{
+"i": 342,
+"s": "patterns",
+"en": "{0} reached the {1} alliance base, but the depot is full"
+},
+{
+"i": 343,
+"s": "patterns",
+"en": "{0} reached {1} after the war ended"
+},
+{
+"i": 344,
+"s": "patterns",
+"en": "{0} reached {1}, but the alliance needs nothing there now"
+},
+{
+"i": 345,
+"s": "patterns",
+"en": "{0} reached {1}, but the alliance ship wasn't loading there"
+},
+{
+"i": 346,
+"s": "patterns",
+"en": "{0} reached {1}, but the war needs nothing there now"
+},
+{
+"i": 347,
+"s": "patterns",
+"en": "{0} reached {1}: no room aboard the alliance ship or in the depot"
+},
+{
+"i": 348,
+"s": "patterns",
+"en": "{0} reached {1}: the alliance contract needed none of its containers any more"
+},
+{
+"i": 349,
+"s": "patterns",
+"en": "{0} ready in your ship and depots"
+},
+{
+"i": 350,
+"s": "patterns",
+"en": "{0} removed you from the alliance {1}. You can join an alliance again in {2#} hours."
+},
+{
+"i": 351,
+"s": "patterns",
+"en": "{0} removed you from the alliance {1}. You can join another one right away."
+},
+{
+"i": 352,
+"s": "patterns",
+"en": "{0} rented {1#} slots in your {2} depot: +{3}"
+},
+{
+"i": 353,
+"s": "patterns",
+"en": "{0} research points"
+},
+{
+"i": 354,
+"s": "patterns",
+"en": "{0} reset"
+},
+{
+"i": 355,
+"s": "patterns",
+"en": "{0} sail"
+},
+{
+"i": 356,
+"s": "patterns",
+"en": "{0} sailed from {1} to {2}"
+},
+{
+"i": 357,
+"s": "patterns",
+"en": "{0} sailed to {1}"
+},
+{
+"i": 358,
+"s": "patterns",
+"en": "{0} sailing to {1} to deliver"
+},
+{
+"i": 359,
+"s": "patterns",
+"en": "{0} sales office"
+},
+{
+"i": 360,
+"s": "patterns",
+"en": "{0} sank your war ship"
+},
+{
+"i": 361,
+"s": "patterns",
+"en": "{0} sank your war ship in the open ocean. Repairs take {1} minutes. You keep all its items and upgrades."
+},
+{
+"i": 362,
+"s": "patterns",
+"en": "{0} sank your war ship: repairs take {1} minutes"
+},
+{
+"i": 363,
+"s": "patterns",
+"en": "{0} sank {1}"
+},
+{
+"i": 364,
+"s": "patterns",
+"en": "{0} sank {1}: it was towed home"
+},
+{
+"i": 365,
+"s": "patterns",
+"en": "{0} sank {1}: it was towed home, repair it to sail again"
+},
+{
+"i": 366,
+"s": "patterns",
+"en": "{0} scheduled the {1} fight"
+},
+{
+"i": 367,
+"s": "patterns",
+"en": "{0} sealed bids"
+},
+{
+"i": 368,
+"s": "patterns",
+"en": "{0} sent the alliance ship to the Baltic alliance base"
+},
+{
+"i": 369,
+"s": "patterns",
+"en": "{0} sent the alliance ship to the Biscay alliance base"
+},
+{
+"i": 370,
+"s": "patterns",
+"en": "{0} sent the alliance ship to the Ionian alliance base"
+},
+{
+"i": 371,
+"s": "patterns",
+"en": "{0} sent the alliance ship to the North Sea alliance base"
+},
+{
+"i": 372,
+"s": "patterns",
+"en": "{0} sent the alliance ship to the West Med alliance base"
+},
+{
+"i": 373,
+"s": "patterns",
+"en": "{0} sent the alliance ship to {1}"
+},
+{
+"i": 374,
+"s": "patterns",
+"en": "{0} set out for floating containers"
+},
+{
+"i": 375,
+"s": "patterns",
+"en": "{0} set sail"
+},
+{
+"i": 376,
+"s": "patterns",
+"en": "{0} slots × {1} / 24h"
+},
+{
+"i": 377,
+"s": "patterns",
+"en": "{0} slower"
+},
+{
+"i": 378,
+"s": "patterns",
+"en": "{0} sold {1} {2} containers in the {3} Gold rush for {4}"
+},
+{
+"i": 379,
+"s": "patterns",
+"en": "{0} sold {1} {2} in the Gold rush for {3}"
+},
+{
+"i": 380,
+"s": "patterns",
+"en": "{0} started a war for the unclaimed {1} territory. Any alliance may join it: Alliance › War"
+},
+{
+"i": 381,
+"s": "patterns",
+"en": "{0} started a war for the {1} territory: the most containers to {2} wins. It starts in {3}h"
+},
+{
+"i": 382,
+"s": "patterns",
+"en": "{0} stopped collecting for the alliance: {1}"
+},
+{
+"i": 383,
+"s": "patterns",
+"en": "{0} suggested “{1}”."
+},
+{
+"i": 384,
+"s": "patterns",
+"en": "{0} sunk: {1} bounty"
+},
+{
+"i": 385,
+"s": "patterns",
+"en": "{0} to deliver"
+},
+{
+"i": 386,
+"s": "patterns",
+"en": "{0} to go"
+},
+{
+"i": 387,
+"s": "patterns",
+"en": "{0} to pick up and deliver"
+},
+{
+"i": 388,
+"s": "patterns",
+"en": "{0} to reserve"
+},
+{
+"i": 389,
+"s": "patterns",
+"en": "{0} to {1}"
+},
+{
+"i": 390,
+"s": "patterns",
+"en": "{0} took a contract to {1} (\\${2})"
+},
+{
+"i": 391,
+"s": "patterns",
+"en": "{0} took over {1}"
+},
+{
+"i": 392,
+"s": "patterns",
+"en": "{0} turned back and is sailing to {1}"
+},
+{
+"i": 393,
+"s": "patterns",
+"en": "{0} turned back to the nearest port"
+},
+{
+"i": 394,
+"s": "patterns",
+"en": "{0} unbanned"
+},
+{
+"i": 395,
+"s": "patterns",
+"en": "{0} unloaded {1} in {2}"
+},
+{
+"i": 396,
+"s": "patterns",
+"en": "{0} unlocks at level {1}"
+},
+{
+"i": 397,
+"s": "patterns",
+"en": "{0} upgraded to level {1#}"
+},
+{
+"i": 398,
+"s": "patterns",
+"en": "{0} wars won · {1} territories · {2} Harbour master ports · {3} alliance contracts · {4} containers"
+},
+{
+"i": 399,
+"s": "patterns",
+"en": "{0} was repaired in {1} for \\${2}"
+},
+{
+"i": 400,
+"s": "patterns",
+"en": "{0} went on standby"
+},
+{
+"i": 401,
+"s": "patterns",
+"en": "{0} won the war against {1}: {2} to {3}"
+},
+{
+"i": 402,
+"s": "patterns",
+"en": "{0} won the war against {1}: {2} to {3}. {4} into the fund"
+},
+{
+"i": 403,
+"s": "patterns",
+"en": "{0} won the war for {1} with {2} points{3}{4}"
+},
+{
+"i": 404,
+"s": "patterns",
+"en": "{0} works on the Neo-Panamax"
+},
+{
+"i": 405,
+"s": "patterns",
+"en": "{0} would like to join {1}. Answer in the Alliance tab. The request is open for {2#} hours."
+},
+{
+"i": 406,
+"s": "patterns",
+"en": "{0} {1} from your home depot{2?}"
+},
+{
+"i": 407,
+"s": "patterns",
+"en": "{0} {1}/hour · $50 per box"
+},
+{
+"i": 408,
+"s": "patterns",
+"en": "{0} · black level {1}"
+},
+{
+"i": 409,
+"s": "patterns",
+"en": "{0} · deliver within {1}h of winning"
+},
+{
+"i": 410,
+"s": "patterns",
+"en": "{0} · fuel {1}"
+},
+{
+"i": 411,
+"s": "patterns",
+"en": "{0} · hull low"
+},
+{
+"i": 412,
+"s": "patterns",
+"en": "{0} · level {1#} of {2#}"
+},
+{
+"i": 413,
+"s": "patterns",
+"en": "{0} · won at {1} · deposit {2} held"
+},
+{
+"i": 414,
+"s": "patterns",
+"en": "{0} · you have {1} here"
+},
+{
+"i": 415,
+"s": "patterns",
+"en": "{0} · {1#} of {2#} boxes"
+},
+{
+"i": 416,
+"s": "patterns",
+"en": "{0} · {1#}/{2#} boxes"
+},
+{
+"i": 417,
+"s": "patterns",
+"en": "{0} · {1} boxes · {2}h"
+},
+{
+"i": 418,
+"s": "patterns",
+"en": "{0}% contract & charter pay"
+},
+{
+"i": 419,
+"s": "patterns",
+"en": "{0}% fuel cost"
+},
+{
+"i": 420,
+"s": "patterns",
+"en": "{0}% hull wear"
+},
+{
+"i": 421,
+"s": "patterns",
+"en": "{0}% idle charter pay"
+},
+{
+"i": 422,
+"s": "patterns",
+"en": "{0}% less ship damage"
+},
+{
+"i": 423,
+"s": "patterns",
+"en": "{0}% of every contract there"
+},
+{
+"i": 424,
+"s": "patterns",
+"en": "{0}% of net worth"
+},
+{
+"i": 425,
+"s": "patterns",
+"en": "{0}% of service life used"
+},
+{
+"i": 426,
+"s": "patterns",
+"en": "{0}% upgrade prices"
+},
+{
+"i": 427,
+"s": "patterns",
+"en": "{0}% used of {1}"
+},
+{
+"i": 428,
+"s": "patterns",
+"en": "{0}'s hull is under {1}%: it sails slower until repaired"
+},
+{
+"i": 429,
+"s": "patterns",
+"en": "{0}'s hull is worn out — repair it to deliver"
+},
+{
+"i": 430,
+"s": "patterns",
+"en": "{0}'s hull is worn out — repair it to sail"
+},
+{
+"i": 431,
+"s": "patterns",
+"en": "{0}'s hull is worn out — repair it to sell"
+},
+{
+"i": 432,
+"s": "patterns",
+"en": "{0}'s hull is worn out: repair it in port"
+},
+{
+"i": 433,
+"s": "patterns",
+"en": "{0}'s hull would wear out on the way — repair it first"
+},
+{
+"i": 434,
+"s": "patterns",
+"en": "{0}'s job"
+},
+{
+"i": 435,
+"s": "patterns",
+"en": "{0}, {1} new"
+},
+{
+"i": 436,
+"s": "patterns",
+"en": "{0}/box"
+},
+{
+"i": 437,
+"s": "patterns",
+"en": "{0}/{1} aboard"
+},
+{
+"i": 438,
+"s": "patterns",
+"en": "{0}: a golden container is waiting in your inbox"
+},
+{
+"i": 439,
+"s": "patterns",
+"en": "{0}: black level {1}"
+},
+{
+"i": 440,
+"s": "patterns",
+"en": "{0}: empty"
+},
+{
+"i": 441,
+"s": "patterns",
+"en": "{0}: you won a golden container. Open it here or in the War dock: it holds one item for your war ship or its captain."
+},
+{
+"i": 442,
+"s": "patterns",
+"en": "{0}: {1} evolved"
+},
+{
+"i": 443,
+"s": "patterns",
+"en": "{0}: {1} is level {2} now"
+},
+{
+"i": 444,
+"s": "patterns",
+"en": "{0}h of port charter"
+},
+{
+"i": 445,
+"s": "patterns",
+"en": "{0}h to get ready, then {1}h of fighting."
+},
+{
+"i": 446,
+"s": "patterns",
+"en": "{0}k km"
+},
+{
+"i": 447,
+"s": "patterns",
+"en": "{0}× speed"
+},
+{
+"i": 448,
+"s": "patterns",
+"en": "· since {0}"
+},
+{
+"i": 449,
+"s": "patterns",
+"en": "· {0} in depots"
+},
+{
+"i": 450,
+"s": "patterns",
+"en": "· {0} km inland"
+},
+{
+"i": 451,
+"s": "patterns",
+"en": "“{0}” by {1}"
+},
+{
+"i": 452,
+"s": "patterns",
+"en": "“{0}” is now: {1}."
+},
+{
+"i": 453,
+"s": "patterns",
+"en": "“{0}” to {1} companies"
+},
+{
+"i": 454,
+"s": "patterns",
+"en": "→ {0?}{1} · {2#}/{3#} boxes{4?}"
+},
+{
+"i": 455,
+"s": "patterns",
+"en": "−{0#}% factory upgrade cost"
+},
+{
+"i": 456,
+"s": "patterns",
+"en": "−{0#}% inland drive time"
+},
+{
+"i": 457,
+"s": "patterns",
+"en": "−{0#}% production cost"
+},
+{
+"i": 458,
+"s": "patterns",
+"en": "−{0#}% repair cost"
+},
+{
+"i": 459,
+"s": "patterns",
+"en": "−{0#}% ship fuel"
+}
+]

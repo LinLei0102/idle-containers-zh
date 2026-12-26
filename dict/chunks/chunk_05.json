@@ -1,0 +1,2302 @@
+[
+{
+"i": 0,
+"s": "patterns",
+"en": "−{0#}% truck fuel"
+},
+{
+"i": 1,
+"s": "patterns",
+"en": "−{0#}% truck insurance"
+},
+{
+"i": 2,
+"s": "patterns",
+"en": "−{0#}% truck price"
+},
+{
+"i": 3,
+"s": "patterns",
+"en": "−{0} box cost"
+},
+{
+"i": 4,
+"s": "patterns",
+"en": "−{0} fuel"
+},
+{
+"i": 5,
+"s": "patterns",
+"en": "−{0} ship damage"
+},
+{
+"i": 6,
+"s": "patterns",
+"en": "−{0}% fuel per km"
+},
+{
+"i": 7,
+"s": "text",
+"en": "(your team)"
+},
+{
+"i": 8,
+"s": "text",
+"en": "({0} listed)"
+},
+{
+"i": 9,
+"s": "text",
+"en": "+ Pick a skill"
+},
+{
+"i": 10,
+"s": "text",
+"en": "+ captain & driver"
+},
+{
+"i": 11,
+"s": "text",
+"en": "+$50 a war point for the winners"
+},
+{
+"i": 12,
+"s": "text",
+"en": "+1 worker bed"
+},
+{
+"i": 13,
+"s": "text",
+"en": "+1.6% ship speed"
+},
+{
+"i": 14,
+"s": "text",
+"en": "+15% speed and +10% contract pay for Handysize and Panamax"
+},
+{
+"i": 15,
+"s": "text",
+"en": "+2% contract pay"
+},
+{
+"i": 16,
+"s": "text",
+"en": "+2% haul job pay"
+},
+{
+"i": 17,
+"s": "text",
+"en": "+24 min idle pay"
+},
+{
+"i": 18,
+"s": "text",
+"en": "+25 depot space at every base"
+},
+{
+"i": 19,
+"s": "text",
+"en": "+25% haul pay for B-doubles and Road trains"
+},
+{
+"i": 20,
+"s": "text",
+"en": "+3% haul job pay"
+},
+{
+"i": 21,
+"s": "text",
+"en": "+3% ship speed"
+},
+{
+"i": 22,
+"s": "text",
+"en": "+3% truck speed"
+},
+{
+"i": 23,
+"s": "text",
+"en": "+30% production on every factory"
+},
+{
+"i": 24,
+"s": "text",
+"en": "+4% truck speed on legs over 20 min"
+},
+{
+"i": 25,
+"s": "text",
+"en": "+5% idle charter pay"
+},
+{
+"i": 26,
+"s": "text",
+"en": "+50 depot space at every base"
+},
+{
+"i": 27,
+"s": "text",
+"en": "+6% alliance ship hold"
+},
+{
+"i": 28,
+"s": "text",
+"en": "+8% alliance contract pay"
+},
+{
+"i": 29,
+"s": "text",
+"en": "+8% alliance ship speed"
+},
+{
+"i": 30,
+"s": "text",
+"en": "+{0} a level"
+},
+{
+"i": 31,
+"s": "text",
+"en": "+{0} a level, no limit"
+},
+{
+"i": 32,
+"s": "text",
+"en": "+{0} of +{1}"
+},
+{
+"i": 33,
+"s": "text",
+"en": "+{0} slots"
+},
+{
+"i": 34,
+"s": "text",
+"en": "+{0} to take"
+},
+{
+"i": 35,
+"s": "text",
+"en": "+{0}% hold"
+},
+{
+"i": 36,
+"s": "text",
+"en": "+{0}% hold · +{1}% contract pay · +{2}% war points"
+},
+{
+"i": 37,
+"s": "text",
+"en": "+{0}% tax on purchases."
+},
+{
+"i": 38,
+"s": "text",
+"en": "+{0}/h · +{1} yard"
+},
+{
+"i": 39,
+"s": "text",
+"en": "+{n} boxes in public storage at every port"
+},
+{
+"i": 40,
+"s": "text",
+"en": "+{v} contract pay"
+},
+{
+"i": 41,
+"s": "text",
+"en": "+{v} haul job pay"
+},
+{
+"i": 42,
+"s": "text",
+"en": "+{v} haul pay for Light trucks and Semi-trailers"
+},
+{
+"i": 43,
+"s": "text",
+"en": "+{v} production"
+},
+{
+"i": 44,
+"s": "text",
+"en": "+{v} ship hold"
+},
+{
+"i": 45,
+"s": "text",
+"en": "+{v} ship speed"
+},
+{
+"i": 46,
+"s": "text",
+"en": "+{v} truck speed"
+},
+{
+"i": 47,
+"s": "text",
+"en": ". At a port you hold:"
+},
+{
+"i": 48,
+"s": "text",
+"en": ". Progress saves automatically in this browser."
+},
+{
+"i": 49,
+"s": "text",
+"en": ". The ship sails when full. Its boxes count 2 points; your own ships can deliver in {0} for 1 point. The fund gets {1} a point for a win, {2} for a loss."
+},
+{
+"i": 50,
+"s": "text",
+"en": ". The ship sails when full. Its boxes count 2 points; your own ships can deliver in {0} for 1 point. War containers pay nothing."
+},
+{
+"i": 51,
+"s": "text",
+"en": ". The ship sails when full. War containers pay nothing."
+},
+{
+"i": 52,
+"s": "text",
+"en": "/day"
+},
+{
+"i": 53,
+"s": "text",
+"en": "/km"
+},
+{
+"i": 54,
+"s": "text",
+"en": "/{0} at sea"
+},
+{
+"i": 55,
+"s": "text",
+"en": "/{0} on the road"
+},
+{
+"i": 56,
+"s": "text",
+"en": "/{0} xp"
+},
+{
+"i": 57,
+"s": "text",
+"en": "1 player online"
+},
+{
+"i": 58,
+"s": "text",
+"en": "1 point a box"
+},
+{
+"i": 59,
+"s": "text",
+"en": "2nd factory"
+},
+{
+"i": 60,
+"s": "text",
+"en": "3rd factory"
+},
+{
+"i": 61,
+"s": "text",
+"en": "4th factory"
+},
+{
+"i": 62,
+"s": "text",
+"en": "6-digit code"
+},
+{
+"i": 63,
+"s": "text",
+"en": "A Neo-Panamax fetches only the black containers of its owner. Without one of your own, yours stay at the base."
+},
+{
+"i": 64,
+"s": "text",
+"en": "A Neo-Panamax sunk while fetching containers is towed home and needs a repair. What it had aboard floats again."
+},
+{
+"i": 65,
+"s": "text",
+"en": "A Neo-Panamax takes what fits its hold and sails to the nearest port. War ships can attack it in the open ocean. Other cargo ships cannot sail there."
+},
+{
+"i": 66,
+"s": "text",
+"en": "A Neo-Panamax was sunk"
+},
+{
+"i": 67,
+"s": "text",
+"en": "A War dock level now needs one worker at the top rank, skills or not."
+},
+{
+"i": 68,
+"s": "text",
+"en": "A banner at the top of every member’s screen."
+},
+{
+"i": 69,
+"s": "text",
+"en": "A base far out"
+},
+{
+"i": 70,
+"s": "text",
+"en": "A bigger boost in your chosen domain"
+},
+{
+"i": 71,
+"s": "text",
+"en": "A black container aboard"
+},
+{
+"i": 72,
+"s": "text",
+"en": "A busy truck can be told to move to another factory: it goes after its trip."
+},
+{
+"i": 73,
+"s": "text",
+"en": "A cargo ship fetching floating containers"
+},
+{
+"i": 74,
+"s": "text",
+"en": "A company"
+},
+{
+"i": 75,
+"s": "text",
+"en": "A company orders boxes at your gate price. Those boxes are reserved in the yard."
+},
+{
+"i": 76,
+"s": "text",
+"en": "A contract tag is grey while the ship holds it or collects boxes, and yellow only when it sails to deliver."
+},
+{
+"i": 77,
+"s": "text",
+"en": "A contract you reserve stays where it is in the list instead of jumping to the top."
+},
+{
+"i": 78,
+"s": "text",
+"en": "A contract you took keeps the price it had."
+},
+{
+"i": 79,
+"s": "text",
+"en": "A day"
+},
+{
+"i": 80,
+"s": "text",
+"en": "A detailed war history: colours, fight time, ties and rewards."
+},
+{
+"i": 81,
+"s": "text",
+"en": "A factory further from its port makes more boxes. Its trucks drive further to reach the port."
+},
+{
+"i": 82,
+"s": "text",
+"en": "A factory you placed can be moved to another spot inside its port's reach for {0}."
+},
+{
+"i": 83,
+"s": "text",
+"en": "A few at a time"
+},
+{
+"i": 84,
+"s": "text",
+"en": "A free truck from another company takes it and delivers to your depot."
+},
+{
+"i": 85,
+"s": "text",
+"en": "A friend who joins with your link and reaches level {0} gives you a free {1}. Up to {2} ships."
+},
+{
+"i": 86,
+"s": "text",
+"en": "A full alliance contract puts all its container pay into the fund, a missed one a fifth."
+},
+{
+"i": 87,
+"s": "text",
+"en": "A gift from the Idle Containers team"
+},
+{
+"i": 88,
+"s": "text",
+"en": "A golden container for you"
+},
+{
+"i": 89,
+"s": "text",
+"en": "A guest can't be an admin"
+},
+{
+"i": 90,
+"s": "text",
+"en": "A haul job for this yard goes on the job board (up to 4 boxes, as many as your depot has room for)."
+},
+{
+"i": 91,
+"s": "text",
+"en": "A haul job reserved by another company can no longer be taken."
+},
+{
+"i": 92,
+"s": "text",
+"en": "A hauler"
+},
+{
+"i": 93,
+"s": "text",
+"en": "A held port gives its alliance 10% cheaper port containers and 3% more contract pay there, and every member ship and the alliance ship carry 10% more for each port held."
+},
+{
+"i": 94,
+"s": "text",
+"en": "A job will be posted on the next tick."
+},
+{
+"i": 95,
+"s": "text",
+"en": "A kill gives"
+},
+{
+"i": 96,
+"s": "text",
+"en": "A level needs containers in set colours and money from the alliance fund. Only the leader upgrades."
+},
+{
+"i": 97,
+"s": "text",
+"en": "A listed vehicle is out of service. Other companies and private buyers can buy it."
+},
+{
+"i": 98,
+"s": "text",
+"en": "A member"
+},
+{
+"i": 99,
+"s": "text",
+"en": "A menu bar at the bottom opens the map, fleet, contracts and market, and More has everything else."
+},
+{
+"i": 100,
+"s": "text",
+"en": "A new alliance page with tabs for the overview, war, upgrades and members."
+},
+{
+"i": 101,
+"s": "text",
+"en": "A new alliance ship panel shows where it is, what it needs and every base depot."
+},
+{
+"i": 102,
+"s": "text",
+"en": "A new depot costs $5,000 in every port."
+},
+{
+"i": 103,
+"s": "text",
+"en": "A new welcome page: containers circling in 3D space round the sign-up."
+},
+{
+"i": 104,
+"s": "text",
+"en": "A notice at the top of the screen when an update is out, with a Refresh button."
+},
+{
+"i": 105,
+"s": "text",
+"en": "A partnership is an interesting idea. For now we prefer to stay independent, but our door remains open."
+},
+{
+"i": 106,
+"s": "text",
+"en": "A placed factory can be moved inside its port's reach for $10k, or pulled down for $250k so you can build elsewhere with another colour."
+},
+{
+"i": 107,
+"s": "text",
+"en": "A port asks for certain colours: buy the ones you do not make, then press Pick & sail."
+},
+{
+"i": 108,
+"s": "text",
+"en": "A port lists all your ships with where they are and how long they need, each with its own Sail button."
+},
+{
+"i": 109,
+"s": "text",
+"en": "A private buyer"
+},
+{
+"i": 110,
+"s": "text",
+"en": "A quiet city pays up to {0} more, a busy one up to {1} less."
+},
+{
+"i": 111,
+"s": "text",
+"en": "A rounder, more modern look: menus, panels, cards and buttons have soft corners."
+},
+{
+"i": 112,
+"s": "text",
+"en": "A sailing ship can change course to another port, or to an alliance base."
+},
+{
+"i": 113,
+"s": "text",
+"en": "A second list ranks alliances by score and league."
+},
+{
+"i": 114,
+"s": "text",
+"en": "A ship"
+},
+{
+"i": 115,
+"s": "text",
+"en": "A ship at 0% hull can no longer sail or deliver contracts until it is repaired."
+},
+{
+"i": 116,
+"s": "text",
+"en": "A ship can line up several Take & sail contracts and does them one after another."
+},
+{
+"i": 117,
+"s": "text",
+"en": "A ship can't take a contract or set out on a voyage that would wear its hull out on the way."
+},
+{
+"i": 118,
+"s": "text",
+"en": "A ship on a contract shows when it will be free, with every pick-up and the delivery counted."
+},
+{
+"i": 119,
+"s": "text",
+"en": "A ship takes one contract at a time: contracts waiting in line went back on the board."
+},
+{
+"i": 120,
+"s": "text",
+"en": "A ship that docks with its hull under this % is repaired right away, if you have the cash."
+},
+{
+"i": 121,
+"s": "text",
+"en": "A ship with a low hull shows an amber dot in the fleet bar."
+},
+{
+"i": 122,
+"s": "text",
+"en": "A ship's contract shows as an icon: a bookmark for holding, a blue box for collecting, a yellow arrow for delivering."
+},
+{
+"i": 123,
+"s": "text",
+"en": "A skill stays for good."
+},
+{
+"i": 124,
+"s": "text",
+"en": "A skill tree for Shipping, Trucking and Factories with big bonuses; maxing one tree takes 20 points."
+},
+{
+"i": 125,
+"s": "text",
+"en": "A truck can be moved to another of your factories for free, with its driver: a parked one at once, a busy one after its trip."
+},
+{
+"i": 126,
+"s": "text",
+"en": "A truck is back at the factory and waiting for orders (Home → Garage)"
+},
+{
+"i": 127,
+"s": "text",
+"en": "A war gives both sides 12 hours to get ready, then 8 hours in which only the alliance ships deliver; the most containers wins."
+},
+{
+"i": 128,
+"s": "text",
+"en": "A war ship left at sea can be attacked while you are away."
+},
+{
+"i": 129,
+"s": "text",
+"en": "A war ship, bosses that give your ships bigger holds, and items from golden containers."
+},
+{
+"i": 130,
+"s": "text",
+"en": "A won tender works like a contract: click its boxes to buy them on the market, then Pick & sail or Take & sail."
+},
+{
+"i": 131,
+"s": "text",
+"en": "A worker"
+},
+{
+"i": 132,
+"s": "text",
+"en": "A worn hull slows a ship down: under 40% it sails 30% slower, under 30% 40% slower, under 20% half speed."
+},
+{
+"i": 133,
+"s": "text",
+"en": "AI"
+},
+{
+"i": 134,
+"s": "text",
+"en": "AI company"
+},
+{
+"i": 135,
+"s": "text",
+"en": "ALERT"
+},
+{
+"i": 136,
+"s": "text",
+"en": "ANNOUNCEMENT"
+},
+{
+"i": 137,
+"s": "text",
+"en": "Able seaman"
+},
+{
+"i": 138,
+"s": "text",
+"en": "Aboard"
+},
+{
+"i": 139,
+"s": "text",
+"en": "Acad"
+},
+{
+"i": 140,
+"s": "text",
+"en": "Accept"
+},
+{
+"i": 141,
+"s": "text",
+"en": "Account"
+},
+{
+"i": 142,
+"s": "text",
+"en": "Accounts"
+},
+{
+"i": 143,
+"s": "text",
+"en": "Action"
+},
+{
+"i": 144,
+"s": "text",
+"en": "Add a comment"
+},
+{
+"i": 145,
+"s": "text",
+"en": "Add buy order{0}"
+},
+{
+"i": 146,
+"s": "text",
+"en": "Add sale order"
+},
+{
+"i": 147,
+"s": "text",
+"en": "Add the game to your home screen from your browser's menu, and it opens like an app."
+},
+{
+"i": 148,
+"s": "text",
+"en": "Add your name"
+},
+{
+"i": 149,
+"s": "text",
+"en": "Added to your cash"
+},
+{
+"i": 150,
+"s": "text",
+"en": "Admin"
+},
+{
+"i": 151,
+"s": "text",
+"en": "Admin dashboard"
+},
+{
+"i": 152,
+"s": "text",
+"en": "Admins"
+},
+{
+"i": 153,
+"s": "text",
+"en": "Admins only"
+},
+{
+"i": 154,
+"s": "text",
+"en": "Admiral bicorne"
+},
+{
+"i": 155,
+"s": "text",
+"en": "Admiral coat"
+},
+{
+"i": 156,
+"s": "text",
+"en": "Adriatic"
+},
+{
+"i": 157,
+"s": "text",
+"en": "Aegean"
+},
+{
+"i": 158,
+"s": "text",
+"en": "After an alliance war ends, the next alliance contract starts as soon as the alliance ship is back at a base."
+},
+{
+"i": 159,
+"s": "text",
+"en": "After leaving an alliance or being removed, you can join another one right away."
+},
+{
+"i": 160,
+"s": "text",
+"en": "After leaving or being removed, you can join another alliance right away."
+},
+{
+"i": 161,
+"s": "text",
+"en": "Albania"
+},
+{
+"i": 162,
+"s": "text",
+"en": "Alboran Sea"
+},
+{
+"i": 163,
+"s": "text",
+"en": "Algeria"
+},
+{
+"i": 164,
+"s": "text",
+"en": "All"
+},
+{
+"i": 165,
+"s": "text",
+"en": "All beds taken — upgrade Crew for more"
+},
+{
+"i": 166,
+"s": "text",
+"en": "All factories"
+},
+{
+"i": 167,
+"s": "text",
+"en": "All fights"
+},
+{
+"i": 168,
+"s": "text",
+"en": "All fuel discounts together take at most 75% off the fuel bill."
+},
+{
+"i": 169,
+"s": "text",
+"en": "All harbours"
+},
+{
+"i": 170,
+"s": "text",
+"en": "All harbours in Europe"
+},
+{
+"i": 171,
+"s": "text",
+"en": "All upgrades ›"
+},
+{
+"i": 172,
+"s": "text",
+"en": "Alliance"
+},
+{
+"i": 173,
+"s": "text",
+"en": "Alliance a day"
+},
+{
+"i": 174,
+"s": "text",
+"en": "Alliance base"
+},
+{
+"i": 175,
+"s": "text",
+"en": "Alliance bases"
+},
+{
+"i": 176,
+"s": "text",
+"en": "Alliance bases and a new welcome page"
+},
+{
+"i": 177,
+"s": "text",
+"en": "Alliance black store"
+},
+{
+"i": 178,
+"s": "text",
+"en": "Alliance boss"
+},
+{
+"i": 179,
+"s": "text",
+"en": "Alliance chat and ferries"
+},
+{
+"i": 180,
+"s": "text",
+"en": "Alliance contract"
+},
+{
+"i": 181,
+"s": "text",
+"en": "Alliance contract filled"
+},
+{
+"i": 182,
+"s": "text",
+"en": "Alliance contract fix"
+},
+{
+"i": 183,
+"s": "text",
+"en": "Alliance contracts"
+},
+{
+"i": 184,
+"s": "text",
+"en": "Alliance contracts are as big as the alliance ship's hold: a bigger ship brings bigger contracts."
+},
+{
+"i": 185,
+"s": "text",
+"en": "Alliance contracts now run for 24 hours."
+},
+{
+"i": 186,
+"s": "text",
+"en": "Alliance contracts put three times as much into the fund."
+},
+{
+"i": 187,
+"s": "text",
+"en": "Alliance depot"
+},
+{
+"i": 188,
+"s": "text",
+"en": "Alliance depots and war rewards"
+},
+{
+"i": 189,
+"s": "text",
+"en": "Alliance dock"
+},
+{
+"i": 190,
+"s": "text",
+"en": "Alliance fund"
+},
+{
+"i": 191,
+"s": "text",
+"en": "Alliance hold bonus"
+},
+{
+"i": 192,
+"s": "text",
+"en": "Alliance leaders can pin notes on a notice board and message every member at once."
+},
+{
+"i": 193,
+"s": "text",
+"en": "Alliance members see the war score and time left in a banner under the top bar."
+},
+{
+"i": 194,
+"s": "text",
+"en": "Alliance notice board"
+},
+{
+"i": 195,
+"s": "text",
+"en": "Alliance production"
+},
+{
+"i": 196,
+"s": "text",
+"en": "Alliance ship"
+},
+{
+"i": 197,
+"s": "text",
+"en": "Alliance ship at the base:"
+},
+{
+"i": 198,
+"s": "text",
+"en": "Alliance ship here"
+},
+{
+"i": 199,
+"s": "text",
+"en": "Alliance ship: it takes what the base needs from the depot where it rests, but only in a convoy."
+},
+{
+"i": 200,
+"s": "text",
+"en": "Alliance ships waiting here"
+},
+{
+"i": 201,
+"s": "text",
+"en": "Alliance store"
+},
+{
+"i": 202,
+"s": "text",
+"en": "Alliance trips are violet and war trips red on the fleet timeline."
+},
+{
+"i": 203,
+"s": "text",
+"en": "Alliance upgrades are split into the alliance ship, contracts and wars, and those for every member."
+},
+{
+"i": 204,
+"s": "text",
+"en": "Alliance war"
+},
+{
+"i": 205,
+"s": "text",
+"en": "Alliance wars"
+},
+{
+"i": 206,
+"s": "text",
+"en": "Alliance wars: open your alliance to wars and challenge an alliance with an alliance ship of the same level."
+},
+{
+"i": 207,
+"s": "text",
+"en": "Alliance wars: press a war colour to shop for it, then Pick & bring sends your ship to the war base."
+},
+{
+"i": 208,
+"s": "text",
+"en": "Alliances"
+},
+{
+"i": 209,
+"s": "text",
+"en": "Alliances are ranked by score, with leagues from Bronze to Diamond."
+},
+{
+"i": 210,
+"s": "text",
+"en": "Alliances can start a new war right after the last one ends, also against the same alliance."
+},
+{
+"i": 211,
+"s": "text",
+"en": "Alliances have their own chat, only for their members."
+},
+{
+"i": 212,
+"s": "text",
+"en": "Alliances no longer have a home base: the alliance ship loads at the base nearest its contract's port."
+},
+{
+"i": 213,
+"s": "text",
+"en": "Alliances of up to 5 companies, in their own Alliance tab: found one from level 5, invite companies or ask to join one."
+},
+{
+"i": 214,
+"s": "text",
+"en": "Alliances open at level 5."
+},
+{
+"i": 215,
+"s": "text",
+"en": "Alliances open at level {0}: founding, joining and asking to join."
+},
+{
+"i": 216,
+"s": "text",
+"en": "Allowed to chat again"
+},
+{
+"i": 217,
+"s": "text",
+"en": "Already at the top level"
+},
+{
+"i": 218,
+"s": "text",
+"en": "Already evolved"
+},
+{
+"i": 219,
+"s": "text",
+"en": "Already there"
+},
+{
+"i": 220,
+"s": "text",
+"en": "Also defending"
+},
+{
+"i": 221,
+"s": "text",
+"en": "Amber"
+},
+{
+"i": 222,
+"s": "text",
+"en": "Amount"
+},
+{
+"i": 223,
+"s": "text",
+"en": "Amount, e.g. 5000"
+},
+{
+"i": 224,
+"s": "text",
+"en": "An admin turned off the chat for you"
+},
+{
+"i": 225,
+"s": "text",
+"en": "An alliance can start a new war 24 hours after the last one."
+},
+{
+"i": 226,
+"s": "text",
+"en": "An alliance contract asks for a few colours. Press Bring on a docked ship: it sails to the base, hands the boxes over and comes back."
+},
+{
+"i": 227,
+"s": "text",
+"en": "An alliance is up to 5 companies. It opens at level 5: found one for $25,000, or ask to join one."
+},
+{
+"i": 228,
+"s": "text",
+"en": "An alliance ship docked at a base no longer shows on the world map."
+},
+{
+"i": 229,
+"s": "text",
+"en": "An alliance that closes loses its territories."
+},
+{
+"i": 230,
+"s": "text",
+"en": "An alliance's tag shows next to its members on the leaderboard."
+},
+{
+"i": 231,
+"s": "text",
+"en": "An event runs 1 to 72 hours"
+},
+{
+"i": 232,
+"s": "text",
+"en": "An island comes up somewhere random out at sea. Every company is on the team of its first factory's colour and ships that colour there. Most containers wins; the winners get {0} dollars a box."
+},
+{
+"i": 233,
+"s": "text",
+"en": "Announcement"
+},
+{
+"i": 234,
+"s": "text",
+"en": "Announcement sent"
+},
+{
+"i": 235,
+"s": "text",
+"en": "Announcement to every player"
+},
+{
+"i": 236,
+"s": "text",
+"en": "Announcements from the Container Idle team show at the top of the screen until you close them."
+},
+{
+"i": 237,
+"s": "text",
+"en": "Announcements from the Idle Containers team show at the top of the screen until you close them."
+},
+{
+"i": 238,
+"s": "text",
+"en": "Antwerp"
+},
+{
+"i": 239,
+"s": "text",
+"en": "Any member starts it, once a day. The strongest ship goes first; when it sinks the next one fights on."
+},
+{
+"i": 240,
+"s": "text",
+"en": "Any other order takes a ship out of its convoy. The game asks you first."
+},
+{
+"i": 241,
+"s": "text",
+"en": "Anywhere on land works."
+},
+{
+"i": 242,
+"s": "text",
+"en": "Armour"
+},
+{
+"i": 243,
+"s": "text",
+"en": "Arrives in"
+},
+{
+"i": 244,
+"s": "text",
+"en": "Arrives in {0}"
+},
+{
+"i": 245,
+"s": "text",
+"en": "Arriving boxes sell into buy orders at or above your minimum — even while you're away."
+},
+{
+"i": 246,
+"s": "text",
+"en": "Ask for boxes at your price"
+},
+{
+"i": 247,
+"s": "text",
+"en": "Ask for boxes at your price; sellers fill it over time"
+},
+{
+"i": 248,
+"s": "text",
+"en": "Ask to join"
+},
+{
+"i": 249,
+"s": "text",
+"en": "Asked"
+},
+{
+"i": 250,
+"s": "text",
+"en": "Asking price"
+},
+{
+"i": 251,
+"s": "text",
+"en": "Asking to join"
+},
+{
+"i": 252,
+"s": "text",
+"en": "At a base you can move your own containers by hand: onto the alliance ship and off again, or into and out of your ships waiting there. Open the base and click a colour."
+},
+{
+"i": 253,
+"s": "text",
+"en": "At a base you can move your own containers onto the alliance ship or your ships, and back."
+},
+{
+"i": 254,
+"s": "text",
+"en": "At a port you can pick how many containers to buy with a slider or by typing the number."
+},
+{
+"i": 255,
+"s": "text",
+"en": "At black level 1"
+},
+{
+"i": 256,
+"s": "text",
+"en": "At least {0} characters."
+},
+{
+"i": 257,
+"s": "text",
+"en": "At peace"
+},
+{
+"i": 258,
+"s": "text",
+"en": "At sea"
+},
+{
+"i": 259,
+"s": "text",
+"en": "At sea ·"
+},
+{
+"i": 260,
+"s": "text",
+"en": "At sea · back in"
+},
+{
+"i": 261,
+"s": "text",
+"en": "At the"
+},
+{
+"i": 262,
+"s": "text",
+"en": "At the Black terminal"
+},
+{
+"i": 263,
+"s": "text",
+"en": "At the base"
+},
+{
+"i": 264,
+"s": "text",
+"en": "At the open sea base"
+},
+{
+"i": 265,
+"s": "text",
+"en": "At the port"
+},
+{
+"i": 266,
+"s": "text",
+"en": "At the set time the convoy waits for everyone who joined."
+},
+{
+"i": 267,
+"s": "text",
+"en": "At the start nothing is there. Once built, it makes black containers: some for every member with a War dock, some for the alliance. They wait there until a convoy fetches them."
+},
+{
+"i": 268,
+"s": "text",
+"en": "At the terminal"
+},
+{
+"i": 269,
+"s": "text",
+"en": "At the top"
+},
+{
+"i": 270,
+"s": "text",
+"en": "At the war base during the war"
+},
+{
+"i": 271,
+"s": "text",
+"en": "At war"
+},
+{
+"i": 272,
+"s": "text",
+"en": "At war: Sail here sends it to that base"
+},
+{
+"i": 273,
+"s": "text",
+"en": "Athens"
+},
+{
+"i": 274,
+"s": "text",
+"en": "Attack"
+},
+{
+"i": 275,
+"s": "text",
+"en": "Attack a territory, or start a war over unclaimed land that any alliance can join. {0}h to get ready, {1}h to deliver; the most points takes it."
+},
+{
+"i": 276,
+"s": "text",
+"en": "Attack the convoy"
+},
+{
+"i": 277,
+"s": "text",
+"en": "Attacks on a convoy"
+},
+{
+"i": 278,
+"s": "text",
+"en": "Attention"
+},
+{
+"i": 279,
+"s": "text",
+"en": "Audit log"
+},
+{
+"i": 280,
+"s": "text",
+"en": "Austria"
+},
+{
+"i": 281,
+"s": "text",
+"en": "Auto haul jobs"
+},
+{
+"i": 282,
+"s": "text",
+"en": "Auto refill"
+},
+{
+"i": 283,
+"s": "text",
+"en": "Auto-haul"
+},
+{
+"i": 284,
+"s": "text",
+"en": "Auto-haul sends the next free truck"
+},
+{
+"i": 285,
+"s": "text",
+"en": "Auto-jobs"
+},
+{
+"i": 286,
+"s": "text",
+"en": "Auto-jobs is on: idle trucks take the best job by themselves."
+},
+{
+"i": 287,
+"s": "text",
+"en": "Auto-refill"
+},
+{
+"i": 288,
+"s": "text",
+"en": "Auto-repair under"
+},
+{
+"i": 289,
+"s": "text",
+"en": "Auto-repair: ships that dock under the hull % you pick are repaired by themselves."
+},
+{
+"i": 290,
+"s": "text",
+"en": "Auto-sell"
+},
+{
+"i": 291,
+"s": "text",
+"en": "Auto-sell off"
+},
+{
+"i": 292,
+"s": "text",
+"en": "Auto-sell on"
+},
+{
+"i": 293,
+"s": "text",
+"en": "Auto-take jobs"
+},
+{
+"i": 294,
+"s": "text",
+"en": "Automation"
+},
+{
+"i": 295,
+"s": "text",
+"en": "B-double"
+},
+{
+"i": 296,
+"s": "text",
+"en": "BIG HOLD"
+},
+{
+"i": 297,
+"s": "text",
+"en": "BUY ORDER"
+},
+{
+"i": 298,
+"s": "text",
+"en": "Back"
+},
+{
+"i": 299,
+"s": "text",
+"en": "Back (←)"
+},
+{
+"i": 300,
+"s": "text",
+"en": "Back at the terminal the war ships wait there in safety and heal until you send them somewhere."
+},
+{
+"i": 301,
+"s": "text",
+"en": "Back to automatic"
+},
+{
+"i": 302,
+"s": "text",
+"en": "Back to log in"
+},
+{
+"i": 303,
+"s": "text",
+"en": "Back to my HQ"
+},
+{
+"i": 304,
+"s": "text",
+"en": "Back to one row"
+},
+{
+"i": 305,
+"s": "text",
+"en": "Back to work"
+},
+{
+"i": 306,
+"s": "text",
+"en": "Backup · not a player"
+},
+{
+"i": 307,
+"s": "text",
+"en": "Bad status"
+},
+{
+"i": 308,
+"s": "text",
+"en": "Bad vote"
+},
+{
+"i": 309,
+"s": "text",
+"en": "Balance"
+},
+{
+"i": 310,
+"s": "text",
+"en": "Baltic"
+},
+{
+"i": 311,
+"s": "text",
+"en": "Baltic alliance base"
+},
+{
+"i": 312,
+"s": "text",
+"en": "Baltic base"
+},
+{
+"i": 313,
+"s": "text",
+"en": "Ban"
+},
+{
+"i": 314,
+"s": "text",
+"en": "Ban from chat"
+},
+{
+"i": 315,
+"s": "text",
+"en": "Ban reason"
+},
+{
+"i": 316,
+"s": "text",
+"en": "Ban reason (they see it)"
+},
+{
+"i": 317,
+"s": "text",
+"en": "Banned"
+},
+{
+"i": 318,
+"s": "text",
+"en": "Banned from the chat"
+},
+{
+"i": 319,
+"s": "text",
+"en": "Banned{0}"
+},
+{
+"i": 320,
+"s": "text",
+"en": "Barcelona"
+},
+{
+"i": 321,
+"s": "text",
+"en": "Base"
+},
+{
+"i": 322,
+"s": "text",
+"en": "Base depots"
+},
+{
+"i": 323,
+"s": "text",
+"en": "Base depots hold 100 containers, and each upgrade adds 50."
+},
+{
+"i": 324,
+"s": "text",
+"en": "Base depots hold 50 containers before upgrades; what is already stored stays."
+},
+{
+"i": 325,
+"s": "text",
+"en": "Base here {0}"
+},
+{
+"i": 326,
+"s": "text",
+"en": "Base level"
+},
+{
+"i": 327,
+"s": "text",
+"en": "Beating another player pays no money, but you take the containers aboard, as many as fit."
+},
+{
+"i": 328,
+"s": "text",
+"en": "Beating another player pays no money. What it had aboard floats where it sank."
+},
+{
+"i": 329,
+"s": "text",
+"en": "Beds"
+},
+{
+"i": 330,
+"s": "text",
+"en": "Belarus"
+},
+{
+"i": 331,
+"s": "text",
+"en": "Belgium"
+},
+{
+"i": 332,
+"s": "text",
+"en": "Belgrade"
+},
+{
+"i": 333,
+"s": "text",
+"en": "Belt armour"
+},
+{
+"i": 334,
+"s": "text",
+"en": "Best net reward"
+},
+{
+"i": 335,
+"s": "text",
+"en": "Better contracts"
+},
+{
+"i": 336,
+"s": "text",
+"en": "Bid changed"
+},
+{
+"i": 337,
+"s": "text",
+"en": "Bid for full-hold orders, one trip each"
+},
+{
+"i": 338,
+"s": "text",
+"en": "Bid withdrawn"
+},
+{
+"i": 339,
+"s": "text",
+"en": "Big ships cost more: Large feeder $50,000, Handysize $200,000, Panamax $450,000."
+},
+{
+"i": 340,
+"s": "text",
+"en": "Big-hold contracts: with a bigger hold you see contracts with more containers that pay more."
+},
+{
+"i": 341,
+"s": "text",
+"en": "Bigger base depots"
+},
+{
+"i": 342,
+"s": "text",
+"en": "Bigger cabs"
+},
+{
+"i": 343,
+"s": "text",
+"en": "Bigger goals, bigger rewards"
+},
+{
+"i": 344,
+"s": "text",
+"en": "Bigger hold"
+},
+{
+"i": 345,
+"s": "text",
+"en": "Bigger public storage"
+},
+{
+"i": 346,
+"s": "text",
+"en": "Bigger truck, more pay"
+},
+{
+"i": 347,
+"s": "text",
+"en": "Biscay"
+},
+{
+"i": 348,
+"s": "text",
+"en": "Biscay alliance base"
+},
+{
+"i": 349,
+"s": "text",
+"en": "Biscay base"
+},
+{
+"i": 350,
+"s": "text",
+"en": "Black container"
+},
+{
+"i": 351,
+"s": "text",
+"en": "Black container market"
+},
+{
+"i": 352,
+"s": "text",
+"en": "Black containers"
+},
+{
+"i": 353,
+"s": "text",
+"en": "Black containers bought"
+},
+{
+"i": 354,
+"s": "text",
+"en": "Black containers sold"
+},
+{
+"i": 355,
+"s": "text",
+"en": "Black containers to buy"
+},
+{
+"i": 356,
+"s": "text",
+"en": "Black containers to sell"
+},
+{
+"i": 357,
+"s": "text",
+"en": "Black level"
+},
+{
+"i": 358,
+"s": "text",
+"en": "Black level upgraded"
+},
+{
+"i": 359,
+"s": "text",
+"en": "Black store"
+},
+{
+"i": 360,
+"s": "text",
+"en": "Black terminal"
+},
+{
+"i": 361,
+"s": "text",
+"en": "Blocked"
+},
+{
+"i": 362,
+"s": "text",
+"en": "Blueprint"
+},
+{
+"i": 363,
+"s": "text",
+"en": "Board"
+},
+{
+"i": 364,
+"s": "text",
+"en": "Bonus: {0}"
+},
+{
+"i": 365,
+"s": "text",
+"en": "Bonuses"
+},
+{
+"i": 366,
+"s": "text",
+"en": "Bosnia"
+},
+{
+"i": 367,
+"s": "text",
+"en": "Boss"
+},
+{
+"i": 368,
+"s": "text",
+"en": "Boss bounty"
+},
+{
+"i": 369,
+"s": "text",
+"en": "Boss kills also make every ship hold more."
+},
+{
+"i": 370,
+"s": "text",
+"en": "Boss {0} of {1}"
+},
+{
+"i": 371,
+"s": "text",
+"en": "Bosun"
+},
+{
+"i": 372,
+"s": "text",
+"en": "Bought at factory gate"
+},
+{
+"i": 373,
+"s": "text",
+"en": "Bought on exchange"
+},
+{
+"i": 374,
+"s": "text",
+"en": "Bounty"
+},
+{
+"i": 375,
+"s": "text",
+"en": "Boxes aboard"
+},
+{
+"i": 376,
+"s": "text",
+"en": "Boxes at port prices ≈"
+},
+{
+"i": 377,
+"s": "text",
+"en": "Boxes moved"
+},
+{
+"i": 378,
+"s": "text",
+"en": "Boxes on sale at this port. Anyone can buy them."
+},
+{
+"i": 379,
+"s": "text",
+"en": "Boxes produced"
+},
+{
+"i": 380,
+"s": "text",
+"en": "Boxes waiting for a Take & sail ship are set aside, so nothing else sells or loads them."
+},
+{
+"i": 381,
+"s": "text",
+"en": "Boxes you bought at another company's factory gate, on their way to your depot."
+},
+{
+"i": 382,
+"s": "text",
+"en": "Boxes you own at this port. Load them onto a ship docked here."
+},
+{
+"i": 383,
+"s": "text",
+"en": "Boxes your members deliver to a port count for 7 days. The most there makes you its harbour master: cheaper boxes, better pay, bigger holds."
+},
+{
+"i": 384,
+"s": "text",
+"en": "Brand"
+},
+{
+"i": 385,
+"s": "text",
+"en": "Brand colour"
+},
+{
+"i": 386,
+"s": "text",
+"en": "Brass sight"
+},
+{
+"i": 387,
+"s": "text",
+"en": "Bratislava"
+},
+{
+"i": 388,
+"s": "text",
+"en": "Breaking the surface"
+},
+{
+"i": 389,
+"s": "text",
+"en": "Bremen"
+},
+{
+"i": 390,
+"s": "text",
+"en": "Briefing"
+},
+{
+"i": 391,
+"s": "text",
+"en": "Bring"
+},
+{
+"i": 392,
+"s": "text",
+"en": "Bring any containers here with your cargo ships. You see what your war ship can load; the bright ones are needed now."
+},
+{
+"i": 393,
+"s": "text",
+"en": "Bring containers"
+},
+{
+"i": 394,
+"s": "text",
+"en": "Bring more with your ships"
+},
+{
+"i": 395,
+"s": "text",
+"en": "Bring the boxes"
+},
+{
+"i": 396,
+"s": "text",
+"en": "Bring them to the alliance ship at the {0}. It sails when every container is aboard or the time runs out."
+},
+{
+"i": 397,
+"s": "text",
+"en": "Bring to · 2 points"
+},
+{
+"i": 398,
+"s": "text",
+"en": "Bring your Neo-Panamax"
+},
+{
+"i": 399,
+"s": "text",
+"en": "Bring {0}"
+},
+{
+"i": 400,
+"s": "text",
+"en": "Bringing containers"
+},
+{
+"i": 401,
+"s": "text",
+"en": "Bringing supplies"
+},
+{
+"i": 402,
+"s": "text",
+"en": "Broke the chat rules"
+},
+{
+"i": 403,
+"s": "text",
+"en": "Broke the rules"
+},
+{
+"i": 404,
+"s": "text",
+"en": "Bronze"
+},
+{
+"i": 405,
+"s": "text",
+"en": "Bronze medal"
+},
+{
+"i": 406,
+"s": "text",
+"en": "Brought the most"
+},
+{
+"i": 407,
+"s": "text",
+"en": "Brussels"
+},
+{
+"i": 408,
+"s": "text",
+"en": "Bucharest"
+},
+{
+"i": 409,
+"s": "text",
+"en": "Budapest"
+},
+{
+"i": 410,
+"s": "text",
+"en": "Build a factory"
+},
+{
+"i": 411,
+"s": "text",
+"en": "Build a factory first: trucks are stationed there."
+},
+{
+"i": 412,
+"s": "text",
+"en": "Build a shipping line"
+},
+{
+"i": 413,
+"s": "text",
+"en": "Build a specialization"
+},
+{
+"i": 414,
+"s": "text",
+"en": "Build a specialization first"
+},
+{
+"i": 415,
+"s": "text",
+"en": "Build another factory"
+},
+{
+"i": 416,
+"s": "text",
+"en": "Build here ·"
+},
+{
+"i": 417,
+"s": "text",
+"en": "Build one more factory"
+},
+{
+"i": 418,
+"s": "text",
+"en": "Build the base"
+},
+{
+"i": 419,
+"s": "text",
+"en": "Build the base first"
+},
+{
+"i": 420,
+"s": "text",
+"en": "Build ·"
+},
+{
+"i": 421,
+"s": "text",
+"en": "Build · {0}"
+},
+{
+"i": 422,
+"s": "text",
+"en": "Building"
+},
+{
+"i": 423,
+"s": "text",
+"en": "Building and upgrading a specialization are now missions."
+},
+{
+"i": 424,
+"s": "text",
+"en": "Building materials aboard the war ships and Neo-Panamaxes are handed over at the open sea base."
+},
+{
+"i": 425,
+"s": "text",
+"en": "Buildings"
+},
+{
+"i": 426,
+"s": "text",
+"en": "Bulgaria"
+},
+{
+"i": 427,
+"s": "text",
+"en": "Bulk diesel"
+},
+{
+"i": 428,
+"s": "text",
+"en": "Bulk output"
+},
+{
+"i": 429,
+"s": "text",
+"en": "Busy"
+},
+{
+"i": 430,
+"s": "text",
+"en": "Busy — switch once they are back"
+},
+{
+"i": 431,
+"s": "text",
+"en": "Button goes to"
+},
+{
+"i": 432,
+"s": "text",
+"en": "Buy"
+},
+{
+"i": 433,
+"s": "text",
+"en": "Buy & store"
+},
+{
+"i": 434,
+"s": "text",
+"en": "Buy 1"
+},
+{
+"i": 435,
+"s": "text",
+"en": "Buy 5"
+},
+{
+"i": 436,
+"s": "text",
+"en": "Buy and keep in your depot here"
+},
+{
+"i": 437,
+"s": "text",
+"en": "Buy and sell black containers on the Market."
+},
+{
+"i": 438,
+"s": "text",
+"en": "Buy boxes"
+},
+{
+"i": 439,
+"s": "text",
+"en": "Buy buttons show the total price, and contracts show what you paid for containers."
+},
+{
+"i": 440,
+"s": "text",
+"en": "Buy buttons turn red and say why when you can’t buy."
+},
+{
+"i": 441,
+"s": "text",
+"en": "Buy from port"
+},
+{
+"i": 442,
+"s": "text",
+"en": "Buy on the Market"
+},
+{
+"i": 443,
+"s": "text",
+"en": "Buy orders"
+},
+{
+"i": 444,
+"s": "text",
+"en": "Buy order{0}"
+},
+{
+"i": 445,
+"s": "text",
+"en": "Buy port supply from the market at any port: the containers wait in your storage there."
+},
+{
+"i": 446,
+"s": "text",
+"en": "Buy the boxes, then sail"
+},
+{
+"i": 447,
+"s": "text",
+"en": "Buy {0}"
+},
+{
+"i": 448,
+"s": "text",
+"en": "Buy {0} & store"
+},
+{
+"i": 449,
+"s": "text",
+"en": "Buy ·"
+},
+{
+"i": 450,
+"s": "text",
+"en": "Buying containers on the Market no longer pops up a message."
+},
+{
+"i": 451,
+"s": "text",
+"en": "Buying no longer flickers back for a moment."
+},
+{
+"i": 452,
+"s": "text",
+"en": "By playing you accept the"
+},
+{
+"i": 453,
+"s": "text",
+"en": "COMPANY"
+},
+{
+"i": 454,
+"s": "text",
+"en": "CONTRACT"
+},
+{
+"i": 455,
+"s": "text",
+"en": "CREW"
+},
+{
+"i": 456,
+"s": "text",
+"en": "Call it off"
+},
+{
+"i": 457,
+"s": "text",
+"en": "Call the convoy off instead"
+},
+{
+"i": 458,
+"s": "text",
+"en": "Calm generative lo-fi, made live in your browser."
+},
+{
+"i": 459,
+"s": "text",
+"en": "Can handle hazardous cargo"
+}
+]

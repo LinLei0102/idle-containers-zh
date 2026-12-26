@@ -1,0 +1,129 @@
+{
+  "lang": "zh",
+  "info": {
+    "title": "放置集装箱",
+    "lang": "en",
+    "readyState": "complete",
+    "resources": [
+      "http://127.0.0.1:8765/assets/index-B2jWRgAK.js",
+      "http://127.0.0.1:8765/assets/runtime-dom.esm-bundler-Bt5TAspO.js",
+      "http://127.0.0.1:8765/assets/ui-BaWeNi6M.js",
+      "http://127.0.0.1:8765/assets/runtime-core.esm-bundler-Crw1qfvL.js",
+      "http://127.0.0.1:8765/assets/persistence-CzCL57FZ.js",
+      "http://127.0.0.1:8765/assets/createLucideIcon-DnvS2HrD.js",
+      "http://127.0.0.1:8765/assets/_plugin-vue_export-helper-BDNMzG2s.js",
+      "http://127.0.0.1:8765/assets/AppButton-DkgPoKZE.js",
+      "http://127.0.0.1:8765/assets/i18n-C6WwWIj4.js",
+      "http://127.0.0.1:8765/assets/game-CLg58ytB.js",
+      "http://127.0.0.1:8765/assets/colors-pobNeLbp.js",
+      "http://127.0.0.1:8765/assets/useSelect-DHIi9Xkz.js",
+      "http://127.0.0.1:8765/assets/info-BgRYleks.js",
+      "http://127.0.0.1:8765/assets/ContainerBox-C8lbiyx9.js",
+      "http://127.0.0.1:8765/assets/users-DSHLYr69.js",
+      "http://127.0.0.1:8765/assets/swords-EyukN3Yn.js",
+      "http://127.0.0.1:8765/assets/FightReplay-D5_IjfGk.js",
+      "http://127.0.0.1:8765/assets/crown-8aagFT0Q.js",
+      "http://127.0.0.1:8765/assets/AppButton-B5_5XO4p.css",
+      "http://127.0.0.1:8765/assets/ContainerBox-BgnKgqlq.css",
+      "http://127.0.0.1:8765/assets/FightReplay-9OZkKS27.css",
+      "http://127.0.0.1:8765/assets/index-KJ4jwek3.css",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "http://127.0.0.1:8765/api/me",
+      "http://127.0.0.1:8765/assets/syne-latin-wght-normal-BVsvWWA4.woff2",
+      "http://127.0.0.1:8765/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+      "http://127.0.0.1:8765/cdn-cgi/rum?",
+      "http://127.0.0.1:8765/favicon.svg"
+    ],
+    "scripts": [
+      "http://127.0.0.1:8765/assets/index-B2jWRgAK.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ],
+    "headHtml": "<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n    <meta name=\"theme-color\" content=\"#0d1217\">\n    <meta name=\"description\" content=\"放置集装箱 - 经营航运公司：生产、运输、交易、交付与战斗。\">\n    <meta property=\"og:title\" content=\"放置集装箱\">\n    <meta property=\"og:description\" content=\"放置集装箱 - 经营航运公司：生产、运输、交易、交付与战斗。\">\n    <meta property=\"og:site_name\" content=\"Idle Containers\">\n    <meta name=\"application-name\" content=\"放置集装箱\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <link rel=\"manifest\" href=\"/manifest.webmanifest\">\n    <meta name=\"mobile-web-app-capable\" content=\"yes\">\n    <meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n    <meta name=\"apple-mobile-web-app-title\" content=\"Idle Containers\">\n    <meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\">\n    <link rel=\"apple-touch-icon\" href=\"/brand/apple-touch-icon.png\">\n    <title>放置集装箱</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-B2jWRgAK.js\"></script>\n    <link rel=\"modulepreload\" crossorigin=\"\" href=\"/assets/runtime-core.esm-bundler-Crw1qfvL.js\">\n    <link rel=\"modulepreload\" crossorigin=\"\" href=\"/a",
+    "zh": {
+      "version": "1.0.0",
+      "lang": "zh",
+      "stats": {
+        "text": 5580,
+        "patterns": 1357
+      }
+    },
+    "vueApp": true,
+    "zhGlobal": true,
+    "bodyLen": 103,
+    "bodySample": "放置集装箱\n一切都以集装箱运输。\n以游客身份游玩\n\n无需账号。若不创建账号，游客游戏仅保留 1 天。\n\n或\n至少 8 个字符。\n创建账号并开始游戏\n我已有账号\n\n开始游戏即表示你接受 隐私政策 · 法律声明",
+    "selects": [],
+    "radioGroups": [],
+    "geoProbe": [
+      [
+        "France",
+        "法国"
+      ],
+      [
+        "Hamburg",
+        "汉堡"
+      ],
+      [
+        "West Med base",
+        "西地中海基地"
+      ],
+      [
+        "Open ocean",
+        "公海"
+      ],
+      [
+        "Black terminal base",
+        "黑色终端基地"
+      ],
+      [
+        "Istanbul",
+        "伊斯坦布尔"
+      ]
+    ]
+  },
+  "errors": [
+    "HTTP 404: http://127.0.0.1:8765/api/me",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "HTTP 404: http://127.0.0.1:8765/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6ff8faeee3fd429",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "requestfailed: http://127.0.0.1:8765/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6ff8faeee3fd429 net::ERR_ABORTED",
+    "HTTP 404: http://127.0.0.1:8765/cdn-cgi/rum?",
+    "console.error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "responses": [
+    "200 http://127.0.0.1:8765/",
+    "200 http://127.0.0.1:8765/assets/createLucideIcon-DnvS2HrD.js",
+    "200 http://127.0.0.1:8765/assets/runtime-dom.esm-bundler-Bt5TAspO.js",
+    "200 http://127.0.0.1:8765/assets/ui-BaWeNi6M.js",
+    "200 http://127.0.0.1:8765/assets/runtime-core.esm-bundler-Crw1qfvL.js",
+    "200 http://127.0.0.1:8765/assets/AppButton-B5_5XO4p.css",
+    "200 http://127.0.0.1:8765/assets/ContainerBox-BgnKgqlq.css",
+    "200 http://127.0.0.1:8765/assets/FightReplay-9OZkKS27.css",
+    "200 http://127.0.0.1:8765/assets/index-KJ4jwek3.css",
+    "200 http://127.0.0.1:8765/assets/_plugin-vue_export-helper-BDNMzG2s.js",
+    "200 http://127.0.0.1:8765/assets/game-CLg58ytB.js",
+    "200 http://127.0.0.1:8765/assets/AppButton-DkgPoKZE.js",
+    "200 http://127.0.0.1:8765/assets/colors-pobNeLbp.js",
+    "200 http://127.0.0.1:8765/assets/i18n-C6WwWIj4.js",
+    "200 http://127.0.0.1:8765/assets/persistence-CzCL57FZ.js",
+    "200 http://127.0.0.1:8765/assets/useSelect-DHIi9Xkz.js",
+    "200 http://127.0.0.1:8765/assets/info-BgRYleks.js",
+    "200 http://127.0.0.1:8765/assets/ContainerBox-C8lbiyx9.js",
+    "200 http://127.0.0.1:8765/assets/users-DSHLYr69.js",
+    "200 http://127.0.0.1:8765/assets/swords-EyukN3Yn.js",
+    "200 http://127.0.0.1:8765/assets/FightReplay-D5_IjfGk.js",
+    "200 http://127.0.0.1:8765/assets/crown-8aagFT0Q.js",
+    "200 http://127.0.0.1:8765/assets/index-B2jWRgAK.js",
+    "404 http://127.0.0.1:8765/api/me",
+    "200 https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "200 http://127.0.0.1:8765/assets/syne-latin-wght-normal-BVsvWWA4.woff2",
+    "200 http://127.0.0.1:8765/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+    "404 http://127.0.0.1:8765/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6ff8faeee3fd429",
+    "404 http://127.0.0.1:8765/cdn-cgi/rum?",
+    "200 http://127.0.0.1:8765/favicon.svg"
+  ],
+  "totalNodes": 15,
+  "residualCount": 1,
+  "residualSamples": [
+    "(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a6ff8faeee3fd429',t:'MTc5ODI4MjYxMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6ff8faeee3fd429',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();"
+  ]
+}

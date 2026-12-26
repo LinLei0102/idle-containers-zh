@@ -1,0 +1,6 @@
+{
+  "Email: {0}": "邮箱：{0}",
+  "Last updated: {0}": "最后更新：{0}",
+  "The controller under the General Data Protection Regulation (GDPR) is {0}, {1}, email {2}. Write to this address with any privacy question or request.": "根据《通用数据保护条例》（GDPR），数据控制者为 {0}，{1}，邮箱 {2}。如有任何隐私疑问或请求，请发信至该地址。",
+  "You have the right to access your data, to correct it, to have it deleted, to restrict its processing, to receive it in a portable format and to object to processing based on legitimate interest. Write to {0} from the email address of your account. You can also complain to the Austrian data protection authority: Österreichische Datenschutzbehörde, Barichgasse 40–42, 1030 Vienna, www.dsb.gv.at.": "你有权访问、更正、删除自己的数据，限制其处理，以可携带格式接收数据，并反对基于正当利益的处理。请使用你账号的邮箱地址发信至 {0}。你也可以向奥地利数据保护机构投诉：Österreichische Datenschutzbehörde, Barichgasse 40–42, 1030 Vienna, www.dsb.gv.at。"
+}

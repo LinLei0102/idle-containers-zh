@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+build/
+site/
+report/screenshots/
+.workbuddy/
+*.miora
+*.log
+.DS_Store

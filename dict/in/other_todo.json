@@ -1,0 +1,818 @@
+[
+ {
+  "key": ")} in {0?} for the alliance",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": ")}), then delivers: {0?} in all",
+  "file": "ContractsView-CIBfXV8g.js"
+ },
+ {
+  "key": "*Your ship* picks up the boxes in *{0?}*, then sails to *{1?}*.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "*{0?}* pays *${e.reward?xc(e.reward):",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "+e.$tr(\"uses public storage: {0} boxes at most, {0?} a box every 10 min. Collect them quickly.\",I(i).pubCap,I(Zn).storeFee)),1)])),I(i).depot?.depot?z(",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": ",rw,E(e.$tr(\"{0?}/box every 10 min\",I(Zn).storeFee)),1)],64))]),W(",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "A repeatable param ({0?}) must be alone in its segment. eg: '/:ids+.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "A tender is one full hold for a ship class, from {0?} up. It pays about {1?}% more than a contract, and there are only a few.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "All {0?} containers arrived. You delivered {1?}: your bonus is {2?}.${u?",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "An alliance is up to {0?} companies. It opens at level {1?}: found one for {2?}, or ask to join one.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Ask between {0?} and {1?} a container",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "At level 1 it makes {0?} a day for each member with a War dock and {1?} for the alliance. At most {2?} wait for you there, so fetch them in time.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Attack a territory or start a war over unclaimed land anyone can join: {0?}h to get ready, {1?}h to fight. Press a war colour to buy it, then bring it to the base or straight to the port. A box on the alliance ship counts {2?} points.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Beat the {0?} {1?}: every ship holds {2?}% more",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Between {0?} and {1?} in cash",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "Boss {0?}/{1?} · +{2?}% hold",
+  "file": "HqView-DMH5-dVu.js"
+ },
+ {
+  "key": "Bought the new {0?} {1?} from the {2?} shipyard for $${o.price.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Bought {0?} {1?} from the port in {2?} for {3?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Boxes delivered to a port count for {0?} days. The most makes you its harbour master (up to {1?} ports): {2?}% of every contract there and contracts only you see, +{3?}% pay.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Bringing containers to the war at {0?}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "Built the open sea base of {0?} for {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Buy them in *{0?}*. They wait in its *public storage*: room for {1?}, rent ticks.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "Changed the sealed bid on the {0?} tender to {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Collecting boxes, heading to {0?} · {1?}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "key": "Delivered to *{0?}* for *{1?}*.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "Delivered {0?} {1?} to {2?} in {3?}: +{4?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Depot space rented: {0?} slots in {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Every box goes in one trip: {0?} to {1?} hours to deliver, by class. You're paid your bid on delivery.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Evolved {0?} of {1?} for {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Factory opened in {0?} — making {1?}. Assign its truck a driver at HQ › Crew.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Fight it once a day. It keeps the damage you do but heals {0?}% before the next fight. Each kill pays a bounty, drops teeth, gives every ship +{1?}% hold and makes rare items +{2?}% likelier.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Finished the {0?} tender: {1?} boxes, deposit back",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Founded the alliance {0?} [{1?}] for {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Full: {0?}/{1?} aboard",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "key": "Gave {0?} black containers to {1?}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "key": "Give the others at least {0?} minutes to join",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Gold rush bonus: {0?} for place {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Gold rush is over: place {0?} gets a {1?} bonus",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Got the {0?} {1?} for inviting {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Hauled {0?} {1?} for {2?} — kept {3?} as payment",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "It starts with {0?} attack and {1?} health. Upgrade both with money as often as you like: +{2?} attack or +{3?} health a level.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Items are common, rare, epic ({0?}%) or legendary ({1?}%). Upgrade them up to +{2?} with money and Megalodon teeth, never past the ship level. Scrapping gives the teeth back.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Joined the alliance {0?} [{1?}]",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "King of the hill: team {0?} won, {1?} for your {2?} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Last {0?} days: {1?} wars won ({2?} each), {3?} alliance contracts ({4?}), {5?} containers ({6?}). Now: {7?} territories ({8?}), {9?} Harbour master ports ({10?})",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "key": "Level 1 needs {0?} containers, the same of every colour, and {1?} from the alliance fund. The leader builds it. Before that it makes nothing.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Lost the {0?} tender: {1?} won at {2?}, your bid {3?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Lv {0?} · {1?}/h",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "Made {0?} the leader of {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Makes {0?} · {1?} in the yard",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "Members get +{0?}% contract pay, factory output and truck speed there. The fund gets {1?}% of every contract there and {2?} a factory a day.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Moved {0?} to {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "M{0?} 27 V14 H{1?} L{2?} 20 V27 Z M{3?} 14 V19 H{4?}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "M{0?} 36 H{1?} M{2?} 34.5 v3 M{3?} 34.5 v3",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "M{0?} {1?} H{2?}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "M{0?} {1?} V{2?} H{3?} V{4?}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "M{0?} {1?} h1.8",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "M{0?} {1?} v-4",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "Neo-Panamaxes {0?} · war ships {1?}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "key": "New {0?} bought: it's docked in {1?}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "key": "New {0?} in {1?} — it needs a driver (HQ › Crew)",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Once all ships are there, the convoy sails to the base, loads for {0?} minutes and comes back. A Neo-Panamax carries {1?} black containers, the alliance ship {2?}.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Only a convoy brings them home: your Neo-Panamax (level {0?}) or the alliance ship, with 1 to {1?} war ships. Fill the Neo-Panamax with regular containers in a port first: they upgrade the base.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Only war ships, Neo-Panamaxes and the alliance ship sail out there. A war ship takes {0?} regular containers, a Neo-Panamax {1?} and the alliance ship its whole hold, both in a convoy.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Open sea base set to level {0?}",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "key": "Path must be a string. Received {0?}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "PixiJS {0?} - {1?} - http://www.pixijs.com/",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "key": "Ports post haul jobs for your trucks. A job pays {0?}–{1?} a box. Haul jobs open at level {2?}.",
+  "file": "guides-zkreYtrq.js"
+ },
+ {
+  "key": "Posted a buy order: {0?} {1?} in {2?} at {3?} each",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Posted a sale order: {0?} at {1?} each",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Posted a sale order: {0?} {1?} in {2?} at {3?} each",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Renamed {0?} to {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Rented {0?} depot slots in {1?} from ${i.companies[n.owner]?.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Reserved a contract to {0?} for {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Sell {0?} for {1?}",
+  "file": "BlackStore-CZJadIBG.js"
+ },
+ {
+  "key": "Sell {0?} {1?} to the port",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "Send {0?} to {1?} · fuel {2?}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "Sold {0?} to the dealer for $${si(n).toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Sold {0?} to {1?} for {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "THREE.TextureUtils: Unknown texture type {0?}.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "Team {0?} won King of the hill: you get {1?} for your {2?} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "TexturePool: {0?}x{1?} is larger than the {2?}px pool key limit, textures of this size may be pooled together",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "key": "The Gold rush moved to {0?}: {1?} containers pay {2?}× now",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The Neo-Panamax of {0?} is out of the convoy: {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The alliance ship delivered {0?} containers in {1?}: {2?} into the fund",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The alliance ship delivered {0?} of your containers in {1?} for {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The alliance ship delivered {0?} war containers in {1?}: {2?} points against {3?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The alliance ship sails to {0?} with {1?} war containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The bank lends {0?}. {1?}% of your income pays back {2?}.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "The bank lent you ${0?}. {1?}% of your income pays back ${2?}.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The bank only lends when your cash is below ${0?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The convoy of {0?} is loading at the open sea base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The convoy of {0?})} was called off",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The war ship of {0?} is out of the convoy: {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The {0?} paid a $${i.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The {0?} tender is done: {1?} boxes delivered, the {2?} deposit is back",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The {0?} tender ran out of time (deposit {1?} lost)",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "The {0?} {1?} got away with {2?} health left",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Time is up: the alliance ship sails to {0?} with {1?} of {2?} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Took an emergency loan of ${0?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Unable to determine texture byte length for {0?} format.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "Unable to preload CSS for {0?}",
+  "file": "i18n-C6WwWIj4.js"
+ },
+ {
+  "key": "Unfinished custom RegExp for param \"{0?}\"",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "Uniform type {0?} is not supported. Supported uniform types are: ${ne.join(",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "key": "Upgraded the open sea base of {0?} to level {1?} for {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Upgraded {0?} of {1?} to level {2?} for {3?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "War reward: {0?} for your {1?} points",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "War reward: {0?} for {1?} points",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "We are delighted to inform you that {0?} has bought your {1?} for {2?}.\\n\\nThe sale is complete, the amount has been credited to your account and the crew has returned to standby at your headquarters.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "We are pleased to confirm that {0?} has bought {1?} from your sale order in {2?} at {3?} each.\\n\\nThe total of {4?} has been credited to your account. Thank you for trading through our exchange.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Won King of the hill with team {0?}: {1?} for {2?} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Won the {0?} tender at {1?} ({2?} boxes in {3?}h)",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "You sank {0?}. Containers floating there: {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Your alliance ship is here · {0?} aboard",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "Your bid on the {0?} tender was skipped: the {1?} deposit wasn't there",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Your buy order in {0?} has been filled: {1?} delivered {2?} at {3?} each, {4?} in total.\\n\\nThe containers are waiting in your {5?} storage.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "Your depot here · {0?} / {1?}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "Your factory makes *{0?}* boxes. Trucks bring them to *{1?}*.",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "Your team ({0?}) won King of the hill: {1?} for your {2?} containers",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "[RenderTargetSystem] a stencil mask is being used, but the render target's depthStencilTexture format '{0?}' has no stencil aspect, so masking cannot work here. Use a 'depth24plus-stencil8' texture instead.",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "key": "[RenderTargetSystem] copyDepthTexture: copying from an antialiased target or a region copies depth only, so both textures need a depth aspect (got '{0?}' to '{1?}')",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "[RenderTargetSystem] copyDepthTexture: the destination texture must have a depth/stencil format (got '{0?}')",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "key": "[TextureSource] depth is a 3D texture's depth in texels, but got {0?}. For a depth buffer, use the depth option of a RenderTarget or the renderer.",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "key": "[TextureSource] depth makes a 3D texture, but viewDimension is '{0?}'. Use arrayLayerCount for layered textures.",
+  "file": "CanvasPool-f4q8fcYx.js"
+ },
+ {
+  "key": "color-mix(in oklab, {0?} 72%, var(--ci-abyss-100))",
+  "file": "colors-pobNeLbp.js"
+ },
+ {
+  "key": "rgb({0?},{1?},{2?})",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "the {0?} alliance base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "use new {0?}({ text: \"hi!\", style }) instead",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "{0?} ({1?}) delivered to {2?}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "key": "{0?} / {1?} XP",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "{0?} / {1?} · {2?} left",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "{0?} aboard the alliance ship, {1?} more ready in your ship and depots",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "key": "{0?} accepted you into the alliance {1?} [{2?}].",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} alliance base",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "{0?} attacked the convoy of {1?}.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} beat the convoy and sank {1?}. {2?}{3?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} beds",
+  "file": "hq-kzpLcrL5.js"
+ },
+ {
+  "key": "{0?} bought your {1?} for $${u.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} brought {1?} containers to the open sea base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} can join from level {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} delivered a contract to {1?} for {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} delivered {1?} containers to the {2?} event for $${u.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} delivered {1?} to {2?} for $${u.toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} delivered {1?} war containers in {2?}: {3?} points against {4?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} fought the {1?} {2?}: it got away with {3?} health left",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} has what it needs: bonus {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} hauled {1?} of your {2?} and kept {3?} as payment",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} hauled {1?} of your {2?} to the depot (−{3?})",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} health left",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "key": "{0?} invites you to join the alliance {1?} [{2?}]. Answer in the Alliance tab. The invite is open for {3?} hours.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} is back in {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} is no longer Harbour master of {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} is no longer in {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} is too far for {1?}: a coaster contract has to fit in {2?} min with the boxes",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} is too far from {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} is waiting in {1?}: {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} loaded containers from the alliance depot",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} lost the war for {1?} to ${d?.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} made {1?} the leader of {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} must reach the top rank to work on a {1?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} needs {1?} workers of the top rank aboard — assign them at HQ › Crew",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} of {1?}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "key": "{0?} of {1?} containers arrived. You delivered {2?} and keep what you earned.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} placement hook does not exist in shader",
+  "file": "RenderTargetSystem-DrywTNgg.js"
+ },
+ {
+  "key": "{0?} put {1?} containers aboard the alliance ship and {2?} into the depot at {3?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} put {1?} containers aboard the alliance ship at {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} put {1?} containers into the alliance depot at {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} put {1?} containers into the depot at the {2?} alliance base",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} reached the {1?} alliance base, but the depot is full",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} removed you from the alliance {1?}. You can join another one right away.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} sank your war ship in the open ocean. Repairs take {1?} minutes. You keep all its items and upgrades.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} sank {1?}: it was towed home, repair it to sail again",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} sold {1?} {2?} containers in the {3?} Gold rush for {4?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} sold {1?} {2?} in the Gold rush for {3?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} started a war for the {1?} territory: the most containers to {2?} wins. It starts in {3?}h",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} to {1?}",
+  "file": "AllianceView-BzD0dFHY.js"
+ },
+ {
+  "key": "{0?} turned back and is sailing to ${s(n.ship)?.dest?a(s(n.ship).dest):",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} unloaded containers into the alliance depot",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} wars won · {1?} territories · {2?} Harbour master ports · {3?} alliance contracts · {4?} containers",
+  "file": "LeaderboardView-DrFOhWjs.js"
+ },
+ {
+  "key": "{0?} was repaired in {1?} for $${Math.round(r).toLocaleString(",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} won the war for {1?} with {2?} points{3?}{4?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} would like to join {1?}. Answer in the Alliance tab. The request is open for {2?} hours.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} {1?} from your home depot${e.ok?",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "{0?} {1?} from {2?} arrived in your {3?} storage (−{4?})",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?} {1?}/hour · $50 per box",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "{0?} · {1?} · {2?}/{3?} boxes",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "key": "{0?} · {1?} · {2?}h · {3?} boxes",
+  "file": "AdminView-CvhLFuuP.js"
+ },
+ {
+  "key": "{0?} · {1?}/{2?} boxes",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "{0?} · {1?}×",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "{0?} → ${n.drop?.stay?uv(n.drop.base):",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "{0?}%",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "{0?}% less ship damage · +{1?}% ship speed",
+  "file": "hq-kzpLcrL5.js"
+ },
+ {
+  "key": "{0?}% used of {1?}",
+  "file": "VehiclesView-09xZe_Hx.js"
+ },
+ {
+  "key": "{0?}/{1?} boxes",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "{0?}/{1?} {2?} waiting for a truck",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "{0?}: {1?} is level {2?} now",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "{0?}h ${String(Math.floor(e%60)).padStart(2,",
+  "file": "TendersView-nb_yu61_.js"
+ },
+ {
+  "key": "} delivered to {0?} · {1?}",
+  "file": "index-B2jWRgAK.js"
+ },
+ {
+  "key": "} in your {0?} depot. Rent of {1?} has been paid to your account.",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "} leads {0?} now: the leader ${r?.name??",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "} {0?} to the port in {1?} for {2?}",
+  "file": "persistence-CzCL57FZ.js"
+ },
+ {
+  "key": "}|{0?}|{1?},{2?}|{3?}|{4?}",
+  "file": "StageRenderer-fMYsdGoq.js"
+ },
+ {
+  "key": "· {0?}",
+  "file": "ExchangeView-BfUm1-ds.js"
+ },
+ {
+  "key": "−{0?}% fuel per km · +{1?}% truck speed",
+  "file": "hq-kzpLcrL5.js"
+ }
+]

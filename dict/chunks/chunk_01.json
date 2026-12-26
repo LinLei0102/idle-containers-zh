@@ -1,0 +1,2302 @@
+[
+{
+"i": 0,
+"s": "patterns",
+"en": "*Your ship* is on its way to *{0}*."
+},
+{
+"i": 1,
+"s": "patterns",
+"en": "*Your ship* picks up the boxes in *{0}*, then sails to *{1}*."
+},
+{
+"i": 2,
+"s": "patterns",
+"en": "*Your ship* reached *{0}*."
+},
+{
+"i": 3,
+"s": "patterns",
+"en": "*Your ship* waits in {0}. Click it here to find it."
+},
+{
+"i": 4,
+"s": "patterns",
+"en": "*{0}* pays *{1}*. Press *{2}*."
+},
+{
+"i": 5,
+"s": "patterns",
+"en": "+{0#} boxes in public storage at every port"
+},
+{
+"i": 6,
+"s": "patterns",
+"en": "+{0#} factory slot"
+},
+{
+"i": 7,
+"s": "patterns",
+"en": "+{0#} factory slots"
+},
+{
+"i": 8,
+"s": "patterns",
+"en": "+{0#}% contract pay"
+},
+{
+"i": 9,
+"s": "patterns",
+"en": "+{0#}% haul job pay"
+},
+{
+"i": 10,
+"s": "patterns",
+"en": "+{0#}% haul pay for Light trucks and Semi-trailers"
+},
+{
+"i": 11,
+"s": "patterns",
+"en": "+{0#}% ship hold"
+},
+{
+"i": 12,
+"s": "patterns",
+"en": "+{0#}% speed"
+},
+{
+"i": 13,
+"s": "patterns",
+"en": "+{0} attack and health"
+},
+{
+"i": 14,
+"s": "patterns",
+"en": "+{0} beds"
+},
+{
+"i": 15,
+"s": "patterns",
+"en": "+{0} contract pay"
+},
+{
+"i": 16,
+"s": "patterns",
+"en": "+{0} fund"
+},
+{
+"i": 17,
+"s": "patterns",
+"en": "+{0} haul pay"
+},
+{
+"i": 18,
+"s": "patterns",
+"en": "+{0} min"
+},
+{
+"i": 19,
+"s": "patterns",
+"en": "+{0} min each truck trip"
+},
+{
+"i": 20,
+"s": "patterns",
+"en": "+{0} min of idle pay"
+},
+{
+"i": 21,
+"s": "patterns",
+"en": "+{0} output"
+},
+{
+"i": 22,
+"s": "patterns",
+"en": "+{0} port jobs on your board"
+},
+{
+"i": 23,
+"s": "patterns",
+"en": "+{0} research points"
+},
+{
+"i": 24,
+"s": "patterns",
+"en": "+{0} room at the open sea base"
+},
+{
+"i": 25,
+"s": "patterns",
+"en": "+{0} ship speed"
+},
+{
+"i": 26,
+"s": "patterns",
+"en": "+{0} truck speed"
+},
+{
+"i": 27,
+"s": "patterns",
+"en": "+{0} war ship attack"
+},
+{
+"i": 28,
+"s": "patterns",
+"en": "+{0} war ship health"
+},
+{
+"i": 29,
+"s": "patterns",
+"en": "+{0}% contract pay"
+},
+{
+"i": 30,
+"s": "patterns",
+"en": "+{0}% production"
+},
+{
+"i": 31,
+"s": "patterns",
+"en": "+{0}% ship speed"
+},
+{
+"i": 32,
+"s": "patterns",
+"en": "+{0}% truck speed"
+},
+{
+"i": 33,
+"s": "patterns",
+"en": ", and kept {0}"
+},
+{
+"i": 34,
+"s": "patterns",
+"en": ", and took {0}"
+},
+{
+"i": 35,
+"s": "patterns",
+"en": "0 km · {0} service life"
+},
+{
+"i": 36,
+"s": "patterns",
+"en": "1 dispatcher"
+},
+{
+"i": 37,
+"s": "patterns",
+"en": "1 dispatcher: one of your ships takes contracts while you’re away · fee {0} of the contract pay"
+},
+{
+"i": 38,
+"s": "patterns",
+"en": "1 dispatcher: your biggest ship takes contracts while you’re away · fee {0} of the contract pay"
+},
+{
+"i": 39,
+"s": "patterns",
+"en": ": team {0} won"
+},
+{
+"i": 40,
+"s": "patterns",
+"en": "A Gold rush runs {0} to {1} hours"
+},
+{
+"i": 41,
+"s": "patterns",
+"en": "A Haulage Terminal you built is now a Dispatch Office at the same level; trucks no longer get a specialization bonus."
+},
+{
+"i": 42,
+"s": "patterns",
+"en": "A Neo-Panamax brings up to {0} black containers for its owner, the alliance ship up to {1} for the alliance."
+},
+{
+"i": 43,
+"s": "patterns",
+"en": "A Statistics page in the Leaderboard menu: net worth over time, money in and out, and your totals."
+},
+{
+"i": 44,
+"s": "patterns",
+"en": "A bigger truck earns more a box: {0}."
+},
+{
+"i": 45,
+"s": "patterns",
+"en": "A company opens at most {0} a day, counted from midnight Vienna time."
+},
+{
+"i": 46,
+"s": "patterns",
+"en": "A company without an alliance can be Harbour master of one port."
+},
+{
+"i": 47,
+"s": "patterns",
+"en": "A container delivered by the alliance ship counts {0} points, one from your own ship docked there counts 1."
+},
+{
+"i": 48,
+"s": "patterns",
+"en": "A contract belongs to whoever takes it first."
+},
+{
+"i": 49,
+"s": "patterns",
+"en": "A contract is a port asking for containers of certain colours by a deadline."
+},
+{
+"i": 50,
+"s": "patterns",
+"en": "A depot can sell what arrives straight into buy orders at or above the lowest price you set."
+},
+{
+"i": 51,
+"s": "patterns",
+"en": "A dispatcher sent {0} on a contract to {1}"
+},
+{
+"i": 52,
+"s": "patterns",
+"en": "A docked ship loads from your storage at that port and unloads into it."
+},
+{
+"i": 53,
+"s": "patterns",
+"en": "A factory can stand up to {0#} km from its port and at least {1#} km from any other factory."
+},
+{
+"i": 54,
+"s": "patterns",
+"en": "A factory has up to {0} levels."
+},
+{
+"i": 55,
+"s": "patterns",
+"en": "A factory level can never be higher than your company level."
+},
+{
+"i": 56,
+"s": "patterns",
+"en": "A factory makes containers of one colour: the colour of its port."
+},
+{
+"i": 57,
+"s": "patterns",
+"en": "A free {0} for each one"
+},
+{
+"i": 58,
+"s": "patterns",
+"en": "A game guide under the new ? button explains the whole game, chapter by chapter."
+},
+{
+"i": 59,
+"s": "patterns",
+"en": "A guest can play without an account for one day."
+},
+{
+"i": 60,
+"s": "patterns",
+"en": "A hull wears while the ship is at sea, {0}% a minute."
+},
+{
+"i": 61,
+"s": "patterns",
+"en": "A job pays {0} to {1} a container, multiplied by the truck's haul pay."
+},
+{
+"i": 62,
+"s": "patterns",
+"en": "A kill drops teeth and pays a bounty from {0}."
+},
+{
+"i": 63,
+"s": "patterns",
+"en": "A kill puts from {0} into the alliance fund."
+},
+{
+"i": 64,
+"s": "patterns",
+"en": "A listed vehicle is out of service until it sells or you take it back."
+},
+{
+"i": 65,
+"s": "patterns",
+"en": "A missed deadline or cancelling loses the deposit."
+},
+{
+"i": 66,
+"s": "patterns",
+"en": "A money upgrade adds {0} attack or {1} health. There is no top level."
+},
+{
+"i": 67,
+"s": "patterns",
+"en": "A new factory comes with a depot at its port and a light truck."
+},
+{
+"i": 68,
+"s": "patterns",
+"en": "A new factory makes {0} containers an hour, and every level adds {1} more."
+},
+{
+"i": 69,
+"s": "patterns",
+"en": "A new icon shows which ships are working for the alliance contract."
+},
+{
+"i": 70,
+"s": "patterns",
+"en": "A new war can start {0} hours after the last one."
+},
+{
+"i": 71,
+"s": "patterns",
+"en": "A node needs the node above it and enough points already in its tree."
+},
+{
+"i": 72,
+"s": "patterns",
+"en": "A picked skill is kept for good."
+},
+{
+"i": 73,
+"s": "patterns",
+"en": "A port always sells its own colour, with no limit."
+},
+{
+"i": 74,
+"s": "patterns",
+"en": "A port needs one colour, and the colour changes every few hours."
+},
+{
+"i": 75,
+"s": "patterns",
+"en": "A present holds between {0} and {1}. Nobody knows how much before it is opened."
+},
+{
+"i": 76,
+"s": "patterns",
+"en": "A private buyer took {0} for \\${1}"
+},
+{
+"i": 77,
+"s": "patterns",
+"en": "A reset gives every point back and {0} of the money spent on ranks."
+},
+{
+"i": 78,
+"s": "patterns",
+"en": "A sale order offers your containers at your price, out of your storage at that port."
+},
+{
+"i": 79,
+"s": "patterns",
+"en": "A second list ranks alliances by wars won."
+},
+{
+"i": 80,
+"s": "patterns",
+"en": "A ship docked there sells what it carries of that colour."
+},
+{
+"i": 81,
+"s": "patterns",
+"en": "A ship sails to a port over the shortest way by sea."
+},
+{
+"i": 82,
+"s": "patterns",
+"en": "A ship that holds more than its class gets its own contracts, marked BIG HOLD, that pay {0} more a container."
+},
+{
+"i": 83,
+"s": "patterns",
+"en": "A ship that would arrive more than {0} minutes late cannot join."
+},
+{
+"i": 84,
+"s": "patterns",
+"en": "A ship will not leave if the trip would wear its hull out."
+},
+{
+"i": 85,
+"s": "patterns",
+"en": "A short tour walks you through your first delivery."
+},
+{
+"i": 86,
+"s": "patterns",
+"en": "A skill only works while the worker does the matching job."
+},
+{
+"i": 87,
+"s": "patterns",
+"en": "A stray \"Academy 0/6\" label no longer shows on the HQ before the Academy is opened."
+},
+{
+"i": 88,
+"s": "patterns",
+"en": "A sunk war ship is repaired for {0}h. It keeps its items and upgrades."
+},
+{
+"i": 89,
+"s": "patterns",
+"en": "A tender is a big order for one ship class: one full hold, one trip."
+},
+{
+"i": 90,
+"s": "patterns",
+"en": "A tender is one full hold for a ship class, from {0} up. It pays about {1}% more than a contract, and there are only a few."
+},
+{
+"i": 91,
+"s": "patterns",
+"en": "A territory just won can't be attacked for {0} hours."
+},
+{
+"i": 92,
+"s": "patterns",
+"en": "A truck drives at {0}, faster with the Logistics building."
+},
+{
+"i": 93,
+"s": "patterns",
+"en": "A war over unclaimed land is open to every alliance that wants to join."
+},
+{
+"i": 94,
+"s": "patterns",
+"en": "A war ship takes up to {0} containers and {1} black one."
+},
+{
+"i": 95,
+"s": "patterns",
+"en": "A worker without a post who has a job takes the next free ship or truck by themselves."
+},
+{
+"i": 96,
+"s": "patterns",
+"en": "A {0}, a light truck and one factory are yours from the start."
+},
+{
+"i": 97,
+"s": "patterns",
+"en": "Aboard: {0} containers, {1} black. Sink it and take them."
+},
+{
+"i": 98,
+"s": "patterns",
+"en": "Academy"
+},
+{
+"i": 99,
+"s": "patterns",
+"en": "Academy and tenders"
+},
+{
+"i": 100,
+"s": "patterns",
+"en": "Academy level"
+},
+{
+"i": 101,
+"s": "patterns",
+"en": "Academy upgraded to level {0}"
+},
+{
+"i": 102,
+"s": "patterns",
+"en": "Accept is free and needs the containers already aboard."
+},
+{
+"i": 103,
+"s": "patterns",
+"en": "Accept or reserve"
+},
+{
+"i": 104,
+"s": "patterns",
+"en": "Adds"
+},
+{
+"i": 105,
+"s": "patterns",
+"en": "After {0} hits each, the fight is over."
+},
+{
+"i": 106,
+"s": "patterns",
+"en": "All {0#}"
+},
+{
+"i": 107,
+"s": "patterns",
+"en": "All {0#} containers are aboard: the alliance ship sails to {1}"
+},
+{
+"i": 108,
+"s": "patterns",
+"en": "All {0#} containers arrived. You delivered {1#}: your bonus is {2}."
+},
+{
+"i": 109,
+"s": "patterns",
+"en": "All {0#} containers arrived. You delivered {1#}: your bonus is {2}. Your fuel is {3#}% cheaper for the next {4#} hours."
+},
+{
+"i": 110,
+"s": "patterns",
+"en": "Alliance [{0}]"
+},
+{
+"i": 111,
+"s": "patterns",
+"en": "Alliance boss {0}"
+},
+{
+"i": 112,
+"s": "patterns",
+"en": "Alliance contract to {0} done: bonus {1}"
+},
+{
+"i": 113,
+"s": "patterns",
+"en": "Alliance contract to {0} done: {1#} containers from you, bonus {2}"
+},
+{
+"i": 114,
+"s": "patterns",
+"en": "Alliance contracts now pay the fund 100% of what the containers pay when the contract is full."
+},
+{
+"i": 115,
+"s": "patterns",
+"en": "Alliance war · {0}"
+},
+{
+"i": 116,
+"s": "patterns",
+"en": "Alliance wars are now fought over territories: 1 hour to get ready, then 24 hours of fighting."
+},
+{
+"i": 117,
+"s": "patterns",
+"en": "Alliances are ranked by score: what they did in the last {0} days and what they hold now."
+},
+{
+"i": 118,
+"s": "patterns",
+"en": "Alliances open at level 5: founding, joining and asking to join."
+},
+{
+"i": 119,
+"s": "patterns",
+"en": "Alliances open at level {0}"
+},
+{
+"i": 120,
+"s": "patterns",
+"en": "Already at the base"
+},
+{
+"i": 121,
+"s": "patterns",
+"en": "Already built"
+},
+{
+"i": 122,
+"s": "patterns",
+"en": "Already level {0}"
+},
+{
+"i": 123,
+"s": "patterns",
+"en": "Amount must be between {0} and {1}"
+},
+{
+"i": 124,
+"s": "patterns",
+"en": "An admin turned off the chat for you: {0}"
+},
+{
+"i": 125,
+"s": "patterns",
+"en": "An alliance can hold {0} ports at most."
+},
+{
+"i": 126,
+"s": "patterns",
+"en": "An alliance can hold {0} ports, a company on its own {1}."
+},
+{
+"i": 127,
+"s": "patterns",
+"en": "An alliance contract asks for a few colours. Press Bring on a docked ship: it sails to the base, hands the boxes over and waits there."
+},
+{
+"i": 128,
+"s": "patterns",
+"en": "An alliance is up to {0} companies working together."
+},
+{
+"i": 129,
+"s": "patterns",
+"en": "An alliance is up to {0} companies. It opens at level {1}: found one for {2}, or ask to join one."
+},
+{
+"i": 130,
+"s": "patterns",
+"en": "An alliance starts one war at a time, but can join any number of global wars and defend several. The alliance ship works for one of them: the leader picks which with Serve this war. Members can bring containers to the base of any of them. After a war it started it waits {0} hours before starting another. Joining a global war never needs a wait."
+},
+{
+"i": 131,
+"s": "patterns",
+"en": "An alliance upgrade, the alliance ship and the open sea base evolve once at their top level, for {0} black containers of the alliance and {1} from the fund. It counts as one more level."
+},
+{
+"i": 132,
+"s": "patterns",
+"en": "An island comes up out at sea."
+},
+{
+"i": 133,
+"s": "patterns",
+"en": "An island comes up out at sea. Every company is on the team of its first factory's colour and ships that colour there. Most containers wins; the winners get {0} dollars a box."
+},
+{
+"i": 134,
+"s": "patterns",
+"en": "An island comes up somewhere random out at sea. Every company is on the team of its first factory's colour and ships that colour there. Most containers wins; the winners get {0} dollars a box, everyone else {1}."
+},
+{
+"i": 135,
+"s": "patterns",
+"en": "An item can go up to +{0#}, but never higher than your ship level."
+},
+{
+"i": 136,
+"s": "patterns",
+"en": "An open alliance can challenge another open one with an alliance ship of the same level, and the war starts at once."
+},
+{
+"i": 137,
+"s": "patterns",
+"en": "Any alliance can attack a territory, whatever the level of its ship; there is no more Open to wars."
+},
+{
+"i": 138,
+"s": "patterns",
+"en": "Anyone can sell into your buy order and is paid at once."
+},
+{
+"i": 139,
+"s": "patterns",
+"en": "Anything billed per day is billed once every real hour."
+},
+{
+"i": 140,
+"s": "patterns",
+"en": "Arrives in {0}"
+},
+{
+"i": 141,
+"s": "patterns",
+"en": "Arriving · {0}"
+},
+{
+"i": 142,
+"s": "patterns",
+"en": "Ask between \\${0} and \\${1}"
+},
+{
+"i": 143,
+"s": "patterns",
+"en": "Asked to join the alliance {0}"
+},
+{
+"i": 144,
+"s": "patterns",
+"en": "Asked to join {0}"
+},
+{
+"i": 145,
+"s": "patterns",
+"en": "At level 1 it makes {0} a day for each member with a War dock and {1} for the alliance. At most {2} wait for you there, so fetch them in time."
+},
+{
+"i": 146,
+"s": "patterns",
+"en": "At most {0} sale orders"
+},
+{
+"i": 147,
+"s": "patterns",
+"en": "At most {0} sale orders at a time"
+},
+{
+"i": 148,
+"s": "patterns",
+"en": "At most {0} wait for each member and {1} for the alliance. Then it stops making more."
+},
+{
+"i": 149,
+"s": "patterns",
+"en": "At sea: wait until it docks"
+},
+{
+"i": 150,
+"s": "patterns",
+"en": "At the {0}"
+},
+{
+"i": 151,
+"s": "patterns",
+"en": "At the {0} alliance base"
+},
+{
+"i": 152,
+"s": "patterns",
+"en": "Attack a territory or start a war over unclaimed land anyone can join: {0}h to get ready, {1}h to fight. A box on the alliance ship counts {2} points. The most points takes the land."
+},
+{
+"i": 153,
+"s": "patterns",
+"en": "Attack a territory or start a war over unclaimed land anyone can join: {0}h to get ready, {1}h to fight. Press a war colour to buy it, then bring it to the base or straight to the port. A box on the alliance ship counts {2} points."
+},
+{
+"i": 154,
+"s": "patterns",
+"en": "Attack {0} · health {1}"
+},
+{
+"i": 155,
+"s": "patterns",
+"en": "Attack {0} · health {1}/{2}"
+},
+{
+"i": 156,
+"s": "patterns",
+"en": "Auto haul jobs {0}"
+},
+{
+"i": 157,
+"s": "patterns",
+"en": "Auto jobs unlock at level {0}"
+},
+{
+"i": 158,
+"s": "patterns",
+"en": "Auto-haul {0}"
+},
+{
+"i": 159,
+"s": "patterns",
+"en": "Auto-sell {0} in {1}"
+},
+{
+"i": 160,
+"s": "patterns",
+"en": "Auto-sold {0#} containers in {1} for {2}"
+},
+{
+"i": 161,
+"s": "patterns",
+"en": "Ban {0}? They're logged out at once and can't log in until unbanned."
+},
+{
+"i": 162,
+"s": "patterns",
+"en": "Banned from the chat: {0}"
+},
+{
+"i": 163,
+"s": "patterns",
+"en": "Beat boss {0}: every ship holds {1}% more"
+},
+{
+"i": 164,
+"s": "patterns",
+"en": "Beat the {0} {1}: every ship holds {2}% more"
+},
+{
+"i": 165,
+"s": "patterns",
+"en": "Beds for your workers."
+},
+{
+"i": 166,
+"s": "patterns",
+"en": "Between convoys it sails contracts with {0} containers that only its owners see."
+},
+{
+"i": 167,
+"s": "patterns",
+"en": "Between {0} and {1} in cash"
+},
+{
+"i": 168,
+"s": "patterns",
+"en": "Between {0} and {1}. Private buyers pay up to {2}"
+},
+{
+"i": 169,
+"s": "patterns",
+"en": "Bid between {0} and {1}"
+},
+{
+"i": 170,
+"s": "patterns",
+"en": "Bid for big multi-trip orders"
+},
+{
+"i": 171,
+"s": "patterns",
+"en": "Bid what you want to be paid, from {0}% to 100% of the client's price. Nobody sees your bid. The lowest wins; on a tie, the earlier one."
+},
+{
+"i": 172,
+"s": "patterns",
+"en": "Bidding"
+},
+{
+"i": 173,
+"s": "patterns",
+"en": "Bids are sealed: nobody sees yours. Bid from {0} to 100% of the client's price."
+},
+{
+"i": 174,
+"s": "patterns",
+"en": "Bigger early mission rewards"
+},
+{
+"i": 175,
+"s": "patterns",
+"en": "Biggest ship you own"
+},
+{
+"i": 176,
+"s": "patterns",
+"en": "Black containers aboard: {0}"
+},
+{
+"i": 177,
+"s": "patterns",
+"en": "Black containers evolve buildings at level {0}, your war ship and alliance upgrades. You can also sell them on the Market."
+},
+{
+"i": 178,
+"s": "patterns",
+"en": "Black containers: {0}"
+},
+{
+"i": 179,
+"s": "patterns",
+"en": "Bonus"
+},
+{
+"i": 180,
+"s": "patterns",
+"en": "Boss {0}"
+},
+{
+"i": 181,
+"s": "patterns",
+"en": "Boss {0}/{1} · +{2}% hold"
+},
+{
+"i": 182,
+"s": "patterns",
+"en": "Bought a used {0}"
+},
+{
+"i": 183,
+"s": "patterns",
+"en": "Bought a used {0} from {1}"
+},
+{
+"i": 184,
+"s": "patterns",
+"en": "Bought a {0} for {1}"
+},
+{
+"i": 185,
+"s": "patterns",
+"en": "Bought the new {0} {1} from the {2} shipyard for \\${3}"
+},
+{
+"i": 186,
+"s": "patterns",
+"en": "Bought the ship {0}"
+},
+{
+"i": 187,
+"s": "patterns",
+"en": "Bought {0#} {1}"
+},
+{
+"i": 188,
+"s": "patterns",
+"en": "Bought {0#} {1} for {2} in {3} ({4})"
+},
+{
+"i": 189,
+"s": "patterns",
+"en": "Bought {0#} {1} from the port for {2}"
+},
+{
+"i": 190,
+"s": "patterns",
+"en": "Bought {0#} {1} from the port in {2} for {3}"
+},
+{
+"i": 191,
+"s": "patterns",
+"en": "Bought {0#} {1} into your depot ({2})"
+},
+{
+"i": 192,
+"s": "patterns",
+"en": "Bought {0#} {1} into your depot in {2} ({3})"
+},
+{
+"i": 193,
+"s": "patterns",
+"en": "Bought {0} blue in {1} for {2}"
+},
+{
+"i": 194,
+"s": "patterns",
+"en": "Bought {0} green in {1} for {2}"
+},
+{
+"i": 195,
+"s": "patterns",
+"en": "Bought {0} into your depot"
+},
+{
+"i": 196,
+"s": "patterns",
+"en": "Bought {0} orange in {1} for {2}"
+},
+{
+"i": 197,
+"s": "patterns",
+"en": "Bought {0} purple in {1} for {2}"
+},
+{
+"i": 198,
+"s": "patterns",
+"en": "Bought {0} red in {1} for {2}"
+},
+{
+"i": 199,
+"s": "patterns",
+"en": "Bought {0} yellow in {1} for {2}"
+},
+{
+"i": 200,
+"s": "patterns",
+"en": "Boxes delivered to a port count for {0} days. The most makes you its harbour master (up to {1} ports): {2}% of every contract there and contracts only you see, +{3}% pay."
+},
+{
+"i": 201,
+"s": "patterns",
+"en": "Boxes your members deliver to a port count for {0} days. The most there makes you its harbour master (up to {1} ports): {2}% cheaper boxes, +{3}% pay, +{4}% hold."
+},
+{
+"i": 202,
+"s": "patterns",
+"en": "Bring the boxes to {0} in as many trips as you like. Each box is paid when it's handed over; the deposit comes back with the last one."
+},
+{
+"i": 203,
+"s": "patterns",
+"en": "Bring these colours to the {0} (2 points a box) or deliver them in {1} with your own ships (1 point). {2} left."
+},
+{
+"i": 204,
+"s": "patterns",
+"en": "Bring these colours to the {0}: you are paid for every box. {1} left."
+},
+{
+"i": 205,
+"s": "patterns",
+"en": "Bring {0#} · {1}"
+},
+{
+"i": 206,
+"s": "patterns",
+"en": "Bring {0} or more and your fuel is {1} cheaper for {2} hours."
+},
+{
+"i": 207,
+"s": "patterns",
+"en": "Bringing containers to the alliance contract at {0}"
+},
+{
+"i": 208,
+"s": "patterns",
+"en": "Brought {0} home. Black containers: {1}"
+},
+{
+"i": 209,
+"s": "patterns",
+"en": "Build here · {0}"
+},
+{
+"i": 210,
+"s": "patterns",
+"en": "Build the Dispatch Office"
+},
+{
+"i": 211,
+"s": "patterns",
+"en": "Build the Dispatch Office first"
+},
+{
+"i": 212,
+"s": "patterns",
+"en": "Building refund"
+},
+{
+"i": 213,
+"s": "patterns",
+"en": "Building refunded"
+},
+{
+"i": 214,
+"s": "patterns",
+"en": "Built the open sea base of {0} for {1}"
+},
+{
+"i": 215,
+"s": "patterns",
+"en": "Built the {0}"
+},
+{
+"i": 216,
+"s": "patterns",
+"en": "Buttons you can't use yet are easier to read."
+},
+{
+"i": 217,
+"s": "patterns",
+"en": "Buy 1 {0} onto {1}"
+},
+{
+"i": 218,
+"s": "patterns",
+"en": "Buy a Neo-Panamax from level {0}, fill it with regular containers for the base and plan a convoy with war ships. It brings your black containers home."
+},
+{
+"i": 219,
+"s": "patterns",
+"en": "Buy and keep in your depot in {0}"
+},
+{
+"i": 220,
+"s": "patterns",
+"en": "Buy and keep in your storage in {0}"
+},
+{
+"i": 221,
+"s": "patterns",
+"en": "Buy and load straight onto {0}"
+},
+{
+"i": 222,
+"s": "patterns",
+"en": "Buy in public storage"
+},
+{
+"i": 223,
+"s": "patterns",
+"en": "Buy order filled: {0#} {1} in {2}"
+},
+{
+"i": 224,
+"s": "patterns",
+"en": "Buy orders unlock at level {0}"
+},
+{
+"i": 225,
+"s": "patterns",
+"en": "Buy the boxes first"
+},
+{
+"i": 226,
+"s": "patterns",
+"en": "Buy the boxes first, into the ship or a depot. Then {0} picks them up and takes them to the alliance base"
+},
+{
+"i": 227,
+"s": "patterns",
+"en": "Buy the boxes first, into the ship or a depot. Then {0} picks them up and takes them to {1}"
+},
+{
+"i": 228,
+"s": "patterns",
+"en": "Buy the boxes first. Then {0} reserves the contract, picks them up and delivers"
+},
+{
+"i": 229,
+"s": "patterns",
+"en": "Buy them in *{0}*. They wait in its *public storage*: room for {1}, rent ticks."
+},
+{
+"i": 230,
+"s": "patterns",
+"en": "Buy these colours and bring them to the {0}. The fight starts in {1}."
+},
+{
+"i": 231,
+"s": "patterns",
+"en": "Buy up to {0} more"
+},
+{
+"i": 232,
+"s": "patterns",
+"en": "Buy what is missing, then press Pick & sail."
+},
+{
+"i": 233,
+"s": "patterns",
+"en": "Buy {0#} containers"
+},
+{
+"i": 234,
+"s": "patterns",
+"en": "Buy {0}"
+},
+{
+"i": 235,
+"s": "patterns",
+"en": "Buy · {0}"
+},
+{
+"i": 236,
+"s": "patterns",
+"en": "Buyers pay your price plus {0} tax. You get the full price."
+},
+{
+"i": 237,
+"s": "patterns",
+"en": "Buying boxes for a contract lists the offers that add the least sailing first, with the extra time on each row."
+},
+{
+"i": 238,
+"s": "patterns",
+"en": "Can't list it: {0}"
+},
+{
+"i": 239,
+"s": "patterns",
+"en": "Cancel route turns it round where it is and sends it to the nearest port, and gives back the fuel it has not used."
+},
+{
+"i": 240,
+"s": "patterns",
+"en": "Cancelled a market order"
+},
+{
+"i": 241,
+"s": "patterns",
+"en": "Cancelled a market order ({0} in {1})"
+},
+{
+"i": 242,
+"s": "patterns",
+"en": "Cancelled the contract to {0}"
+},
+{
+"i": 243,
+"s": "patterns",
+"en": "Cancelled the sale order for {0}"
+},
+{
+"i": 244,
+"s": "patterns",
+"en": "Cancelled {0} contract"
+},
+{
+"i": 245,
+"s": "patterns",
+"en": "Cancelled {0} contract — deposit of {1} lost"
+},
+{
+"i": 246,
+"s": "patterns",
+"en": "Cannot sail or deliver until repaired"
+},
+{
+"i": 247,
+"s": "patterns",
+"en": "Captain missions pay more early on: $800 at level 1, $1,500 at level 5 and $2,000 from level 7."
+},
+{
+"i": 248,
+"s": "patterns",
+"en": "Captain rank"
+},
+{
+"i": 249,
+"s": "patterns",
+"en": "Captain skill"
+},
+{
+"i": 250,
+"s": "patterns",
+"en": "Captain, {0}% filled"
+},
+{
+"i": 251,
+"s": "patterns",
+"en": "Carries {0} black containers from the open sea base, only in a convoy. Once sunk, it is gone for good."
+},
+{
+"i": 252,
+"s": "patterns",
+"en": "Chance"
+},
+{
+"i": 253,
+"s": "patterns",
+"en": "Changed the sealed bid on the {0} tender to {1}"
+},
+{
+"i": 254,
+"s": "patterns",
+"en": "Chapter"
+},
+{
+"i": 255,
+"s": "patterns",
+"en": "Chapter {0} of {1}"
+},
+{
+"i": 256,
+"s": "patterns",
+"en": "Chasing · {0}"
+},
+{
+"i": 257,
+"s": "patterns",
+"en": "Cheaper fuel for ships and faster trucks."
+},
+{
+"i": 258,
+"s": "patterns",
+"en": "Chemical plant"
+},
+{
+"i": 259,
+"s": "patterns",
+"en": "Chose the war the alliance ship works for"
+},
+{
+"i": 260,
+"s": "patterns",
+"en": "Christmas present opened: {0}"
+},
+{
+"i": 261,
+"s": "patterns",
+"en": "Class"
+},
+{
+"i": 262,
+"s": "patterns",
+"en": "Click a building to open it."
+},
+{
+"i": 263,
+"s": "patterns",
+"en": "Click a container on a contract to open the market for its colours."
+},
+{
+"i": 264,
+"s": "patterns",
+"en": "Click on land up to {0} km from the port. Further inland makes more, but trucks drive further."
+},
+{
+"i": 265,
+"s": "patterns",
+"en": "Coaster contracts are quick: the whole trip fits in {0} minutes of coaster sailing."
+},
+{
+"i": 266,
+"s": "patterns",
+"en": "Coaster contracts are short now: picking up the boxes and delivering fits in about 10 minutes from your ship."
+},
+{
+"i": 267,
+"s": "patterns",
+"en": "Collect them quickly."
+},
+{
+"i": 268,
+"s": "patterns",
+"en": "Collecting boxes, heading to {0} · {1}"
+},
+{
+"i": 269,
+"s": "patterns",
+"en": "Coming soon"
+},
+{
+"i": 270,
+"s": "patterns",
+"en": "Company level {0}"
+},
+{
+"i": 271,
+"s": "patterns",
+"en": "Complete {0#} trips"
+},
+{
+"i": 272,
+"s": "patterns",
+"en": "Condition"
+},
+{
+"i": 273,
+"s": "patterns",
+"en": "Connect your Discord account from Settings or the profile menu: you join our server with your company name as your nickname, and get {0} once."
+},
+{
+"i": 274,
+"s": "patterns",
+"en": "Connect your Discord account in Settings: your nickname there is your company name, and the first time pays {0}. Guests have to create an account first."
+},
+{
+"i": 275,
+"s": "patterns",
+"en": "Containers"
+},
+{
+"i": 276,
+"s": "patterns",
+"en": "Containers an hour"
+},
+{
+"i": 277,
+"s": "patterns",
+"en": "Containers for level {0}"
+},
+{
+"i": 278,
+"s": "patterns",
+"en": "Containers paid {0}"
+},
+{
+"i": 279,
+"s": "patterns",
+"en": "Containers wait in storage at a port until a ship loads them or you sell them."
+},
+{
+"i": 280,
+"s": "patterns",
+"en": "Containers: {0}"
+},
+{
+"i": 281,
+"s": "patterns",
+"en": "Continue · Level {0}"
+},
+{
+"i": 282,
+"s": "patterns",
+"en": "Contract pay"
+},
+{
+"i": 283,
+"s": "patterns",
+"en": "Contract · {0}"
+},
+{
+"i": 284,
+"s": "patterns",
+"en": "Contracts and tenders."
+},
+{
+"i": 285,
+"s": "patterns",
+"en": "Contracts to that port pay members {0} more."
+},
+{
+"i": 286,
+"s": "patterns",
+"en": "Costlier repairs"
+},
+{
+"i": 287,
+"s": "patterns",
+"en": "Create an account and everything stays: money, ships, buildings. Without one, Guest {0} is deleted in {1}."
+},
+{
+"i": 288,
+"s": "patterns",
+"en": "Create an account before the day is over and you keep your company."
+},
+{
+"i": 289,
+"s": "patterns",
+"en": "Create an account to get {0} for joining."
+},
+{
+"i": 290,
+"s": "patterns",
+"en": "Create an account to join with an invite"
+},
+{
+"i": 291,
+"s": "patterns",
+"en": "Crew and Academy"
+},
+{
+"i": 292,
+"s": "patterns",
+"en": "Damage heals in {0} minutes, at sea and in the dock."
+},
+{
+"i": 293,
+"s": "patterns",
+"en": "Day"
+},
+{
+"i": 294,
+"s": "patterns",
+"en": "Dealer pays"
+},
+{
+"i": 295,
+"s": "patterns",
+"en": "Dear {0},"
+},
+{
+"i": 296,
+"s": "patterns",
+"en": "Declared on us by"
+},
+{
+"i": 297,
+"s": "patterns",
+"en": "Delete {0} for good?"
+},
+{
+"i": 298,
+"s": "patterns",
+"en": "Deliver from a ship docked at that port."
+},
+{
+"i": 299,
+"s": "patterns",
+"en": "Deliver in {0}"
+},
+{
+"i": 300,
+"s": "patterns",
+"en": "Deliver {0#}"
+},
+{
+"i": 301,
+"s": "patterns",
+"en": "Deliver {0#} contracts"
+},
+{
+"i": 302,
+"s": "patterns",
+"en": "Deliver {0}"
+},
+{
+"i": 303,
+"s": "patterns",
+"en": "Delivered to *{0}* for *{1}*."
+},
+{
+"i": 304,
+"s": "patterns",
+"en": "Delivered to *{0}*."
+},
+{
+"i": 305,
+"s": "patterns",
+"en": "Delivered {0#} {1} to {2} in {3}: +{4}"
+},
+{
+"i": 306,
+"s": "patterns",
+"en": "Delivery: {0} · {1}"
+},
+{
+"i": 307,
+"s": "patterns",
+"en": "Demolished the {0}"
+},
+{
+"i": 308,
+"s": "patterns",
+"en": "Departing for {0}"
+},
+{
+"i": 309,
+"s": "patterns",
+"en": "Depot full: {0} stay listed"
+},
+{
+"i": 310,
+"s": "patterns",
+"en": "Depot renting is no longer listed as a level unlock."
+},
+{
+"i": 311,
+"s": "patterns",
+"en": "Depot space rented: {0#} slots in {1}"
+},
+{
+"i": 312,
+"s": "patterns",
+"en": "Depot upgraded: +{0#} slots"
+},
+{
+"i": 313,
+"s": "patterns",
+"en": "Depots abroad unlock at level {0}"
+},
+{
+"i": 314,
+"s": "patterns",
+"en": "Dispatch Office"
+},
+{
+"i": 315,
+"s": "patterns",
+"en": "Dispatch Office changes"
+},
+{
+"i": 316,
+"s": "patterns",
+"en": "Dispatch Office closed"
+},
+{
+"i": 317,
+"s": "patterns",
+"en": "Dispatch Office level {0}"
+},
+{
+"i": 318,
+"s": "patterns",
+"en": "Dispatch Office refunded"
+},
+{
+"i": 319,
+"s": "patterns",
+"en": "Dispatcher fees"
+},
+{
+"i": 320,
+"s": "patterns",
+"en": "Dispatchers will run {0}"
+},
+{
+"i": 321,
+"s": "patterns",
+"en": "Docked in {0}"
+},
+{
+"i": 322,
+"s": "patterns",
+"en": "Donate top-rank workers to raise the level: +{0}% to every stat. Each level needs far more workers."
+},
+{
+"i": 323,
+"s": "patterns",
+"en": "Double-click to go to {0}"
+},
+{
+"i": 324,
+"s": "patterns",
+"en": "Driver rank"
+},
+{
+"i": 325,
+"s": "patterns",
+"en": "Driver skill"
+},
+{
+"i": 326,
+"s": "patterns",
+"en": "Each + adds {0#}% of the item's strength and costs money and Megalodon teeth."
+},
+{
+"i": 327,
+"s": "patterns",
+"en": "Each Academy level lets them reach one more rank and learn {0} faster."
+},
+{
+"i": 328,
+"s": "patterns",
+"en": "Each base has one alliance depot. It holds {0} containers to start, and the Base depots upgrade makes it bigger."
+},
+{
+"i": 329,
+"s": "patterns",
+"en": "Each container costs {0} to make."
+},
+{
+"i": 330,
+"s": "patterns",
+"en": "Each container pays {0} to the member who brought it."
+},
+{
+"i": 331,
+"s": "patterns",
+"en": "Each has its own chapter here."
+},
+{
+"i": 332,
+"s": "patterns",
+"en": "Each lab level gives {0} points, {1} in all."
+},
+{
+"i": 333,
+"s": "patterns",
+"en": "Each level up to {0} is {1} stronger than the one before, each level after that {2}."
+},
+{
+"i": 334,
+"s": "patterns",
+"en": "Each level: +{0}% attack and health, and items go one + higher (up to +{1}). Each level needs far more workers than the last, all at the top rank (Master or Road master). They leave for good."
+},
+{
+"i": 335,
+"s": "patterns",
+"en": "Each ship holds one contract at a time."
+},
+{
+"i": 336,
+"s": "patterns",
+"en": "Earliest · {0}"
+},
+{
+"i": 337,
+"s": "patterns",
+"en": "Earn \\${0}"
+},
+{
+"i": 338,
+"s": "patterns",
+"en": "Emergency loan"
+},
+{
+"i": 339,
+"s": "patterns",
+"en": "Emergency loan: {0}% of your income pays it back automatically"
+},
+{
+"i": 340,
+"s": "patterns",
+"en": "End King of the hill now? The team in front wins and is paid."
+},
+{
+"i": 341,
+"s": "patterns",
+"en": "End of service life"
+},
+{
+"i": 342,
+"s": "patterns",
+"en": "End the Gold rush now? The top sellers get their bonus."
+},
+{
+"i": 343,
+"s": "patterns",
+"en": "End the running Gold rush first"
+},
+{
+"i": 344,
+"s": "patterns",
+"en": "Ends in {0}"
+},
+{
+"i": 345,
+"s": "patterns",
+"en": "Enter a level from 1 to {0}"
+},
+{
+"i": 346,
+"s": "patterns",
+"en": "Enter an amount from $1 to {0}"
+},
+{
+"i": 347,
+"s": "patterns",
+"en": "Entering a port costs a small port fee."
+},
+{
+"i": 348,
+"s": "patterns",
+"en": "Equipped {0} on the war ship"
+},
+{
+"i": 349,
+"s": "patterns",
+"en": "Events, alliance contracts and missions."
+},
+{
+"i": 350,
+"s": "patterns",
+"en": "Every HQ building can now be upgraded to level 6, and grows bigger with a new crown at level 6."
+},
+{
+"i": 351,
+"s": "patterns",
+"en": "Every Neo-Panamax can bring {0} more. Load it in a port before it joins."
+},
+{
+"i": 352,
+"s": "patterns",
+"en": "Every alliance has its own chat, seen only by its members."
+},
+{
+"i": 353,
+"s": "patterns",
+"en": "Every alliance has one big ship that sails by itself."
+},
+{
+"i": 354,
+"s": "patterns",
+"en": "Every alliance has one big ship. It works by itself from {0} bases at sea; the leader can send it to another base."
+},
+{
+"i": 355,
+"s": "patterns",
+"en": "Every alliance has one big ship. Nobody sails it: it works by itself from {0} bases at sea."
+},
+{
+"i": 356,
+"s": "patterns",
+"en": "Every box goes in one trip: {0} to {1} hours to deliver, by class. You're paid your bid on delivery."
+},
+{
+"i": 357,
+"s": "patterns",
+"en": "Every building has up to {0} levels, and a level needs the same company level."
+},
+{
+"i": 358,
+"s": "patterns",
+"en": "Every company ranked by net worth, with its buildings."
+},
+{
+"i": 359,
+"s": "patterns",
+"en": "Every container anyone sells lowers it for everybody, and it climbs back while nobody sells."
+},
+{
+"i": 360,
+"s": "patterns",
+"en": "Every container delivered to a port counts there for {0} days: an alliance's members count together, a company without an alliance on its own."
+},
+{
+"i": 361,
+"s": "patterns",
+"en": "Every container you buy raises that port's price for the colour by {0}."
+},
+{
+"i": 362,
+"s": "patterns",
+"en": "Every container your members deliver to a port counts there for {0} days."
+},
+{
+"i": 363,
+"s": "patterns",
+"en": "Every contract belongs to a ship class."
+},
+{
+"i": 364,
+"s": "patterns",
+"en": "Every contract delivered in a territory and every factory standing in it pays the owner's alliance fund."
+},
+{
+"i": 365,
+"s": "patterns",
+"en": "Every contract pays more."
+},
+{
+"i": 366,
+"s": "patterns",
+"en": "Every day at {0}:00 (Vienna time) the fund gets {1} for every player factory standing in it."
+},
+{
+"i": 367,
+"s": "patterns",
+"en": "Every departure pays for fuel: the longer the trip and the bigger the hold, the more it costs."
+},
+{
+"i": 368,
+"s": "patterns",
+"en": "Every level"
+},
+{
+"i": 369,
+"s": "patterns",
+"en": "Every level beaten adds {0} to the alliance ship and the base depots."
+},
+{
+"i": 370,
+"s": "patterns",
+"en": "Every level beaten adds {0} to the hold of all your ships."
+},
+{
+"i": 371,
+"s": "patterns",
+"en": "Every member ship and the alliance ship hold {0} more for each port held."
+},
+{
+"i": 372,
+"s": "patterns",
+"en": "Every mission also gives a permanent bonus of {0}, one of these in turn:"
+},
+{
+"i": 373,
+"s": "patterns",
+"en": "Every new level pays a reward: $2,000 at level 2, $3,000 at level 3, and so on."
+},
+{
+"i": 374,
+"s": "patterns",
+"en": "Every new rank opens one skill slot, and you pick the skill."
+},
+{
+"i": 375,
+"s": "patterns",
+"en": "Every port has its own market for containers."
+},
+{
+"i": 376,
+"s": "patterns",
+"en": "Every rank also costs money, more the lower it sits in the tree."
+},
+{
+"i": 377,
+"s": "patterns",
+"en": "Every ship level adds {0} to attack and health."
+},
+{
+"i": 378,
+"s": "patterns",
+"en": "Every ship needs a captain and every truck a driver."
+},
+{
+"i": 379,
+"s": "patterns",
+"en": "Every truck needs a driver."
+},
+{
+"i": 380,
+"s": "patterns",
+"en": "Every upgrade adds {0} more."
+},
+{
+"i": 381,
+"s": "patterns",
+"en": "Every upgrade has {0} levels."
+},
+{
+"i": 382,
+"s": "patterns",
+"en": "Every {0} is beaten"
+},
+{
+"i": 383,
+"s": "patterns",
+"en": "Every {0} to {1} hours the rush moves to another port and colour, shown {2} minutes ahead."
+},
+{
+"i": 384,
+"s": "patterns",
+"en": "Everybody plays in one shared world that keeps running while you are away."
+},
+{
+"i": 385,
+"s": "patterns",
+"en": "Evolved {0} of {1} for {2}"
+},
+{
+"i": 386,
+"s": "patterns",
+"en": "Evolves at level {0}"
+},
+{
+"i": 387,
+"s": "patterns",
+"en": "Evolves at ship level {0}"
+},
+{
+"i": 388,
+"s": "patterns",
+"en": "Exchange {0}: {1#} {2} at {3} ({4} → {5})"
+},
+{
+"i": 389,
+"s": "patterns",
+"en": "Expires {0}"
+},
+{
+"i": 390,
+"s": "patterns",
+"en": "Factories and production"
+},
+{
+"i": 391,
+"s": "patterns",
+"en": "Factory gate open at \\${0}"
+},
+{
+"i": 392,
+"s": "patterns",
+"en": "Factory gate sales {0} at {1}"
+},
+{
+"i": 393,
+"s": "patterns",
+"en": "Factory gate unlocks at level {0}"
+},
+{
+"i": 394,
+"s": "patterns",
+"en": "Factory levels"
+},
+{
+"i": 395,
+"s": "patterns",
+"en": "Factory opened in {0} — making {1}. Assign its truck a driver at HQ › Crew."
+},
+{
+"i": 396,
+"s": "patterns",
+"en": "Faster ships and less hull wear."
+},
+{
+"i": 397,
+"s": "patterns",
+"en": "Fetching boxes for {0}"
+},
+{
+"i": 398,
+"s": "patterns",
+"en": "Fight it once a day. It keeps the damage you do but heals {0}% before the next fight. Each kill pays a bounty, drops teeth, gives every ship +{1}% hold and makes rare items +{2}% likelier."
+},
+{
+"i": 399,
+"s": "patterns",
+"en": "Fight one boss a day; win and the next one waits. Every boss beaten gives every ship +{0}% hold, up to {1} bosses."
+},
+{
+"i": 400,
+"s": "patterns",
+"en": "Fight starts in {0}"
+},
+{
+"i": 401,
+"s": "patterns",
+"en": "Fighting, {0} left"
+},
+{
+"i": 402,
+"s": "patterns",
+"en": "Fights {0#}"
+},
+{
+"i": 403,
+"s": "patterns",
+"en": "Find tenders in the Contracts menu."
+},
+{
+"i": 404,
+"s": "patterns",
+"en": "Find them on the Captain tab."
+},
+{
+"i": 405,
+"s": "patterns",
+"en": "Finished the {0} tender: {1} boxes, deposit back"
+},
+{
+"i": 406,
+"s": "patterns",
+"en": "First price"
+},
+{
+"i": 407,
+"s": "patterns",
+"en": "Fleet and used market"
+},
+{
+"i": 408,
+"s": "patterns",
+"en": "Fleet insurance paid: \\${0} for the last game day"
+},
+{
+"i": 409,
+"s": "patterns",
+"en": "For the alliance"
+},
+{
+"i": 410,
+"s": "patterns",
+"en": "Found · {0}"
+},
+{
+"i": 411,
+"s": "patterns",
+"en": "Founded the alliance {0} [{1}] for {2}"
+},
+{
+"i": 412,
+"s": "patterns",
+"en": "Founded {0}"
+},
+{
+"i": 413,
+"s": "patterns",
+"en": "Founding an alliance costs {0}"
+},
+{
+"i": 414,
+"s": "patterns",
+"en": "Free: {0} fetches the boxes from your depots ({1}), then delivers: {2} in all"
+},
+{
+"i": 415,
+"s": "patterns",
+"en": "Free: {0} fetches the boxes from your depots, then delivers"
+},
+{
+"i": 416,
+"s": "patterns",
+"en": "Free: {0} sails and delivers"
+},
+{
+"i": 417,
+"s": "patterns",
+"en": "Friday"
+},
+{
+"i": 418,
+"s": "patterns",
+"en": "From *level {0}*, send free trucks on jobs here and get paid per box."
+},
+{
+"i": 419,
+"s": "patterns",
+"en": "From company level"
+},
+{
+"i": 420,
+"s": "patterns",
+"en": "From level"
+},
+{
+"i": 421,
+"s": "patterns",
+"en": "From level {0}"
+},
+{
+"i": 422,
+"s": "patterns",
+"en": "From level {0} every worker is paid once a game day, also those waiting for a post."
+},
+{
+"i": 423,
+"s": "patterns",
+"en": "From level {0} free trucks can take jobs by themselves."
+},
+{
+"i": 424,
+"s": "patterns",
+"en": "From level {0} ports post haul jobs."
+},
+{
+"i": 425,
+"s": "patterns",
+"en": "From level {0} you can ask for containers at your price."
+},
+{
+"i": 426,
+"s": "patterns",
+"en": "From level {0} you can open a depot in any port for {1}."
+},
+{
+"i": 427,
+"s": "patterns",
+"en": "From level {0}, turn on Auto-jobs at HQ › Logistics: free trucks take the best job by themselves."
+},
+{
+"i": 428,
+"s": "patterns",
+"en": "From there you hire, repair and sell."
+},
+{
+"i": 429,
+"s": "patterns",
+"en": "Fuel / truck speed"
+},
+{
+"i": 430,
+"s": "patterns",
+"en": "Fuel per km"
+},
+{
+"i": 431,
+"s": "patterns",
+"en": "Fuel {0}"
+},
+{
+"i": 432,
+"s": "patterns",
+"en": "Full repair"
+},
+{
+"i": 433,
+"s": "patterns",
+"en": "Full: {0}/{1} aboard"
+},
+{
+"i": 434,
+"s": "patterns",
+"en": "Fund {0}"
+},
+{
+"i": 435,
+"s": "patterns",
+"en": "Fund {0} of {1}"
+},
+{
+"i": 436,
+"s": "patterns",
+"en": "Game guide"
+},
+{
+"i": 437,
+"s": "patterns",
+"en": "Game guide: how everything works"
+},
+{
+"i": 438,
+"s": "patterns",
+"en": "Gate delivery for {0}"
+},
+{
+"i": 439,
+"s": "patterns",
+"en": "Gate delivery {0} → {1}"
+},
+{
+"i": 440,
+"s": "patterns",
+"en": "Gate order placed → {0}"
+},
+{
+"i": 441,
+"s": "patterns",
+"en": "Gate · Lv {0}"
+},
+{
+"i": 442,
+"s": "patterns",
+"en": "Gathering, still to come: {0}"
+},
+{
+"i": 443,
+"s": "patterns",
+"en": "Gave {0} golden container{1} to {2}"
+},
+{
+"i": 444,
+"s": "patterns",
+"en": "Gave {0} to {1}"
+},
+{
+"i": 445,
+"s": "patterns",
+"en": "Getting ready, fight in {0}"
+},
+{
+"i": 446,
+"s": "patterns",
+"en": "Getting started"
+},
+{
+"i": 447,
+"s": "patterns",
+"en": "Give the ship one Master with every skill and it goes up a level: +{0}% to every stat. The worker leaves for good."
+},
+{
+"i": 448,
+"s": "patterns",
+"en": "Give the war ship a worker of the top rank and it goes up a level."
+},
+{
+"i": 449,
+"s": "patterns",
+"en": "Give the war ship one fully trained worker (top rank: Master or Road master) and it goes up a level. Every level makes it stronger and lets items be upgraded further."
+},
+{
+"i": 450,
+"s": "patterns",
+"en": "Give {0} a job first"
+},
+{
+"i": 451,
+"s": "patterns",
+"en": "Gives back {0}"
+},
+{
+"i": 452,
+"s": "patterns",
+"en": "Global chat, {0} unread"
+},
+{
+"i": 453,
+"s": "patterns",
+"en": "Global war · {0}"
+},
+{
+"i": 454,
+"s": "patterns",
+"en": "Global war · {0} alliances"
+},
+{
+"i": 455,
+"s": "patterns",
+"en": "Goes out"
+},
+{
+"i": 456,
+"s": "patterns",
+"en": "Gold rush bonus: {0} for place {1}"
+},
+{
+"i": 457,
+"s": "patterns",
+"en": "Gold rush in {0}: {1} containers pay {2}× while it lasts"
+},
+{
+"i": 458,
+"s": "patterns",
+"en": "Gold rush is over: place {0} gets a {1} bonus"
+},
+{
+"i": 459,
+"s": "patterns",
+"en": "Got the {0} {1} for inviting {2}"
+}
+]
