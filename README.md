@@ -6,7 +6,7 @@
 ## 成品与安装
 
 - `idle-containers-zh.user.js`（根目录，与 `dist/idle-containers-zh.user.js` 内容一致）：**v1.3.2**，单文件自包含油猴脚本，词典内联，无外部请求。含 5557 条全量语料 + 145 个地图地名 + 法律/隐私政策全文 + 运行时插值动态模板自动合成（5643 条文本 / 1606 条动态模板）。
-- **脚本猫（ScriptCat）**：脚本页链接见发布记录，或直接用 raw 直链安装：<https://raw.githubusercontent.com/LinLei0102/idle-containers-zh/main/idle-containers-zh.user.js>
+- **脚本猫（ScriptCat）**：<https://scriptcat.org/zh-CN/script-show-page/9870>（脚本 ID `9870`），或直接用 raw 直链安装：<https://raw.githubusercontent.com/LinLei0102/idle-containers-zh/main/idle-containers-zh.user.js>
 - **Tampermonkey / 脚本猫本地安装**：新建脚本 → 粘贴 `idle-containers-zh.user.js` 全文保存 → 打开 `https://idlecontainers.com/` 即默认简体中文。
 - 版本升级后请**覆盖脚本全文后保存 + 硬刷新 `Ctrl+Shift+R`**，否则浏览器可能继续跑旧版本；控制台执行 `__icZH.stats` 可自检版本与词条数。
 
@@ -48,7 +48,8 @@ node tools/crawl.mjs             # 真浏览器爬屏与残留英文扫描
 
 ## 发布与脚本猫同步
 
-- GitHub 仓库：<https://github.com/LinLei0102/idle-containers-zh>（公开，`main` 分支），脚本猫同步地址绑定根目录 raw 直链。
+- GitHub 仓库：<https://github.com/LinLei0102/idle-containers-zh>（公开，`main` 分支），脚本猫条目 ID `9870`（<https://scriptcat.org/zh-CN/script-show-page/9870>），同步地址指向根目录 raw 直链。
+- Webhook 已在仓库 Settings 配置（push 事件 → 脚本猫同步端点），push 到 `main` 即触发商店版本同步；若脚本猫商店侧尚未绑定同步地址，请在脚本猫「代码仓库 / 同步」里把同步地址设为上述 raw 直链并开启自动同步。
 - 手动发布：`node tools/scriptcat_publish.js info|create|update|webhook`。凭据读取顺序为环境变量 `SCRIPT_CAT_KEY` > 本机 game-localization 技能文档中的固定 Key；**密钥不入库、不写进 `.user.js`**。
 - 自动同步（推荐）：脚本猫侧「代码仓库 / 同步」绑定上述 raw 直链并开启自动同步；GitHub 仓库可添加 Webhook（`node tools/scriptcat_publish.js webhook` 打印参数），push 到 `main` 即自动更新商店版本。
 - 发版前确认 `@version` 与 `src/engine.js` 的 `VERSION` 一致、`node tools/static_check.js` 通过。

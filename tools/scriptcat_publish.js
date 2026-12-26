@@ -40,7 +40,7 @@ function readKey() {
 }
 const redact = s => String(s).replace(/sc_pat_[A-Za-z0-9_-]+/g, '[REDACTED]');
 const key = readKey();
-const ID = process.env.SCRIPT_CAT_ID || '';
+const ID = process.env.SCRIPT_CAT_ID || '9870';
 const action = process.argv[2] || 'update';
 
 function readScript() {
